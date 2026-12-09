@@ -1,0 +1,888 @@
+{
+  "machine_code": {
+    "regions": [
+      {
+        "name": "RX installer",
+        "run_address": 245906,
+        "message_offset": 100,
+        "length": 96,
+        "sha256": "1fcb4fce182326651062d42a678c2c11bfe4ce1e673adfd4b3b815cec7a19d18",
+        "instructions": [
+          {
+            "address": 245906,
+            "message_offset": 100,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "20ea0400",
+            "assembly": "movih r0, 4",
+            "pseudocode": "r0 = 0x40000"
+          },
+          {
+            "address": 245910,
+            "message_offset": 104,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "00ec0030",
+            "assembly": "ori r0, r0, 12288",
+            "pseudocode": "r0 = 0x43000"
+          },
+          {
+            "address": 245914,
+            "message_offset": 108,
+            "blocks": [
+              10,
+              11
+            ],
+            "bytes": "21ea0300",
+            "assembly": "movih r1, 3",
+            "pseudocode": "r1 = 0x30000"
+          },
+          {
+            "address": 245918,
+            "message_offset": 112,
+            "blocks": [
+              11,
+              11
+            ],
+            "bytes": "21ecf2c0",
+            "assembly": "ori r1, r1, 49394",
+            "pseudocode": "r1 = 0x3c0f2"
+          },
+          {
+            "address": 245922,
+            "message_offset": 116,
+            "blocks": [
+              11,
+              11
+            ],
+            "bytes": "22ea0000",
+            "assembly": "movih r2, 0",
+            "pseudocode": "r2 = 0x0"
+          },
+          {
+            "address": 245926,
+            "message_offset": 120,
+            "blocks": [
+              12,
+              12
+            ],
+            "bytes": "42ec4200",
+            "assembly": "ori r2, r2, 66",
+            "pseudocode": "r2 = 0x42"
+          },
+          {
+            "address": 245930,
+            "message_offset": 124,
+            "blocks": [
+              12,
+              12
+            ],
+            "bytes": "23ea0200",
+            "assembly": "movih r3, 2",
+            "pseudocode": "r3 = 0x20000"
+          },
+          {
+            "address": 245934,
+            "message_offset": 128,
+            "blocks": [
+              12,
+              13
+            ],
+            "bytes": "63ec38b3",
+            "assembly": "ori r3, r3, 45880",
+            "pseudocode": "r3 = os.memcpy"
+          },
+          {
+            "address": 245938,
+            "message_offset": 132,
+            "blocks": [
+              13,
+              13
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call os.memcpy"
+          },
+          {
+            "address": 245940,
+            "message_offset": 134,
+            "blocks": [
+              13,
+              13
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 245944,
+            "message_offset": 138,
+            "blocks": [
+              13,
+              14
+            ],
+            "bytes": "42ec0032",
+            "assembly": "ori r2, r2, 12800",
+            "pseudocode": "r2 = 0x43200"
+          },
+          {
+            "address": 245948,
+            "message_offset": 142,
+            "blocks": [
+              14,
+              14
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 245952,
+            "message_offset": 146,
+            "blocks": [
+              14,
+              14
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 245956,
+            "message_offset": 150,
+            "blocks": [
+              15,
+              15
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)0x43200 = 0x0"
+          },
+          {
+            "address": 245958,
+            "message_offset": 152,
+            "blocks": [
+              15,
+              15
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 245962,
+            "message_offset": 156,
+            "blocks": [
+              15,
+              15
+            ],
+            "bytes": "42ecfc23",
+            "assembly": "ori r2, r2, 9212",
+            "pseudocode": "r2 = os.idle_hook"
+          },
+          {
+            "address": 245966,
+            "message_offset": 160,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "23ea0400",
+            "assembly": "movih r3, 4",
+            "pseudocode": "r3 = 0x40000"
+          },
+          {
+            "address": 245970,
+            "message_offset": 164,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "63ec0030",
+            "assembly": "ori r3, r3, 12288",
+            "pseudocode": "r3 = 0x43000"
+          },
+          {
+            "address": 245974,
+            "message_offset": 168,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)os.idle_hook = 0x43000"
+          },
+          {
+            "address": 245976,
+            "message_offset": 170,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "0034",
+            "assembly": "movi r4, 0",
+            "pseudocode": "r4 = 0x0"
+          },
+          {
+            "address": 245978,
+            "message_offset": 172,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "2c35",
+            "assembly": "movi r5, 44",
+            "pseudocode": "r5 = 0x2c"
+          },
+          {
+            "address": 245980,
+            "message_offset": 174,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "0036",
+            "assembly": "movi r6, 0",
+            "pseudocode": "r6 = 0x0"
+          },
+          {
+            "address": 245982,
+            "message_offset": 176,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "0037",
+            "assembly": "movi r7, 0",
+            "pseudocode": "r7 = 0x0"
+          },
+          {
+            "address": 245984,
+            "message_offset": 178,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "0038",
+            "assembly": "cmphsi r0, 1",
+            "pseudocode": "set condition: r0, 1"
+          },
+          {
+            "address": 245986,
+            "message_offset": 180,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "0039",
+            "assembly": "cmphsi r1, 1",
+            "pseudocode": "set condition: r1, 1"
+          },
+          {
+            "address": 245988,
+            "message_offset": 182,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "003a",
+            "assembly": "cmphsi r2, 1",
+            "pseudocode": "set condition: r2, 1"
+          },
+          {
+            "address": 245990,
+            "message_offset": 184,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "003b",
+            "assembly": "cmphsi r3, 1",
+            "pseudocode": "set condition: r3, 1"
+          },
+          {
+            "address": 245992,
+            "message_offset": 186,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "23ea0403",
+            "assembly": "movih r3, 772",
+            "pseudocode": "r3 = 0x3040000"
+          },
+          {
+            "address": 245996,
+            "message_offset": 190,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "63ec027d",
+            "assembly": "ori r3, r3, 32002",
+            "pseudocode": "r3 = aprs.menu_continue"
+          },
+          {
+            "address": 246000,
+            "message_offset": 194,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "0c78",
+            "assembly": "jmp r3",
+            "pseudocode": "tail-call aprs.menu_continue"
+          }
+        ]
+      },
+      {
+        "name": "relocated resident",
+        "run_address": 274432,
+        "message_offset": 196,
+        "length": 66,
+        "sha256": "5bf323679c5def4731beca2f64f5cb1d7a4364d777ef6f2ffc550a0bf696e383",
+        "instructions": [
+          {
+            "address": 274432,
+            "message_offset": 196,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 274436,
+            "message_offset": 200,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "42ec0032",
+            "assembly": "ori r2, r2, 12800",
+            "pseudocode": "r2 = 0x43200"
+          },
+          {
+            "address": 274440,
+            "message_offset": 204,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "6092",
+            "assembly": "ld.w r3, (r2, 0x0)",
+            "pseudocode": "r3 = *(u32 *)0x43200"
+          },
+          {
+            "address": 274442,
+            "message_offset": 206,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "0023",
+            "assembly": "addi r3, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 274444,
+            "message_offset": 208,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)0x43200 = r3"
+          },
+          {
+            "address": 274446,
+            "message_offset": 210,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 274450,
+            "message_offset": 214,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "42ec0824",
+            "assembly": "ori r2, r2, 9224",
+            "pseudocode": "r2 = os.tick"
+          },
+          {
+            "address": 274454,
+            "message_offset": 218,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "6092",
+            "assembly": "ld.w r3, (r2, 0x0)",
+            "pseudocode": "r3 = *(u32 *)os.tick"
+          },
+          {
+            "address": 274456,
+            "message_offset": 220,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "274b",
+            "assembly": "lsri r1, r3, 7",
+            "pseudocode": ""
+          },
+          {
+            "address": 274458,
+            "message_offset": 222,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "21e40120",
+            "assembly": "andi r1, r1, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 274462,
+            "message_offset": 226,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "20ea1014",
+            "assembly": "movih r0, 5136",
+            "pseudocode": "r0 = GPIOB_DR"
+          },
+          {
+            "address": 274466,
+            "message_offset": 230,
+            "blocks": [
+              23,
+              23
+            ],
+            "bytes": "80d90020",
+            "assembly": "ld.w r12, (r0, 0x0)",
+            "pseudocode": "r12 = *(u32 *)GPIOB_DR"
+          },
+          {
+            "address": 274470,
+            "message_offset": 234,
+            "blocks": [
+              23,
+              23
+            ],
+            "bytes": "0cc42c28",
+            "assembly": "bclri r12, r12, 0",
+            "pseudocode": ""
+          },
+          {
+            "address": 274474,
+            "message_offset": 238,
+            "blocks": [
+              23,
+              24
+            ],
+            "bytes": "2cc42c28",
+            "assembly": "bclri r12, r12, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 274478,
+            "message_offset": 242,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "4039",
+            "assembly": "cmpnei r1, 0",
+            "pseudocode": "set condition: r1, 0"
+          },
+          {
+            "address": 274480,
+            "message_offset": 244,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "0408",
+            "assembly": "bt 0x43038",
+            "pseudocode": "branch 0x43038"
+          },
+          {
+            "address": 274482,
+            "message_offset": 246,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "0cc44c28",
+            "assembly": "bseti r12, r12, 0",
+            "pseudocode": ""
+          },
+          {
+            "address": 274486,
+            "message_offset": 250,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "0304",
+            "assembly": "br 0x4303c",
+            "pseudocode": "branch 0x4303c"
+          },
+          {
+            "address": 274488,
+            "message_offset": 252,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "2cc44c28",
+            "assembly": "bseti r12, r12, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 274492,
+            "message_offset": 256,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "80dd0020",
+            "assembly": "st.w r12, (r0, 0x0)",
+            "pseudocode": "*(u32 *)r0+0x0 = r12"
+          },
+          {
+            "address": 274496,
+            "message_offset": 260,
+            "blocks": [
+              26,
+              26
+            ],
+            "bytes": "3c78",
+            "assembly": "rts",
+            "pseudocode": "return to caller"
+          }
+        ]
+      }
+    ],
+    "data_regions": [],
+    "behavior": [
+      "Install the received resident at 0x43000, update its callback/state, and return to the firmware caller."
+    ],
+    "note": "Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source."
+  },
+  "passed": true,
+  "header_hex": "433000007b12d64e9b50d5d1",
+  "frame_bytes_sha256": "520f29609f1ea2c3b954c1c416db82a9a472c0c187922d6289ddc6771ca6f918",
+  "dpf": 3,
+  "sap": 3,
+  "group": false,
+  "destination": 123,
+  "source": 1234510,
+  "sequence": 5,
+  "warmup_records": 64,
+  "data_blocks": 27,
+  "message_bytes": 270,
+  "checks": {
+    "record_alignment": true,
+    "frames_sha256": true,
+    "header_matches": true,
+    "header_crc16": true,
+    "declared_blocks": true,
+    "crc9": true,
+    "crc32": true,
+    "ordinary_reassembly": true,
+    "message_file": true,
+    "content_file": true
+  },
+  "message_sha256": "77ef38456cfc265d04acca76376eb729508daf6a6e90bcff9d8b21362a7adb9f",
+  "blocks": [
+    {
+      "dbsn": 0,
+      "record": 65,
+      "crc9": 34,
+      "wire": "00220000000012277e277e24",
+      "destination": 245806,
+      "data": "0000000012277e277e24",
+      "meaning": "application discriminator / APRS-text prefix",
+      "ascii": ".....'~'~$"
+    },
+    {
+      "dbsn": 1,
+      "record": 66,
+      "crc9": 192,
+      "wire": "02c04750524d432c2c2c3131",
+      "destination": 245816,
+      "data": "4750524d432c2c2c3131",
+      "meaning": "",
+      "ascii": "GPRMC,,,11"
+    },
+    {
+      "dbsn": 2,
+      "record": 67,
+      "crc9": 499,
+      "wire": "05f331313131313131313131",
+      "destination": 245826,
+      "data": "31313131313131313131",
+      "meaning": "",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 3,
+      "record": 68,
+      "crc9": 426,
+      "wire": "07aa31313131313131313131",
+      "destination": 245836,
+      "data": "31313131313131313131",
+      "meaning": "",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 4,
+      "record": 69,
+      "crc9": 37,
+      "wire": "082531313131313131313131",
+      "destination": 245846,
+      "data": "31313131313131313131",
+      "meaning": "",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 5,
+      "record": 70,
+      "crc9": 124,
+      "wire": "0a7c31313131313131313131",
+      "destination": 245856,
+      "data": "31313131313131313131",
+      "meaning": "",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 6,
+      "record": 71,
+      "crc9": 151,
+      "wire": "0c9731313131313131313131",
+      "destination": 245866,
+      "data": "31313131313131313131",
+      "meaning": "",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 7,
+      "record": 72,
+      "crc9": 69,
+      "wire": "0e4592c003002c2c2c2c2c2c",
+      "destination": 245876,
+      "data": "92c003002c2c2c2c2c2c",
+      "meaning": "",
+      "ascii": "....,,,,,,"
+    },
+    {
+      "dbsn": 8,
+      "record": 73,
+      "crc9": 488,
+      "wire": "11e82c2c2c2a31410d0a0000",
+      "destination": 245886,
+      "data": "2c2c2c2a31410d0a0000",
+      "meaning": "",
+      "ascii": ",,,*1A...."
+    },
+    {
+      "dbsn": 9,
+      "record": 74,
+      "crc9": 455,
+      "wire": "13c700000000000000000000",
+      "destination": 245896,
+      "data": "00000000000000000000",
+      "meaning": "",
+      "ascii": ".........."
+    },
+    {
+      "dbsn": 10,
+      "record": 75,
+      "crc9": 493,
+      "wire": "15ed20ea040000ec003021ea",
+      "destination": 245906,
+      "data": "20ea040000ec003021ea",
+      "meaning": "RX installer",
+      "ascii": " ......0!."
+    },
+    {
+      "dbsn": 11,
+      "record": 76,
+      "crc9": 410,
+      "wire": "179a030021ecf2c022ea0000",
+      "destination": 245916,
+      "data": "030021ecf2c022ea0000",
+      "meaning": "RX installer",
+      "ascii": "..!...\"..."
+    },
+    {
+      "dbsn": 12,
+      "record": 77,
+      "crc9": 183,
+      "wire": "18b742ec420023ea020063ec",
+      "destination": 245926,
+      "data": "42ec420023ea020063ec",
+      "meaning": "RX installer",
+      "ascii": "B.B.#...c."
+    },
+    {
+      "dbsn": 13,
+      "record": 78,
+      "crc9": 232,
+      "wire": "1ae838b3cd7b22ea040042ec",
+      "destination": 245936,
+      "data": "38b3cd7b22ea040042ec",
+      "meaning": "RX installer",
+      "ascii": "8..{\"...B."
+    },
+    {
+      "dbsn": 14,
+      "record": 79,
+      "crc9": 491,
+      "wire": "1deb003223ea000063ec0000",
+      "destination": 245946,
+      "data": "003223ea000063ec0000",
+      "meaning": "RX installer",
+      "ascii": ".2#...c..."
+    },
+    {
+      "dbsn": 15,
+      "record": 80,
+      "crc9": 250,
+      "wire": "1efa60b222ea040042ecfc23",
+      "destination": 245956,
+      "data": "60b222ea040042ecfc23",
+      "meaning": "RX installer",
+      "ascii": "`.\"...B..#"
+    },
+    {
+      "dbsn": 16,
+      "record": 81,
+      "crc9": 350,
+      "wire": "215e23ea040063ec003060b2",
+      "destination": 245966,
+      "data": "23ea040063ec003060b2",
+      "meaning": "RX installer",
+      "ascii": "#...c..0`."
+    },
+    {
+      "dbsn": 17,
+      "record": 82,
+      "crc9": 458,
+      "wire": "23ca00342c35003600370038",
+      "destination": 245976,
+      "data": "00342c35003600370038",
+      "meaning": "RX installer",
+      "ascii": ".4,5.6.7.8"
+    },
+    {
+      "dbsn": 18,
+      "record": 83,
+      "crc9": 205,
+      "wire": "24cd0039003a003b23ea0403",
+      "destination": 245986,
+      "data": "0039003a003b23ea0403",
+      "meaning": "RX installer",
+      "ascii": ".9.:.;#..."
+    },
+    {
+      "dbsn": 19,
+      "record": 84,
+      "crc9": 427,
+      "wire": "27ab63ec027d0c7822ea0400",
+      "destination": 245996,
+      "data": "63ec027d0c7822ea0400",
+      "meaning": "RX installer; relocated resident",
+      "ascii": "c..}.x\"..."
+    },
+    {
+      "dbsn": 20,
+      "record": 85,
+      "crc9": 65,
+      "wire": "284142ec00326092002360b2",
+      "destination": 246006,
+      "data": "42ec00326092002360b2",
+      "meaning": "relocated resident",
+      "ascii": "B..2`..#`."
+    },
+    {
+      "dbsn": 21,
+      "record": 86,
+      "crc9": 420,
+      "wire": "2ba422ea040042ec08246092",
+      "destination": 246016,
+      "data": "22ea040042ec08246092",
+      "meaning": "relocated resident",
+      "ascii": "\"...B..$`."
+    },
+    {
+      "dbsn": 22,
+      "record": 87,
+      "crc9": 305,
+      "wire": "2d31274b21e4012020ea1014",
+      "destination": 246026,
+      "data": "274b21e4012020ea1014",
+      "meaning": "relocated resident",
+      "ascii": "'K!..  ..."
+    },
+    {
+      "dbsn": 23,
+      "record": 88,
+      "crc9": 425,
+      "wire": "2fa980d900200cc42c282cc4",
+      "destination": 246036,
+      "data": "80d900200cc42c282cc4",
+      "meaning": "relocated resident",
+      "ascii": "... ..,(,."
+    },
+    {
+      "dbsn": 24,
+      "record": 89,
+      "crc9": 35,
+      "wire": "30232c28403904080cc44c28",
+      "destination": 246046,
+      "data": "2c28403904080cc44c28",
+      "meaning": "relocated resident",
+      "ascii": ",(@9....L("
+    },
+    {
+      "dbsn": 25,
+      "record": 90,
+      "crc9": 382,
+      "wire": "337e03042cc44c2880dd0020",
+      "destination": 246056,
+      "data": "03042cc44c2880dd0020",
+      "meaning": "relocated resident",
+      "ascii": "..,.L(... "
+    },
+    {
+      "dbsn": 26,
+      "record": 91,
+      "crc9": 244,
+      "wire": "34f43c7800000000f009235a",
+      "destination": 246066,
+      "data": "3c7800000000f009235a",
+      "meaning": "relocated resident",
+      "ascii": "<x......#Z"
+    }
+  ],
+  "plan": "payloads/aprs-led/plan.json"
+}

@@ -1,0 +1,257 @@
+Plan: payloads/hotmic/plan.json
+SHA256 frames12: 0c3f5659d7ee644f6d1131c5e391020632b2838eb8376d24f2a7392cb79a6691
+CC=1 acquisition=64 target=0x000423fc stage=0x0003c040 bytes=716
+Confirmed-data header (12 decoded bytes):
+  +00 GI:7 A:6 reserved:5 PAD[4]:4 DPF:3..0
+  +01 SAP:7..4 PAD[3:0]:3..0
+  +02..04 destination ID (big-endian u24)
+  +05..07 source ID (big-endian u24)
+  +08 F:7 blocks-to-follow:6..0
+  +09 resynchronize:7 send-sequence:6..4 fragment-sequence:3..0
+  +10..11 CRC16 (big-endian, confirmed-data mask 0x3333)
+Confirmed half-rate block: +00 DBSN:7..1 CRC9[8]:0; +01 CRC9[7:0]; +02..11 data[10].
+Message 0: 433000007b12d687d300b327 |C0..{......'|
+  DPF=3 SAP=3 GI=0 A=1 DST=123 SRC=1234567 F=1 NB=83 SEQ=0 PAD=0 RESYNC=0 FRAG=0 CRC16=b327 valid=True
+  complete=True CRC32=True payloadSHA256=4cd5c7e1fbe062b4cb6e513603b75f02a5b55da6c2aaaf3211ec8fca9a787ba6
+  DBSN wire CRC9  twelve-byte record                 |data ASCII| copy address / result
+    0   65 0fd 00 fd 00 00 00 00 12 27 7e 27 7e 00 |.....'~'~.| 0x0003c02e next-offset=0x0000000a ; application discriminator / APRS-text prefix
+    1   66 03f 02 3f 00 00 00 00 00 00 00 00 d0 14 |..........| 0x0003c038 next-offset=0x00000014 ; staged payload +0x0..+0x2; RX installer
+    2   67 09c 04 9c 22 ea 04 00 42 ec fc 23 23 ea |"...B..##.| 0x0003c042 next-offset=0x0000001e ; staged payload +0x2..+0xc; RX installer
+    3   68 065 06 65 00 00 63 ec 00 00 60 b2 20 ea |..c...`. .| 0x0003c04c next-offset=0x00000028 ; staged payload +0xc..+0x16; RX installer
+    4   69 02e 08 2e 04 00 00 ec 00 30 21 ea 03 00 |.....0!...| 0x0003c056 next-offset=0x00000032 ; staged payload +0x16..+0x20; RX installer
+    5   70 0e1 0a e1 21 ec 0c c1 22 ea 00 00 42 ec |!..."...B.| 0x0003c060 next-offset=0x0000003c ; staged payload +0x20..+0x2a; RX installer
+    6   71 1a6 0d a6 00 02 23 ea 02 00 63 ec 38 b3 |..#...c.8.| 0x0003c06a next-offset=0x00000046 ; staged payload +0x2a..+0x34; RX installer
+    7   72 1c0 0f c0 cd 7b 22 ea 04 00 42 ec 04 32 |.{"...B..2| 0x0003c074 next-offset=0x00000050 ; staged payload +0x34..+0x3e; RX installer
+    8   73 1c7 11 c7 23 ea 02 03 63 ec e8 b2 60 b2 |#...c...`.| 0x0003c07e next-offset=0x0000005a ; staged payload +0x3e..+0x48; RX installer
+    9   74 119 13 19 22 ea 04 00 42 ec 00 32 23 ea |"...B..2#.| 0x0003c088 next-offset=0x00000064 ; staged payload +0x48..+0x52; RX installer
+   10   75 0cc 14 cc 00 00 63 ec 00 00 60 b2 22 ea |..c...`.".| 0x0003c092 next-offset=0x0000006e ; staged payload +0x52..+0x5c; RX installer
+   11   76 146 17 46 04 00 42 ec 08 32 23 ea 00 00 |..B..2#...| 0x0003c09c next-offset=0x00000078 ; staged payload +0x5c..+0x66; RX installer
+   12   77 0e2 18 e2 63 ec 00 00 60 b2 22 ea 04 00 |c...`."...| 0x0003c0a6 next-offset=0x00000082 ; staged payload +0x66..+0x70; RX installer
+   13   78 175 1b 75 42 ec 10 32 23 ea 00 00 63 ec |B..2#...c.| 0x0003c0b0 next-offset=0x0000008c ; staged payload +0x70..+0x7a; RX installer
+   14   79 097 1c 97 00 00 60 b2 22 ea 04 00 42 ec |..`."...B.| 0x0003c0ba next-offset=0x00000096 ; staged payload +0x7a..+0x84; RX installer
+   15   80 10a 1f 0a 18 32 23 ea 00 00 63 ec 00 00 |.2#...c...| 0x0003c0c4 next-offset=0x000000a0 ; staged payload +0x84..+0x8e; RX installer
+   16   81 0a1 20 a1 60 b2 22 ea 04 00 42 ec 08 24 |`."...B..$| 0x0003c0ce next-offset=0x000000aa ; staged payload +0x8e..+0x98; RX installer
+   17   82 0e2 22 e2 60 92 67 4b 22 ea 04 00 42 ec |`.gK"...B.| 0x0003c0d8 next-offset=0x000000b4 ; staged payload +0x98..+0xa2; RX installer
+   18   83 027 24 27 0c 32 60 b2 22 ea 00 18 42 ec |.2`."...B.| 0x0003c0e2 next-offset=0x000000be ; staged payload +0xa2..+0xac; RX installer
+   19   84 1ac 27 ac 88 0a 23 ea 04 00 63 ec 80 30 |..#...c..0| 0x0003c0ec next-offset=0x000000c8 ; staged payload +0xac..+0xb6; RX installer
+   20   85 1a2 29 a2 60 b2 22 ea 04 00 42 ec fc 23 |`."...B..#| 0x0003c0f6 next-offset=0x000000d2 ; staged payload +0xb6..+0xc0; RX installer
+   21   86 063 2a 63 23 ea 04 00 63 ec 00 30 60 b2 |#...c..0`.| 0x0003c100 next-offset=0x000000dc ; staged payload +0xc0..+0xca; RX installer
+   22   87 022 2c 22 90 14 23 ea 04 00 63 ec 10 31 |..#...c..1| 0x0003c10a next-offset=0x000000e6 ; staged payload +0xca..+0xd4; RX installer; PTT dispatcher jump
+   23   88 1ec 2f ec 0c 78 00 23 60 b2 22 ea 04 00 |.x.#`."...| 0x0003c114 next-offset=0x000000f0 ; staged payload +0xd4..+0xde; PTT dispatcher jump
+   24   89 124 31 24 42 ec 08 24 60 92 27 4b 21 e4 |B..$`.'K!.| 0x0003c11e next-offset=0x000000fa ; staged payload +0xde..+0xe8
+   25   90 1e2 33 e2 01 20 20 ea 10 14 80 d9 00 20 |.  ...... | 0x0003c128 next-offset=0x00000104 ; staged payload +0xe8..+0xf2
+   26   91 1ee 35 ee 0c c4 2c 28 2c c4 2c 28 40 39 |..,(,.,(@9| 0x0003c132 next-offset=0x0000010e ; staged payload +0xf2..+0xfc
+   27   92 086 36 86 04 08 0c c4 4c 28 03 04 2c c4 |....L(..,.| 0x0003c13c next-offset=0x00000118 ; staged payload +0xfc..+0x106
+   28   93 170 39 70 4c 28 80 dd 00 20 3c 78 00 00 |L(... <x..| 0x0003c146 next-offset=0x00000122 ; staged payload +0x106..+0x110
+   29   94 181 3b 81 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c150 next-offset=0x0000012c ; staged payload +0x110..+0x11a
+   30   95 16a 3d 6a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c15a next-offset=0x00000136 ; staged payload +0x11a..+0x124
+   31   96 133 3f 33 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c164 next-offset=0x00000140 ; staged payload +0x124..+0x12e
+   32   97 112 41 12 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c16e next-offset=0x0000014a ; staged payload +0x12e..+0x138
+   33   98 14b 43 4b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c178 next-offset=0x00000154 ; staged payload +0x138..+0x142
+   34   99 1a0 45 a0 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c182 next-offset=0x0000015e ; staged payload +0x142..+0x14c
+   35  100 070 46 70 22 ea 04 00 42 ec 18 32 60 92 |"...B..2`.| 0x0003c18c next-offset=0x00000168 ; staged payload +0x14c..+0x156; CPS response wrapper
+   36  101 035 48 35 40 3b 2e 0c 48 39 2c 08 60 80 |@;..H9,.`.| 0x0003c196 next-offset=0x00000172 ; staged payload +0x156..+0x160; CPS response wrapper
+   37  102 06e 4a 6e 43 eb 06 00 28 08 61 80 43 eb |C...(.a.C.| 0x0003c1a0 next-offset=0x0000017c ; staged payload +0x160..+0x16a; CPS response wrapper
+   38  103 09b 4c 9b 44 00 24 08 62 80 43 eb 50 00 |D.$.b.C.P.| 0x0003c1aa next-offset=0x00000186 ; staged payload +0x16a..+0x174; CPS response wrapper
+   39  104 0a4 4e a4 20 08 63 80 43 eb 35 00 1c 08 | .c.C.5...| 0x0003c1b4 next-offset=0x00000190 ; staged payload +0x174..+0x17e; CPS response wrapper
+   40  105 1a2 51 a2 64 80 43 eb 37 00 18 08 65 80 |d.C.7...e.| 0x0003c1be next-offset=0x0000019a ; staged payload +0x17e..+0x188; CPS response wrapper
+   41  106 0f3 52 f3 43 eb 30 00 14 08 66 80 43 eb |C.0...f.C.| 0x0003c1c8 next-offset=0x000001a4 ; staged payload +0x188..+0x192; CPS response wrapper
+   42  107 146 55 46 55 00 10 08 67 80 43 eb 56 00 |U...g.C.V.| 0x0003c1d2 next-offset=0x000001ae ; staged payload +0x192..+0x19c; CPS response wrapper
+   43  108 0d3 56 d3 0c 08 22 ea 04 00 42 ec 08 32 |.."...B..2| 0x0003c1dc next-offset=0x000001b8 ; staged payload +0x19c..+0x1a6; CPS response wrapper
+   44  109 017 58 17 60 92 00 23 60 b2 20 ea 04 00 |`..#`. ...| 0x0003c1e6 next-offset=0x000001c2 ; staged payload +0x1a6..+0x1b0; CPS response wrapper
+   45  110 067 5a 67 00 ec 00 31 23 ea 04 00 63 ec |...1#...c.| 0x0003c1f0 next-offset=0x000001cc ; staged payload +0x1b0..+0x1ba; CPS response wrapper
+   46  111 046 5c 46 04 32 60 93 0c 78 00 00 00 00 |.2`..x....| 0x0003c1fa next-offset=0x000001d6 ; staged payload +0x1ba..+0x1c4; CPS response wrapper
+   47  112 1ab 5f ab 00 00 00 00 00 00 00 00 06 52 |.........R| 0x0003c204 next-offset=0x000001e0 ; staged payload +0x1c4..+0x1ce; CPS flag bytes
+   48  113 139 61 39 43 45 46 4c 41 47 00 00 00 00 |CEFLAG....| 0x0003c20e next-offset=0x000001ea ; staged payload +0x1ce..+0x1d8; CPS flag bytes
+   49  114 142 63 42 00 00 00 00 d0 14 22 ea 04 00 |......"...| 0x0003c218 next-offset=0x000001f4 ; staged payload +0x1d8..+0x1e2; PTT state machine
+   50  115 18a 65 8a 42 ec 00 32 60 92 00 23 60 b2 |B..2`..#`.| 0x0003c222 next-offset=0x000001fe ; staged payload +0x1e2..+0x1ec; PTT state machine
+   51  116 024 66 24 23 ea 03 00 63 ec 34 ea 00 32 |#...c.4..2| 0x0003c22c next-offset=0x00000208 ; staged payload +0x1ec..+0x1f6; PTT state machine
+   52  117 117 69 17 40 a3 41 ab 22 ea 04 00 42 ec |@.A."...B.| 0x0003c236 next-offset=0x00000212 ; staged payload +0x1f6..+0x200; PTT state machine
+   53  118 0ef 6a ef 08 24 60 92 67 4b 22 ea 04 00 |.$`.gK"...| 0x0003c240 next-offset=0x0000021c ; staged payload +0x200..+0x20a; PTT state machine
+   54  119 1f0 6d f0 42 ec 0c 32 00 92 c2 64 21 0c |B..2...d!.| 0x0003c24a next-offset=0x00000226 ; staged payload +0x20a..+0x214; PTT state machine
+   55  120 175 6f 75 60 b2 22 ea 04 00 42 ec 10 32 |`."...B..2| 0x0003c254 next-offset=0x00000230 ; staged payload +0x214..+0x21e; PTT state machine
+   56  121 1d4 71 d4 60 92 00 23 60 b2 41 3b 17 08 |`..#`.A;..| 0x0003c25e next-offset=0x0000023a ; staged payload +0x21e..+0x228; PTT state machine
+   57  122 1a9 73 a9 20 ea 03 00 00 ec 70 a2 21 ea | .....p.!.| 0x0003c268 next-offset=0x00000244 ; staged payload +0x228..+0x232; PTT state machine
+   58  123 0e0 74 e0 00 00 21 ec 08 00 23 ea 00 03 |..!...#...| 0x0003c272 next-offset=0x0000024e ; staged payload +0x232..+0x23c; PTT state machine
+   59  124 18e 77 8e 63 ec 94 c4 cd 7b 22 ea 04 00 |c....{"...| 0x0003c27c next-offset=0x00000258 ; staged payload +0x23c..+0x246; PTT state machine
+   60  125 127 79 27 42 ec 18 32 23 ea 00 00 63 ec |B..2#...c.| 0x0003c286 next-offset=0x00000262 ; staged payload +0x246..+0x250; PTT state machine
+   61  126 194 7b 94 01 00 60 b2 90 14 00 00 00 00 |..`.......| 0x0003c290 next-offset=0x0000026c ; staged payload +0x250..+0x25a; PTT state machine
+   62  127 177 7d 77 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c29a next-offset=0x00000276 ; staged payload +0x25a..+0x264
+   63  128 12e 7f 2e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2a4 next-offset=0x00000280 ; staged payload +0x264..+0x26e
+   64  129 135 81 35 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2ae next-offset=0x0000028a ; staged payload +0x26e..+0x278
+   65  130 16c 83 6c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2b8 next-offset=0x00000294 ; staged payload +0x278..+0x282
+   66  131 187 85 87 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2c2 next-offset=0x0000029e ; staged payload +0x282..+0x28c
+   67  132 1de 87 de 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2cc next-offset=0x000002a8 ; staged payload +0x28c..+0x296
+   68  133 051 88 51 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2d6 next-offset=0x000002b2 ; staged payload +0x296..+0x2a0
+   69  134 008 8a 08 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2e0 next-offset=0x000002bc ; staged payload +0x2a0..+0x2aa
+   70  135 0e3 8c e3 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2ea next-offset=0x000002c6 ; staged payload +0x2aa..+0x2b4
+   71  136 0ba 8e ba 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2f4 next-offset=0x000002d0 ; staged payload +0x2b4..+0x2be
+   72  137 1a4 91 a4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c2fe next-offset=0x000002da ; staged payload +0x2be..+0x2c8
+   73  138 1fd 93 fd 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c308 next-offset=0x000002e4 ; staged payload +0x2c8..+0x2cc
+   74  139 116 95 16 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c312 next-offset=0x000002ee
+   75  140 14f 97 4f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c31c next-offset=0x000002f8
+   76  141 1df 99 df 3a 06 6e 53 00 00 00 00 00 00 |:.nS......| 0x0003c326 next-offset=0x00000302 ; CRC32 fixup
+   77  142 099 9a 99 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c330 next-offset=0x0000030c
+   78  143 072 9c 72 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c33a next-offset=0x00000316
+   79  144 02b 9e 2b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c344 next-offset=0x00000320
+   80  145 017 a0 17 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c34e next-offset=0x0000032a
+   81  146 179 a3 79 c4 63 00 00 00 00 00 00 00 00 |.c........| 0x0003c358 counter<-0x000063c4 next-offset=0x000063ce ; chosen copy offset; adjacent reassembly bytes
+   82  147 144 a5 44 40 c0 03 00 00 00 00 00 00 00 |@.........| 0x000423fc next-offset=0x000063d8 ; callback pointer; specified neighboring bytes / message CRC32
+CRC checks passed: True
+
+Machine-code interpretation:
+Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source.
+Install the received resident at 0x43000, update its callback/state, and return to the firmware caller.
+
+RX installer: message+0x12, executes at 0x0003c040, 204 bytes
+  msg+0012 DBSN 001-001  0003c040  d014      push r15
+  msg+0014 DBSN 002-002  0003c042  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0018 DBSN 002-002  0003c046  42ecfc23  ori r2, r2, 9212  ; r2 = os.idle_hook
+  msg+001c DBSN 002-003  0003c04a  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0020 DBSN 003-003  0003c04e  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+0024 DBSN 003-003  0003c052  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = 0x0
+  msg+0026 DBSN 003-004  0003c054  20ea0400  movih r0, 4  ; r0 = 0x40000
+  msg+002a DBSN 004-004  0003c058  00ec0030  ori r0, r0, 12288  ; r0 = payload.resident
+  msg+002e DBSN 004-004  0003c05c  21ea0300  movih r1, 3  ; r1 = 0x30000
+  msg+0032 DBSN 005-005  0003c060  21ec0cc1  ori r1, r1, 49420  ; r1 = 0x3c10c
+  msg+0036 DBSN 005-005  0003c064  22ea0000  movih r2, 0  ; r2 = 0x0
+  msg+003a DBSN 005-006  0003c068  42ec0002  ori r2, r2, 512  ; r2 = 0x200
+  msg+003e DBSN 006-006  0003c06c  23ea0200  movih r3, 2  ; r3 = 0x20000
+  msg+0042 DBSN 006-006  0003c070  63ec38b3  ori r3, r3, 45880  ; r3 = os.memcpy
+  msg+0046 DBSN 007-007  0003c074  cd7b      jsr r3  ; call os.memcpy
+  msg+0048 DBSN 007-007  0003c076  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+004c DBSN 007-007  0003c07a  42ec0432  ori r2, r2, 12804  ; r2 = 0x43204
+  msg+0050 DBSN 008-008  0003c07e  23ea0203  movih r3, 770  ; r3 = 0x3020000
+  msg+0054 DBSN 008-008  0003c082  63ece8b2  ori r3, r3, 45800  ; r3 = cps.transmit
+  msg+0058 DBSN 008-008  0003c086  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43204 = cps.transmit
+  msg+005a DBSN 009-009  0003c088  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+005e DBSN 009-009  0003c08c  42ec0032  ori r2, r2, 12800  ; r2 = 0x43200
+  msg+0062 DBSN 009-010  0003c090  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0066 DBSN 010-010  0003c094  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+006a DBSN 010-010  0003c098  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43200 = 0x0
+  msg+006c DBSN 010-011  0003c09a  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0070 DBSN 011-011  0003c09e  42ec0832  ori r2, r2, 12808  ; r2 = 0x43208
+  msg+0074 DBSN 011-011  0003c0a2  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0078 DBSN 012-012  0003c0a6  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+007c DBSN 012-012  0003c0aa  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43208 = 0x0
+  msg+007e DBSN 012-012  0003c0ac  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0082 DBSN 013-013  0003c0b0  42ec1032  ori r2, r2, 12816  ; r2 = payload.state
+  msg+0086 DBSN 013-013  0003c0b4  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+008a DBSN 013-014  0003c0b8  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+008e DBSN 014-014  0003c0bc  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.state = 0x0
+  msg+0090 DBSN 014-014  0003c0be  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0094 DBSN 014-015  0003c0c2  42ec1832  ori r2, r2, 12824  ; r2 = payload.complete
+  msg+0098 DBSN 015-015  0003c0c6  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+009c DBSN 015-015  0003c0ca  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+00a0 DBSN 016-016  0003c0ce  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.complete = 0x0
+  msg+00a2 DBSN 016-016  0003c0d0  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+00a6 DBSN 016-016  0003c0d4  42ec0824  ori r2, r2, 9224  ; r2 = os.tick
+  msg+00aa DBSN 017-017  0003c0d8  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)os.tick
+  msg+00ac DBSN 017-017  0003c0da  674b      lsri r3, r3, 7
+  msg+00ae DBSN 017-017  0003c0dc  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+00b2 DBSN 017-018  0003c0e0  42ec0c32  ori r2, r2, 12812  ; r2 = payload.phase
+  msg+00b6 DBSN 018-018  0003c0e4  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.phase = r3
+  msg+00b8 DBSN 018-018  0003c0e6  22ea0018  movih r2, 6144  ; r2 = 0x18000000
+  msg+00bc DBSN 018-019  0003c0ea  42ec880a  ori r2, r2, 2696  ; r2 = cps.tx_slot
+  msg+00c0 DBSN 019-019  0003c0ee  23ea0400  movih r3, 4  ; r3 = 0x40000
+  msg+00c4 DBSN 019-019  0003c0f2  63ec8030  ori r3, r3, 12416  ; r3 = 0x43080
+  msg+00c8 DBSN 020-020  0003c0f6  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)cps.tx_slot = 0x43080
+  msg+00ca DBSN 020-020  0003c0f8  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+00ce DBSN 020-020  0003c0fc  42ecfc23  ori r2, r2, 9212  ; r2 = os.idle_hook
+  msg+00d2 DBSN 021-021  0003c100  23ea0400  movih r3, 4  ; r3 = 0x40000
+  msg+00d6 DBSN 021-021  0003c104  63ec0030  ori r3, r3, 12288  ; r3 = payload.resident
+  msg+00da DBSN 021-021  0003c108  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = payload.resident
+  msg+00dc DBSN 022-022  0003c10a  9014      pop r15  ; return to caller
+
+PTT dispatcher jump: message+0xde, executes at 0x00043000, 10 bytes
+  msg+00de DBSN 022-022  00043000  23ea0400  movih r3, 4  ; r3 = 0x40000
+  msg+00e2 DBSN 022-022  00043004  63ec1031  ori r3, r3, 12560  ; r3 = payload.main
+  msg+00e6 DBSN 023-023  00043008  0c78      jmp r3  ; tail-call payload.main
+
+CPS response wrapper: message+0x15e, executes at 0x00043080, 116 bytes
+  msg+015e DBSN 035-035  00043080  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0162 DBSN 035-035  00043084  42ec1832  ori r2, r2, 12824  ; r2 = payload.complete
+  msg+0166 DBSN 035-035  00043088  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)payload.complete
+  msg+0168 DBSN 036-036  0004308a  403b      cmpnei r3, 0  ; set condition: r3, 0
+  msg+016a DBSN 036-036  0004308c  2e0c      bf 0x430e8  ; branch 0x430e8
+  msg+016c DBSN 036-036  0004308e  4839      cmpnei r1, 8  ; set condition: r1, 8
+  msg+016e DBSN 036-036  00043090  2c08      bt 0x430e8  ; branch 0x430e8
+  msg+0170 DBSN 036-036  00043092  6080      ld.b r3, (r0, 0x0)  ; r3 = *(u8 *)r0+0x0
+  msg+0172 DBSN 037-037  00043094  43eb0600  cmpnei r3, 6  ; set condition: r3, 6
+  msg+0176 DBSN 037-037  00043098  2808      bt 0x430e8  ; branch 0x430e8
+  msg+0178 DBSN 037-037  0004309a  6180      ld.b r3, (r0, 0x1)  ; r3 = *(u8 *)r0+0x1
+  msg+017a DBSN 037-038  0004309c  43eb4400  cmpnei r3, 68  ; set condition: r3, 68
+  msg+017e DBSN 038-038  000430a0  2408      bt 0x430e8  ; branch 0x430e8
+  msg+0180 DBSN 038-038  000430a2  6280      ld.b r3, (r0, 0x2)  ; r3 = *(u8 *)r0+0x2
+  msg+0182 DBSN 038-038  000430a4  43eb5000  cmpnei r3, 80  ; set condition: r3, 80
+  msg+0186 DBSN 039-039  000430a8  2008      bt 0x430e8  ; branch 0x430e8
+  msg+0188 DBSN 039-039  000430aa  6380      ld.b r3, (r0, 0x3)  ; r3 = *(u8 *)r0+0x3
+  msg+018a DBSN 039-039  000430ac  43eb3500  cmpnei r3, 53  ; set condition: r3, 53
+  msg+018e DBSN 039-039  000430b0  1c08      bt 0x430e8  ; branch 0x430e8
+  msg+0190 DBSN 040-040  000430b2  6480      ld.b r3, (r0, 0x4)  ; r3 = *(u8 *)r0+0x4
+  msg+0192 DBSN 040-040  000430b4  43eb3700  cmpnei r3, 55  ; set condition: r3, 55
+  msg+0196 DBSN 040-040  000430b8  1808      bt 0x430e8  ; branch 0x430e8
+  msg+0198 DBSN 040-040  000430ba  6580      ld.b r3, (r0, 0x5)  ; r3 = *(u8 *)r0+0x5
+  msg+019a DBSN 041-041  000430bc  43eb3000  cmpnei r3, 48  ; set condition: r3, 48
+  msg+019e DBSN 041-041  000430c0  1408      bt 0x430e8  ; branch 0x430e8
+  msg+01a0 DBSN 041-041  000430c2  6680      ld.b r3, (r0, 0x6)  ; r3 = *(u8 *)r0+0x6
+  msg+01a2 DBSN 041-042  000430c4  43eb5500  cmpnei r3, 85  ; set condition: r3, 85
+  msg+01a6 DBSN 042-042  000430c8  1008      bt 0x430e8  ; branch 0x430e8
+  msg+01a8 DBSN 042-042  000430ca  6780      ld.b r3, (r0, 0x7)  ; r3 = *(u8 *)r0+0x7
+  msg+01aa DBSN 042-042  000430cc  43eb5600  cmpnei r3, 86  ; set condition: r3, 86
+  msg+01ae DBSN 043-043  000430d0  0c08      bt 0x430e8  ; branch 0x430e8
+  msg+01b0 DBSN 043-043  000430d2  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+01b4 DBSN 043-043  000430d6  42ec0832  ori r2, r2, 12808  ; r2 = 0x43208
+  msg+01b8 DBSN 044-044  000430da  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)0x43208
+  msg+01ba DBSN 044-044  000430dc  0023      addi r3, 1
+  msg+01bc DBSN 044-044  000430de  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43208 = r3
+  msg+01be DBSN 044-044  000430e0  20ea0400  movih r0, 4  ; r0 = 0x40000
+  msg+01c2 DBSN 045-045  000430e4  00ec0031  ori r0, r0, 12544  ; r0 = 0x43100
+  msg+01c6 DBSN 045-045  000430e8  23ea0400  movih r3, 4  ; r3 = 0x40000
+  msg+01ca DBSN 045-046  000430ec  63ec0432  ori r3, r3, 12804  ; r3 = 0x43204
+  msg+01ce DBSN 046-046  000430f0  6093      ld.w r3, (r3, 0x0)  ; r3 = *(u32 *)0x43204
+  msg+01d0 DBSN 046-046  000430f2  0c78      jmp r3  ; tail-call r3
+
+PTT state machine: message+0x1ee, executes at 0x00043110, 122 bytes
+  msg+01ee DBSN 049-049  00043110  d014      push r15
+  msg+01f0 DBSN 049-049  00043112  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+01f4 DBSN 050-050  00043116  42ec0032  ori r2, r2, 12800  ; r2 = 0x43200
+  msg+01f8 DBSN 050-050  0004311a  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)0x43200
+  msg+01fa DBSN 050-050  0004311c  0023      addi r3, 1
+  msg+01fc DBSN 050-050  0004311e  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43200 = r3
+  msg+01fe DBSN 051-051  00043120  23ea0300  movih r3, 3  ; r3 = 0x30000
+  msg+0202 DBSN 051-051  00043124  63ec34ea  ori r3, r3, 59956  ; r3 = ptt.timeout_counter
+  msg+0206 DBSN 051-051  00043128  0032      movi r2, 0  ; r2 = 0x0
+  msg+0208 DBSN 052-052  0004312a  40a3      st.b r2, (r3, 0x0)  ; *(u8 *)ptt.timeout_counter = 0x0
+  msg+020a DBSN 052-052  0004312c  41ab      st.h r2, (r3, 0x2)  ; *(u16 *)0x3ea36 = 0x0
+  msg+020c DBSN 052-052  0004312e  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0210 DBSN 052-053  00043132  42ec0824  ori r2, r2, 9224  ; r2 = os.tick
+  msg+0214 DBSN 053-053  00043136  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)os.tick
+  msg+0216 DBSN 053-053  00043138  674b      lsri r3, r3, 7
+  msg+0218 DBSN 053-053  0004313a  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+021c DBSN 054-054  0004313e  42ec0c32  ori r2, r2, 12812  ; r2 = payload.phase
+  msg+0220 DBSN 054-054  00043142  0092      ld.w r0, (r2, 0x0)  ; r0 = *(u32 *)payload.phase
+  msg+0222 DBSN 054-054  00043144  c264      cmpne r0, r3  ; set condition: r0, r3
+  msg+0224 DBSN 054-054  00043146  210c      bf 0x43188  ; branch 0x43188
+  msg+0226 DBSN 055-055  00043148  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)r2+0x0 = r3
+  msg+0228 DBSN 055-055  0004314a  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+022c DBSN 055-055  0004314e  42ec1032  ori r2, r2, 12816  ; r2 = payload.state
+  msg+0230 DBSN 056-056  00043152  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)payload.state
+  msg+0232 DBSN 056-056  00043154  0023      addi r3, 1
+  msg+0234 DBSN 056-056  00043156  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.state = r3
+  msg+0236 DBSN 056-056  00043158  413b      cmpnei r3, 1  ; set condition: r3, 1
+  msg+0238 DBSN 056-056  0004315a  1708      bt 0x43188  ; branch 0x43188
+  msg+023a DBSN 057-057  0004315c  20ea0300  movih r0, 3  ; r0 = 0x30000
+  msg+023e DBSN 057-057  00043160  00ec70a2  ori r0, r0, 41584  ; r0 = ptt.flag_group
+  msg+0242 DBSN 057-058  00043164  21ea0000  movih r1, 0  ; r1 = 0x0
+  msg+0246 DBSN 058-058  00043168  21ec0800  ori r1, r1, 8  ; r1 = 0x8
+  msg+024a DBSN 058-058  0004316c  23ea0003  movih r3, 768  ; r3 = 0x3000000
+  msg+024e DBSN 059-059  00043170  63ec94c4  ori r3, r3, 50324  ; r3 = ptt.flag_post
+  msg+0252 DBSN 059-059  00043174  cd7b      jsr r3  ; call ptt.flag_post
+  msg+0254 DBSN 059-059  00043176  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0258 DBSN 060-060  0004317a  42ec1832  ori r2, r2, 12824  ; r2 = payload.complete
+  msg+025c DBSN 060-060  0004317e  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0260 DBSN 060-061  00043182  63ec0100  ori r3, r3, 1  ; r3 = 0x1
+  msg+0264 DBSN 061-061  00043186  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.complete = 0x1
+  msg+0266 DBSN 061-061  00043188  9014      pop r15  ; return to caller
+Data: message+0x1de..+0x1e6: CPS flag bytes

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "python": "3.14.6",
+  "python_dependencies": {
+    "numpy": "2.5.5",
+    "bitarray": "3.12.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pyserial": "3.5"
+  },
+  "source_checks": "proofs/source-verification.json",
+  "readme_links_and_anchors": 71,
+  "active_source_paths_clean": true,
+  "lcd_emulation": {
+    "passed": true,
+    "screen_pixels_match": true,
+    "draw_task": "task TmrHnd",
+    "cps_reply_hex": "06524345464c4147"
+  },
+  "cps_emulation": {
+    "passed": true,
+    "reply_hex": "06524345464c4147",
+    "reply_count": 1
+  },
+  "lcd_iq_sha256": "83aa04781adf7f13d7203d1653300c33130e1aeb22ff83bab3adb14afe34d2b2",
+  "audio_plot_seconds": 44.88,
+  "rf_plot_post_replay_segments_seconds": [
+    [
+      14.436352,
+      17.205248
+    ]
+  ],
+  "installer": {
+    "preview_and_apply_passed": true,
+    "original_files_backed_up": true,
+    "git_and_untracked_files_preserved": true
+  },
+  "aprs_emulation": {
+    "passed": true,
+    "entry": 245906,
+    "idle_hook": 274432,
+    "both_gpio_phases": true,
+    "report": "proofs/aprs-led/main-release-qemu.json"
+  },
+  "aprs_iq_sha256": "68dadeaa6ccb1591055f56a3133090f77564f71e7c584a188d5aecbd1a6d53ef",
+  "aprs_stock_hardware": {
+    "confirmed": true,
+    "firmware": "DM32.01.01.032",
+    "report": "proofs/aprs-led/stock-hardware/result.json",
+    "single_replay": true,
+    "operator_confirmed_continuous_red_green": true
+  },
+  "stock_049": {
+    "physical_rf_receive_to_led_confirmed": true,
+    "hardware_report": "proofs/led-049/hardware-result.json",
+    "public_dataflash_qemu_passed": true,
+    "source_and_iq_reproduction_passed": true,
+    "emulator_image_reproduction_passed": true,
+    "vendor_loader_block_crc_comparison_passed": true
+  }
+}

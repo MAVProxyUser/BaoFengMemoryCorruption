@@ -1,0 +1,22 @@
+{
+  "status": 2,
+  "initial_fnv": 192086501,
+  "erase_rc": 4294967294,
+  "program_rc": 4294967294,
+  "attempts": 0,
+  "menu_word": 1414420304,
+  "descriptor_mode": 0,
+  "final_fnv": 192086501,
+  "cache_control": 5,
+  "quad_enable": 16777217,
+  "lcsfc_baudr": 4,
+  "reply_hex": "06464c444247322102000000e501730bfefffffffeffffff0000000050574e5400000000e501730b050000000100000104000000",
+  "status_name": "verified",
+  "menu_bytes": "PWNT",
+  "initial_fnv_hex": "0b7301e5",
+  "final_fnv_hex": "0b7301e5",
+  "erase_rc_signed": -2,
+  "program_rc_signed": -2,
+  "owner_observation": "PWNT survives a full power cycle",
+  "evidence": "OTA diagnostic writer, CPS reset, read-only OTA probe, then owner-confirmed power cycle"
+}

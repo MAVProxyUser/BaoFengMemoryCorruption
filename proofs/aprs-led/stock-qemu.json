@@ -1,0 +1,356 @@
+{
+  "boundary": "decoded DMR RXBUF; genuine stock handlers and natural scheduler",
+  "trace": {
+    "boundary": "decoded RXBUF at 0x160004b0",
+    "configured_id_before": 123,
+    "configured_id_for_test": 123,
+    "received_cc": "01",
+    "header_state": "0001000003000300000000011b000500000000000000000000000000000000000000000000000000000000007b0000004ed612000000ffff00000000001bffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000",
+    "blocks": [
+      {
+        "block": 0,
+        "counter_before": 0,
+        "counter_after": 10,
+        "next_sequence": "01",
+        "crc9": "2200"
+      },
+      {
+        "block": 1,
+        "counter_before": 10,
+        "counter_after": 20,
+        "next_sequence": "02",
+        "crc9": "c000"
+      },
+      {
+        "block": 2,
+        "counter_before": 20,
+        "counter_after": 30,
+        "next_sequence": "03",
+        "crc9": "f301"
+      },
+      {
+        "block": 3,
+        "counter_before": 30,
+        "counter_after": 40,
+        "next_sequence": "04",
+        "crc9": "aa01"
+      },
+      {
+        "block": 4,
+        "counter_before": 40,
+        "counter_after": 50,
+        "next_sequence": "05",
+        "crc9": "2500"
+      },
+      {
+        "block": 5,
+        "counter_before": 50,
+        "counter_after": 60,
+        "next_sequence": "06",
+        "crc9": "7c00"
+      },
+      {
+        "block": 6,
+        "counter_before": 60,
+        "counter_after": 70,
+        "next_sequence": "07",
+        "crc9": "9700"
+      },
+      {
+        "block": 7,
+        "counter_before": 70,
+        "counter_after": 80,
+        "next_sequence": "08",
+        "crc9": "4500"
+      },
+      {
+        "block": 8,
+        "counter_before": 80,
+        "counter_after": 90,
+        "next_sequence": "09",
+        "crc9": "e801"
+      },
+      {
+        "block": 9,
+        "counter_before": 90,
+        "counter_after": 100,
+        "next_sequence": "0a",
+        "crc9": "c701"
+      },
+      {
+        "block": 10,
+        "counter_before": 100,
+        "counter_after": 110,
+        "next_sequence": "0b",
+        "crc9": "ed01"
+      },
+      {
+        "block": 11,
+        "counter_before": 110,
+        "counter_after": 120,
+        "next_sequence": "0c",
+        "crc9": "9a01"
+      },
+      {
+        "block": 12,
+        "counter_before": 120,
+        "counter_after": 130,
+        "next_sequence": "0d",
+        "crc9": "b700"
+      },
+      {
+        "block": 13,
+        "counter_before": 130,
+        "counter_after": 140,
+        "next_sequence": "0e",
+        "crc9": "e800"
+      },
+      {
+        "block": 14,
+        "counter_before": 140,
+        "counter_after": 150,
+        "next_sequence": "0f",
+        "crc9": "eb01"
+      },
+      {
+        "block": 15,
+        "counter_before": 150,
+        "counter_after": 160,
+        "next_sequence": "10",
+        "crc9": "fa00"
+      },
+      {
+        "block": 16,
+        "counter_before": 160,
+        "counter_after": 170,
+        "next_sequence": "11",
+        "crc9": "5e01"
+      },
+      {
+        "block": 17,
+        "counter_before": 170,
+        "counter_after": 180,
+        "next_sequence": "12",
+        "crc9": "ca01"
+      },
+      {
+        "block": 18,
+        "counter_before": 180,
+        "counter_after": 190,
+        "next_sequence": "13",
+        "crc9": "cd00"
+      },
+      {
+        "block": 19,
+        "counter_before": 190,
+        "counter_after": 200,
+        "next_sequence": "14",
+        "crc9": "ab01"
+      },
+      {
+        "block": 20,
+        "counter_before": 200,
+        "counter_after": 210,
+        "next_sequence": "15",
+        "crc9": "4100"
+      },
+      {
+        "block": 21,
+        "counter_before": 210,
+        "counter_after": 220,
+        "next_sequence": "16",
+        "crc9": "a401"
+      },
+      {
+        "block": 22,
+        "counter_before": 220,
+        "counter_after": 230,
+        "next_sequence": "17",
+        "crc9": "3101"
+      },
+      {
+        "block": 23,
+        "counter_before": 230,
+        "counter_after": 240,
+        "next_sequence": "18",
+        "crc9": "a901"
+      },
+      {
+        "block": 24,
+        "counter_before": 240,
+        "counter_after": 250,
+        "next_sequence": "19",
+        "crc9": "2300"
+      },
+      {
+        "block": 25,
+        "counter_before": 250,
+        "counter_after": 260,
+        "next_sequence": "1a",
+        "crc9": "7e01"
+      },
+      {
+        "block": 26,
+        "counter_before": 260,
+        "counter_after": 270,
+        "next_sequence": "1b",
+        "crc9": "f400"
+      }
+    ]
+  },
+  "popup_entry": {
+    "r0": 0,
+    "r1": 0,
+    "r2": 2139,
+    "r3": 0,
+    "r4": 0,
+    "r5": 44,
+    "r6": 0,
+    "r7": 0,
+    "r8": 0,
+    "r9": 0,
+    "r10": 0,
+    "r11": 0,
+    "r12": 0,
+    "r13": 0,
+    "r14": 206860,
+    "r15": 50625794,
+    "r16": 0,
+    "r17": 0,
+    "r18": 0,
+    "r19": 0,
+    "r20": 0,
+    "r21": 0,
+    "r22": 0,
+    "r23": 0,
+    "r24": 0,
+    "r25": 0,
+    "r26": 0,
+    "r27": 0,
+    "r28": 0,
+    "r29": 0,
+    "r30": 0,
+    "r31": 0,
+    "pc": 50735472,
+    "psr": 2149974337,
+    "vbr": 65536,
+    "epsr": 2149974337,
+    "epc": 67976,
+    "_pc_method": "p48"
+  },
+  "record": "4ed6122c2c3131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313192c003002c2c2c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "after_copy": {
+    "r0": 206804,
+    "r1": 255641,
+    "r2": 57,
+    "r3": 57,
+    "r4": 255639,
+    "r5": 2,
+    "r6": 0,
+    "r7": 0,
+    "r8": 206804,
+    "r9": 0,
+    "r10": 206760,
+    "r11": 0,
+    "r12": 44,
+    "r13": 0,
+    "r14": 206724,
+    "r15": 50735534,
+    "r16": 0,
+    "r17": 0,
+    "r18": 0,
+    "r19": 0,
+    "r20": 0,
+    "r21": 0,
+    "r22": 0,
+    "r23": 0,
+    "r24": 0,
+    "r25": 0,
+    "r26": 0,
+    "r27": 0,
+    "r28": 0,
+    "r29": 0,
+    "r30": 0,
+    "r31": 0,
+    "pc": 50735534,
+    "psr": 2149974337,
+    "vbr": 65536,
+    "epsr": 2149974337,
+    "epc": 67976,
+    "_pc_method": "p48"
+  },
+  "saved_pc": 245906,
+  "saved_registers": "313131313131313131313131313131313131313131313131313131313131313192c00300",
+  "entry_reached": true,
+  "progress_regs": {
+    "r0": 0,
+    "r1": 2149974273,
+    "r2": 283484,
+    "r3": 0,
+    "r4": 855656495,
+    "r5": 892483891,
+    "r6": 808333873,
+    "r7": 808464432,
+    "r8": 822094896,
+    "r9": 825307441,
+    "r10": 825307441,
+    "r11": 825307441,
+    "r12": 2,
+    "r13": 253,
+    "r14": 206860,
+    "r15": 245906,
+    "r16": 0,
+    "r17": 0,
+    "r18": 0,
+    "r19": 0,
+    "r20": 0,
+    "r21": 0,
+    "r22": 0,
+    "r23": 0,
+    "r24": 0,
+    "r25": 0,
+    "r26": 0,
+    "r27": 0,
+    "r28": 0,
+    "r29": 0,
+    "r30": 0,
+    "r31": 0,
+    "pc": 245906,
+    "psr": 2149974336,
+    "vbr": 65536,
+    "epsr": 2149974337,
+    "epc": 180124,
+    "_pc_method": "p48"
+  },
+  "idle_hook": 274432,
+  "samples": [
+    {
+      "tick": 559,
+      "counter": 553372,
+      "gpio": 4101
+    },
+    {
+      "tick": 599,
+      "counter": 1104203,
+      "gpio": 4100
+    },
+    {
+      "tick": 640,
+      "counter": 1640312,
+      "gpio": 4102
+    },
+    {
+      "tick": 680,
+      "counter": 2191703,
+      "gpio": 4102
+    },
+    {
+      "tick": 720,
+      "counter": 2743232,
+      "gpio": 4102
+    }
+  ],
+  "compose": "45004ed6122c2c3131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313192c003002c2c2c2c2c2c2c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "position": "4ed6122c2c3131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313192c003002c2c2c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "tick": 720
+}

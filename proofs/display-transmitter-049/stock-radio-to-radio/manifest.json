@@ -1,0 +1,23 @@
+{
+  "created": "2026-12-08T20:35:13.440751+00:00",
+  "firmware": "DM32.01.01.049",
+  "vendor_update_sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+  "application_sha256": "97106fc968c848d552a5ee906cc81173e49fd7069fec21d85af631e1cb2e70e5",
+  "application_bytes": 869432,
+  "sender_build": "build-16",
+  "receiver_usb_serial": "262d56f32d7ded11b421b26c4fc49859",
+  "sender_usb_serial": "ba8eb52e1a7eed119978b0814fc49859",
+  "sdr_used": false,
+  "status": "first-batch stock .049 radio-to-radio artwork confirmed",
+  "receiver_stock_identity": "06 44 50 35 37 30 55 56",
+  "receiver_final_reset_acknowledged": true,
+  "sender_application_sha256": "b4e08edd9601e6923573efb060531e05f9e8b09bb48dd385390944f4715d1f7b",
+  "receiver_flash_blocks": 974,
+  "sender_flash_blocks": 974,
+  "operator_observation": "Owner returned to full-screen artwork on the receiving radio; sender screen was black. Both radios were subsequently power-cycled.",
+  "physical_stock_execution_confirmed": true,
+  "debugger_memory_writes": false,
+  "firmware_changed_after_first_batch": false,
+  "confirmation_time": "2026-12-08T21:22:58.292117+00:00",
+  "fresh_first_batch_confirmed": true
+}

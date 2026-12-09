@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "boundary": "actual sender C and private codeplug; capacity-50 queue contract; no RF",
+  "bench_private_destination": 0,
+  "records_compared": 14798,
+  "packets_compared": 98,
+  "switches_tick_channel": [
+    [
+      18000,
+      7
+    ],
+    [
+      36000,
+      8
+    ],
+    [
+      54000,
+      9
+    ],
+    [
+      72000,
+      17
+    ],
+    [
+      90000,
+      22
+    ],
+    [
+      108000,
+      23
+    ],
+    [
+      126000,
+      24
+    ],
+    [
+      144000,
+      25
+    ],
+    [
+      162000,
+      1
+    ],
+    [
+      180000,
+      2
+    ],
+    [
+      198000,
+      3
+    ],
+    [
+      216000,
+      4
+    ],
+    [
+      234000,
+      5
+    ],
+    [
+      252000,
+      6
+    ]
+  ],
+  "batch_source_ids": [
+    16090562,
+    15966453,
+    16469847,
+    981633,
+    3428986,
+    4630433,
+    15425592,
+    14106744,
+    8207940,
+    6604388,
+    4643920,
+    14091486,
+    11378459,
+    5737379
+  ],
+  "stdout": "SELECT 18000 7\nSELECT 36000 8\nSELECT 54000 9\nSELECT 72000 17\nSELECT 90000 22\nSELECT 108000 23\nSELECT 126000 24\nSELECT 144000 25\nSELECT 162000 1\nSELECT 180000 2\nSELECT 198000 3\nSELECT 216000 4\nSELECT 234000 5\nSELECT 252000 6\nRESULT 14 14798 98 254181\n"
+}

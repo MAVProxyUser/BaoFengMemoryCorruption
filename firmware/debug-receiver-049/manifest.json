@@ -1,0 +1,2510 @@
+{
+  "firmware": "DM32.01.01.049",
+  "application_sha256": "350258f00528def94c599299af6f02f8511cef8a5ce7821aef132e25c4d969f7",
+  "blob_bytes": 11904,
+  "build_id": "795f0755",
+  "private_iram": [
+    "0x50000",
+    "0x54000"
+  ],
+  "receive_trace": "0x18007400",
+  "rf_trace": "0x18007c00",
+  "vendor_loader_command": "0x5f + BOOT",
+  "vendor_loader_crc32": "cc6eafc6",
+  "symbols": {
+    "__blob_start": 51257344,
+    "_dbg_tramp": 51257344,
+    "zero32": 51257480,
+    "rd32": 51257496,
+    "wr32": 51257520,
+    "crc_byte": 51257536,
+    "crc_words": 51257572,
+    "persist_seal": 51257620,
+    "frec_valid": 51257640,
+    "ev_check": 51257684,
+    "tx_drain": 51257720,
+    "is_code": 51257752,
+    "tick_hook_arm": 51257808,
+    "recompute_scan": 51257888,
+    "rx_byte": 51258000,
+    "tx_byte": 51258060,
+    "reply": 51258124,
+    "reply_fault": 51258224,
+    "uart_release": 51258272,
+    "pread": 51258336,
+    "shadow_fill": 51258376,
+    "pread32_or0": 51258456,
+    "rec_begin.isra.0": 51258480,
+    "rec_finish.constprop.0": 51258552,
+    "pwrite": 51258596,
+    "vectors_install": 51258632,
+    "is_ram": 51258768,
+    "log_event": 51258828,
+    "rec_stack.constprop.0": 51259068,
+    "rec_task_info.constprop.0": 51259356,
+    "halt_record_hook": 51259464,
+    "memset": 51259544,
+    "memcpy": 51259560,
+    "dbg_frame": 51259584,
+    "service_loop": 51264808,
+    "watch_scan.part.0": 51264928,
+    "dbg_hook_c": 51265632,
+    "dbg_tick_c": 51265988,
+    "dbg_fault_c": 51266200,
+    "dbg_fault_nested_c": 51266532,
+    "dbg_boot_c": 51266636,
+    "event": 51267184,
+    "trace_init": 51267332,
+    "trace_header": 51267368,
+    "trace_block": 51267444,
+    "rf_trace_init": 51267552,
+    "trace_rf_enable": 51267588,
+    "trace_rf_disable": 51267624,
+    "trace_rf_write": 51267660,
+    "trace_rf_read": 51267716,
+    "_dbg_boot": 51267780,
+    "_dbg_tick_tramp": 51267818,
+    "_dbg_fault_entry": 51267876,
+    "_probe_begin": 51268100,
+    "dbg_probe_read": 51268100,
+    "dbg_probe_write": 51268148,
+    "dbg_probe_cr": 51268188,
+    "_probe_fail": 51268322,
+    "_probe_end": 51268326,
+    "_reset_code_begin": 51268328,
+    "_reset_code_end": 51268432,
+    "dbg_test_fault": 51268432,
+    "dbg_do_call": 51268524,
+    "crc_tab": 51268868,
+    "v.1": 51268932,
+    "loader_transition": 51268941,
+    "cr_list": 51269209,
+    "osw.0": 51269220,
+    "dbg_build_id": 51269244,
+    "__blob_end": 51269248
+  },
+  "splices": [
+    {
+      "offset": "0xc074",
+      "pc": "0x300c074",
+      "before": "81e27210",
+      "after": "06e028c4",
+      "symbol": "_dbg_boot"
+    },
+    {
+      "offset": "0xbfdee",
+      "pc": "0x1024e",
+      "before": "82e1ffe5",
+      "after": "86e1d98e",
+      "symbol": "_dbg_tramp"
+    },
+    {
+      "offset": "0x28b70",
+      "pc": "0x3028b70",
+      "before": "ffe35ce1",
+      "after": "05e0dcdd",
+      "symbol": "trace_header"
+    },
+    {
+      "offset": "0x28b76",
+      "pc": "0x3028b76",
+      "before": "ffe35be4",
+      "after": "05e0ffdd",
+      "symbol": "trace_block"
+    },
+    {
+      "offset": "0xdb0d2",
+      "pc": "0x2b532",
+      "before": "00e0e106",
+      "after": "85e18dc9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb0da",
+      "pc": "0x2b53a",
+      "before": "00e00107",
+      "after": "85e1a5c9",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xdb0e8",
+      "pc": "0x2b548",
+      "before": "00e0d606",
+      "after": "85e182c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb0f4",
+      "pc": "0x2b554",
+      "before": "00e0f406",
+      "after": "85e198c9",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xdb100",
+      "pc": "0x2b560",
+      "before": "00e0ca06",
+      "after": "85e176c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb114",
+      "pc": "0x2b574",
+      "before": "00e0c006",
+      "after": "85e16cc9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb11c",
+      "pc": "0x2b57c",
+      "before": "00e0bc06",
+      "after": "85e168c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb130",
+      "pc": "0x2b590",
+      "before": "00e0b206",
+      "after": "85e15ec9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb140",
+      "pc": "0x2b5a0",
+      "before": "00e0aa06",
+      "after": "85e156c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb150",
+      "pc": "0x2b5b0",
+      "before": "00e0a206",
+      "after": "85e14ec9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb160",
+      "pc": "0x2b5c0",
+      "before": "00e09a06",
+      "after": "85e146c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb16a",
+      "pc": "0x2b5ca",
+      "before": "00e09506",
+      "after": "85e141c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb172",
+      "pc": "0x2b5d2",
+      "before": "00e09106",
+      "after": "85e13dc9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb17c",
+      "pc": "0x2b5dc",
+      "before": "00e08c06",
+      "after": "85e138c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb19a",
+      "pc": "0x2b5fa",
+      "before": "00e07d06",
+      "after": "85e129c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb1a6",
+      "pc": "0x2b606",
+      "before": "00e07706",
+      "after": "85e123c9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb1ae",
+      "pc": "0x2b60e",
+      "before": "00e07306",
+      "after": "85e11fc9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb1b8",
+      "pc": "0x2b618",
+      "before": "00e06e06",
+      "after": "85e11ac9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb1ce",
+      "pc": "0x2b62e",
+      "before": "00e06306",
+      "after": "85e10fc9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb256",
+      "pc": "0x2b6b6",
+      "before": "00e01f06",
+      "after": "85e1cbc8",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb28c",
+      "pc": "0x2b6ec",
+      "before": "00e00406",
+      "after": "85e1b0c8",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb29a",
+      "pc": "0x2b6fa",
+      "before": "00e0fd05",
+      "after": "85e1a9c8",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb362",
+      "pc": "0x2b7c2",
+      "before": "00e09905",
+      "after": "85e145c8",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdb378",
+      "pc": "0x2b7d8",
+      "before": "00e08e05",
+      "after": "85e13ac8",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdcce",
+      "pc": "0x300dcce",
+      "before": "80e2b9eb",
+      "after": "06e09bb5",
+      "symbol": "trace_rf_enable"
+    },
+    {
+      "offset": "0xdcd8",
+      "pc": "0x300dcd8",
+      "before": "80e2e4eb",
+      "after": "06e0a8b5",
+      "symbol": "trace_rf_disable"
+    },
+    {
+      "offset": "0xdd16",
+      "pc": "0x300dd16",
+      "before": "80e2c5eb",
+      "after": "06e089b5",
+      "symbol": "trace_rf_disable"
+    },
+    {
+      "offset": "0xdd36",
+      "pc": "0x300dd36",
+      "before": "80e2dff2",
+      "after": "06e08bb5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdd48",
+      "pc": "0x300dd48",
+      "before": "80e2d6f2",
+      "after": "06e082b5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdd72",
+      "pc": "0x300dd72",
+      "before": "80e2c1f2",
+      "after": "06e06db5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdd84",
+      "pc": "0x300dd84",
+      "before": "80e2b8f2",
+      "after": "06e064b5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdd8e",
+      "pc": "0x300dd8e",
+      "before": "80e2b3f2",
+      "after": "06e05fb5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xde6e",
+      "pc": "0x300de6e",
+      "before": "80e243f2",
+      "after": "06e0efb4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xde86",
+      "pc": "0x300de86",
+      "before": "80e237f2",
+      "after": "06e0e3b4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdf76",
+      "pc": "0x300df76",
+      "before": "80e2bff1",
+      "after": "06e06bb4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdf88",
+      "pc": "0x300df88",
+      "before": "80e2b6f1",
+      "after": "06e062b4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xdf90",
+      "pc": "0x300df90",
+      "before": "80e2b2f1",
+      "after": "06e05eb4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe4f2",
+      "pc": "0x300e4f2",
+      "before": "80e201ef",
+      "after": "06e0adb1",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe4f8",
+      "pc": "0x300e4f8",
+      "before": "80e222ef",
+      "after": "06e0c6b1",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xe684",
+      "pc": "0x300e684",
+      "before": "80e238ee",
+      "after": "06e0e4b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6a0",
+      "pc": "0x300e6a0",
+      "before": "80e22aee",
+      "after": "06e0d6b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6aa",
+      "pc": "0x300e6aa",
+      "before": "80e225ee",
+      "after": "06e0d1b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6b4",
+      "pc": "0x300e6b4",
+      "before": "80e220ee",
+      "after": "06e0ccb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6be",
+      "pc": "0x300e6be",
+      "before": "80e21bee",
+      "after": "06e0c7b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6ca",
+      "pc": "0x300e6ca",
+      "before": "80e215ee",
+      "after": "06e0c1b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6d4",
+      "pc": "0x300e6d4",
+      "before": "80e210ee",
+      "after": "06e0bcb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6de",
+      "pc": "0x300e6de",
+      "before": "80e20bee",
+      "after": "06e0b7b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe6f8",
+      "pc": "0x300e6f8",
+      "before": "80e2feed",
+      "after": "06e0aab0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe702",
+      "pc": "0x300e702",
+      "before": "80e2f9ed",
+      "after": "06e0a5b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe70c",
+      "pc": "0x300e70c",
+      "before": "80e2f4ed",
+      "after": "06e0a0b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe714",
+      "pc": "0x300e714",
+      "before": "80e2f0ed",
+      "after": "06e09cb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe71c",
+      "pc": "0x300e71c",
+      "before": "80e2eced",
+      "after": "06e098b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe726",
+      "pc": "0x300e726",
+      "before": "80e2e7ed",
+      "after": "06e093b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe730",
+      "pc": "0x300e730",
+      "before": "80e2e2ed",
+      "after": "06e08eb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe73c",
+      "pc": "0x300e73c",
+      "before": "80e2dced",
+      "after": "06e088b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe746",
+      "pc": "0x300e746",
+      "before": "80e2d7ed",
+      "after": "06e083b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe750",
+      "pc": "0x300e750",
+      "before": "80e2d2ed",
+      "after": "06e07eb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe75a",
+      "pc": "0x300e75a",
+      "before": "80e2cded",
+      "after": "06e079b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe764",
+      "pc": "0x300e764",
+      "before": "80e2c8ed",
+      "after": "06e074b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe76e",
+      "pc": "0x300e76e",
+      "before": "80e2c3ed",
+      "after": "06e06fb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe778",
+      "pc": "0x300e778",
+      "before": "80e2beed",
+      "after": "06e06ab0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe782",
+      "pc": "0x300e782",
+      "before": "80e2b9ed",
+      "after": "06e065b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe78c",
+      "pc": "0x300e78c",
+      "before": "80e2b4ed",
+      "after": "06e060b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7b0",
+      "pc": "0x300e7b0",
+      "before": "80e2a2ed",
+      "after": "06e04eb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7bc",
+      "pc": "0x300e7bc",
+      "before": "80e29ced",
+      "after": "06e048b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7c8",
+      "pc": "0x300e7c8",
+      "before": "80e296ed",
+      "after": "06e042b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7d4",
+      "pc": "0x300e7d4",
+      "before": "80e290ed",
+      "after": "06e03cb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7e6",
+      "pc": "0x300e7e6",
+      "before": "80e287ed",
+      "after": "06e033b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe7f4",
+      "pc": "0x300e7f4",
+      "before": "80e280ed",
+      "after": "06e02cb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe804",
+      "pc": "0x300e804",
+      "before": "80e278ed",
+      "after": "06e024b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe80e",
+      "pc": "0x300e80e",
+      "before": "80e273ed",
+      "after": "06e01fb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe81a",
+      "pc": "0x300e81a",
+      "before": "80e26ded",
+      "after": "06e019b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe828",
+      "pc": "0x300e828",
+      "before": "80e28aed",
+      "after": "06e02eb0",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xe836",
+      "pc": "0x300e836",
+      "before": "80e25fed",
+      "after": "06e00bb0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe840",
+      "pc": "0x300e840",
+      "before": "80e27eed",
+      "after": "06e022b0",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xe84c",
+      "pc": "0x300e84c",
+      "before": "80e254ed",
+      "after": "06e000b0",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe858",
+      "pc": "0x300e858",
+      "before": "80e272ed",
+      "after": "06e016b0",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xe866",
+      "pc": "0x300e866",
+      "before": "80e247ed",
+      "after": "06e0f3af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe874",
+      "pc": "0x300e874",
+      "before": "80e240ed",
+      "after": "06e0ecaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe87e",
+      "pc": "0x300e87e",
+      "before": "80e23bed",
+      "after": "06e0e7af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe88c",
+      "pc": "0x300e88c",
+      "before": "80e234ed",
+      "after": "06e0e0af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe896",
+      "pc": "0x300e896",
+      "before": "80e22fed",
+      "after": "06e0dbaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8b6",
+      "pc": "0x300e8b6",
+      "before": "80e21fed",
+      "after": "06e0cbaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8c2",
+      "pc": "0x300e8c2",
+      "before": "80e219ed",
+      "after": "06e0c5af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8ce",
+      "pc": "0x300e8ce",
+      "before": "80e213ed",
+      "after": "06e0bfaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8da",
+      "pc": "0x300e8da",
+      "before": "80e20ded",
+      "after": "06e0b9af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8e6",
+      "pc": "0x300e8e6",
+      "before": "80e207ed",
+      "after": "06e0b3af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8f4",
+      "pc": "0x300e8f4",
+      "before": "80e200ed",
+      "after": "06e0acaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe8fe",
+      "pc": "0x300e8fe",
+      "before": "80e2fbec",
+      "after": "06e0a7af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe906",
+      "pc": "0x300e906",
+      "before": "80e2f7ec",
+      "after": "06e0a3af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe910",
+      "pc": "0x300e910",
+      "before": "80e2f2ec",
+      "after": "06e09eaf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe91e",
+      "pc": "0x300e91e",
+      "before": "80e2ebec",
+      "after": "06e097af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe92a",
+      "pc": "0x300e92a",
+      "before": "80e2e5ec",
+      "after": "06e091af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe934",
+      "pc": "0x300e934",
+      "before": "80e2e0ec",
+      "after": "06e08caf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xe944",
+      "pc": "0x300e944",
+      "before": "80e2d8ec",
+      "after": "06e084af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea12",
+      "pc": "0x300ea12",
+      "before": "80e271ec",
+      "after": "06e01daf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea1a",
+      "pc": "0x300ea1a",
+      "before": "80e26dec",
+      "after": "06e019af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea22",
+      "pc": "0x300ea22",
+      "before": "80e269ec",
+      "after": "06e015af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea32",
+      "pc": "0x300ea32",
+      "before": "80e261ec",
+      "after": "06e00daf",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea3a",
+      "pc": "0x300ea3a",
+      "before": "80e25dec",
+      "after": "06e009af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea42",
+      "pc": "0x300ea42",
+      "before": "80e259ec",
+      "after": "06e005af",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea62",
+      "pc": "0x300ea62",
+      "before": "80e249ec",
+      "after": "06e0f5ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea6c",
+      "pc": "0x300ea6c",
+      "before": "80e244ec",
+      "after": "06e0f0ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea76",
+      "pc": "0x300ea76",
+      "before": "80e23fec",
+      "after": "06e0ebae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea80",
+      "pc": "0x300ea80",
+      "before": "80e23aec",
+      "after": "06e0e6ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea8a",
+      "pc": "0x300ea8a",
+      "before": "80e235ec",
+      "after": "06e0e1ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xea96",
+      "pc": "0x300ea96",
+      "before": "80e22fec",
+      "after": "06e0dbae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeaa0",
+      "pc": "0x300eaa0",
+      "before": "80e22aec",
+      "after": "06e0d6ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeaaa",
+      "pc": "0x300eaaa",
+      "before": "80e225ec",
+      "after": "06e0d1ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeab4",
+      "pc": "0x300eab4",
+      "before": "80e220ec",
+      "after": "06e0ccae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeabe",
+      "pc": "0x300eabe",
+      "before": "80e21bec",
+      "after": "06e0c7ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeaca",
+      "pc": "0x300eaca",
+      "before": "80e215ec",
+      "after": "06e0c1ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xead4",
+      "pc": "0x300ead4",
+      "before": "80e210ec",
+      "after": "06e0bcae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeade",
+      "pc": "0x300eade",
+      "before": "80e20bec",
+      "after": "06e0b7ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeae8",
+      "pc": "0x300eae8",
+      "before": "80e206ec",
+      "after": "06e0b2ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeaf2",
+      "pc": "0x300eaf2",
+      "before": "80e201ec",
+      "after": "06e0adae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeafe",
+      "pc": "0x300eafe",
+      "before": "80e2fbeb",
+      "after": "06e0a7ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb08",
+      "pc": "0x300eb08",
+      "before": "80e2f6eb",
+      "after": "06e0a2ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb14",
+      "pc": "0x300eb14",
+      "before": "80e2f0eb",
+      "after": "06e09cae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb1e",
+      "pc": "0x300eb1e",
+      "before": "80e2ebeb",
+      "after": "06e097ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb28",
+      "pc": "0x300eb28",
+      "before": "80e2e6eb",
+      "after": "06e092ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb32",
+      "pc": "0x300eb32",
+      "before": "80e2e1eb",
+      "after": "06e08dae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb3c",
+      "pc": "0x300eb3c",
+      "before": "80e2dceb",
+      "after": "06e088ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeb48",
+      "pc": "0x300eb48",
+      "before": "80e2faeb",
+      "after": "06e09eae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeb58",
+      "pc": "0x300eb58",
+      "before": "80e2f2eb",
+      "after": "06e096ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeb68",
+      "pc": "0x300eb68",
+      "before": "80e2eaeb",
+      "after": "06e08eae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeb78",
+      "pc": "0x300eb78",
+      "before": "80e2e2eb",
+      "after": "06e086ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeb88",
+      "pc": "0x300eb88",
+      "before": "80e2daeb",
+      "after": "06e07eae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeb98",
+      "pc": "0x300eb98",
+      "before": "80e2d2eb",
+      "after": "06e076ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xebb4",
+      "pc": "0x300ebb4",
+      "before": "80e2c4eb",
+      "after": "06e068ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xebc4",
+      "pc": "0x300ebc4",
+      "before": "80e2bceb",
+      "after": "06e060ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xebd4",
+      "pc": "0x300ebd4",
+      "before": "80e2b4eb",
+      "after": "06e058ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xebe6",
+      "pc": "0x300ebe6",
+      "before": "80e2abeb",
+      "after": "06e04fae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xebfe",
+      "pc": "0x300ebfe",
+      "before": "80e27beb",
+      "after": "06e027ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec16",
+      "pc": "0x300ec16",
+      "before": "80e293eb",
+      "after": "06e037ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec26",
+      "pc": "0x300ec26",
+      "before": "80e267eb",
+      "after": "06e013ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec2e",
+      "pc": "0x300ec2e",
+      "before": "80e287eb",
+      "after": "06e02bae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec3e",
+      "pc": "0x300ec3e",
+      "before": "80e25beb",
+      "after": "06e007ae",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec46",
+      "pc": "0x300ec46",
+      "before": "80e27beb",
+      "after": "06e01fae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec54",
+      "pc": "0x300ec54",
+      "before": "80e250eb",
+      "after": "06e0fcad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec5c",
+      "pc": "0x300ec5c",
+      "before": "80e270eb",
+      "after": "06e014ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec6c",
+      "pc": "0x300ec6c",
+      "before": "80e244eb",
+      "after": "06e0f0ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec74",
+      "pc": "0x300ec74",
+      "before": "80e264eb",
+      "after": "06e008ae",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec84",
+      "pc": "0x300ec84",
+      "before": "80e238eb",
+      "after": "06e0e4ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xec8c",
+      "pc": "0x300ec8c",
+      "before": "80e258eb",
+      "after": "06e0fcad",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xec9c",
+      "pc": "0x300ec9c",
+      "before": "80e22ceb",
+      "after": "06e0d8ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeca4",
+      "pc": "0x300eca4",
+      "before": "80e24ceb",
+      "after": "06e0f0ad",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xecb2",
+      "pc": "0x300ecb2",
+      "before": "80e221eb",
+      "after": "06e0cdad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xecc0",
+      "pc": "0x300ecc0",
+      "before": "80e21aeb",
+      "after": "06e0c6ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xecc8",
+      "pc": "0x300ecc8",
+      "before": "80e216eb",
+      "after": "06e0c2ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xecd2",
+      "pc": "0x300ecd2",
+      "before": "80e211eb",
+      "after": "06e0bdad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xece2",
+      "pc": "0x300ece2",
+      "before": "80e209eb",
+      "after": "06e0b5ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xecec",
+      "pc": "0x300ecec",
+      "before": "80e204eb",
+      "after": "06e0b0ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xecf6",
+      "pc": "0x300ecf6",
+      "before": "80e2ffea",
+      "after": "06e0abad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed00",
+      "pc": "0x300ed00",
+      "before": "80e2faea",
+      "after": "06e0a6ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed0a",
+      "pc": "0x300ed0a",
+      "before": "80e2f5ea",
+      "after": "06e0a1ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed14",
+      "pc": "0x300ed14",
+      "before": "80e2f0ea",
+      "after": "06e09cad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed40",
+      "pc": "0x300ed40",
+      "before": "80e2daea",
+      "after": "06e086ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed4a",
+      "pc": "0x300ed4a",
+      "before": "80e2d5ea",
+      "after": "06e081ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed54",
+      "pc": "0x300ed54",
+      "before": "80e2d0ea",
+      "after": "06e07cad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed5e",
+      "pc": "0x300ed5e",
+      "before": "80e2cbea",
+      "after": "06e077ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed66",
+      "pc": "0x300ed66",
+      "before": "80e2c7ea",
+      "after": "06e073ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed70",
+      "pc": "0x300ed70",
+      "before": "80e2c2ea",
+      "after": "06e06ead",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed7a",
+      "pc": "0x300ed7a",
+      "before": "80e2bdea",
+      "after": "06e069ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed84",
+      "pc": "0x300ed84",
+      "before": "80e2b8ea",
+      "after": "06e064ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed8e",
+      "pc": "0x300ed8e",
+      "before": "80e2b3ea",
+      "after": "06e05fad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xed98",
+      "pc": "0x300ed98",
+      "before": "80e2aeea",
+      "after": "06e05aad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeda2",
+      "pc": "0x300eda2",
+      "before": "80e2a9ea",
+      "after": "06e055ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedac",
+      "pc": "0x300edac",
+      "before": "80e2a4ea",
+      "after": "06e050ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedb6",
+      "pc": "0x300edb6",
+      "before": "80e29fea",
+      "after": "06e04bad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedc0",
+      "pc": "0x300edc0",
+      "before": "80e29aea",
+      "after": "06e046ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedca",
+      "pc": "0x300edca",
+      "before": "80e295ea",
+      "after": "06e041ad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedd4",
+      "pc": "0x300edd4",
+      "before": "80e290ea",
+      "after": "06e03cad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xede2",
+      "pc": "0x300ede2",
+      "before": "80e2adea",
+      "after": "06e051ad",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xedf4",
+      "pc": "0x300edf4",
+      "before": "80e280ea",
+      "after": "06e02cad",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xedfa",
+      "pc": "0x300edfa",
+      "before": "80e2a1ea",
+      "after": "06e045ad",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeed4",
+      "pc": "0x300eed4",
+      "before": "80e234ea",
+      "after": "06e0d8ac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeef0",
+      "pc": "0x300eef0",
+      "before": "80e226ea",
+      "after": "06e0caac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xeefe",
+      "pc": "0x300eefe",
+      "before": "80e2fbe9",
+      "after": "06e0a7ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xef22",
+      "pc": "0x300ef22",
+      "before": "80e2e9e9",
+      "after": "06e095ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xef32",
+      "pc": "0x300ef32",
+      "before": "80e2e1e9",
+      "after": "06e08dac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xef48",
+      "pc": "0x300ef48",
+      "before": "80e2fae9",
+      "after": "06e09eac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xef56",
+      "pc": "0x300ef56",
+      "before": "80e2f3e9",
+      "after": "06e097ac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xef64",
+      "pc": "0x300ef64",
+      "before": "80e2ece9",
+      "after": "06e090ac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xefa6",
+      "pc": "0x300efa6",
+      "before": "80e2cbe9",
+      "after": "06e06fac",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0xefd8",
+      "pc": "0x300efd8",
+      "before": "80e28ee9",
+      "after": "06e03aac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xefe2",
+      "pc": "0x300efe2",
+      "before": "80e289e9",
+      "after": "06e035ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xefea",
+      "pc": "0x300efea",
+      "before": "80e285e9",
+      "after": "06e031ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeff4",
+      "pc": "0x300eff4",
+      "before": "80e280e9",
+      "after": "06e02cac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xeffe",
+      "pc": "0x300effe",
+      "before": "80e27be9",
+      "after": "06e027ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf008",
+      "pc": "0x300f008",
+      "before": "80e276e9",
+      "after": "06e022ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf01a",
+      "pc": "0x300f01a",
+      "before": "80e26de9",
+      "after": "06e019ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf042",
+      "pc": "0x300f042",
+      "before": "80e259e9",
+      "after": "06e005ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf04a",
+      "pc": "0x300f04a",
+      "before": "80e255e9",
+      "after": "06e001ac",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf056",
+      "pc": "0x300f056",
+      "before": "80e24fe9",
+      "after": "06e0fbab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf05e",
+      "pc": "0x300f05e",
+      "before": "80e24be9",
+      "after": "06e0f7ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf06e",
+      "pc": "0x300f06e",
+      "before": "80e243e9",
+      "after": "06e0efab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf078",
+      "pc": "0x300f078",
+      "before": "80e23ee9",
+      "after": "06e0eaab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf082",
+      "pc": "0x300f082",
+      "before": "80e239e9",
+      "after": "06e0e5ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf08c",
+      "pc": "0x300f08c",
+      "before": "80e234e9",
+      "after": "06e0e0ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf096",
+      "pc": "0x300f096",
+      "before": "80e22fe9",
+      "after": "06e0dbab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0a0",
+      "pc": "0x300f0a0",
+      "before": "80e22ae9",
+      "after": "06e0d6ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0aa",
+      "pc": "0x300f0aa",
+      "before": "80e225e9",
+      "after": "06e0d1ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0b4",
+      "pc": "0x300f0b4",
+      "before": "80e220e9",
+      "after": "06e0ccab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0be",
+      "pc": "0x300f0be",
+      "before": "80e21be9",
+      "after": "06e0c7ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0c8",
+      "pc": "0x300f0c8",
+      "before": "80e216e9",
+      "after": "06e0c2ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0d2",
+      "pc": "0x300f0d2",
+      "before": "80e211e9",
+      "after": "06e0bdab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0dc",
+      "pc": "0x300f0dc",
+      "before": "80e20ce9",
+      "after": "06e0b8ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0e6",
+      "pc": "0x300f0e6",
+      "before": "80e207e9",
+      "after": "06e0b3ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0f0",
+      "pc": "0x300f0f0",
+      "before": "80e202e9",
+      "after": "06e0aeab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf0fa",
+      "pc": "0x300f0fa",
+      "before": "80e2fde8",
+      "after": "06e0a9ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf104",
+      "pc": "0x300f104",
+      "before": "80e2f8e8",
+      "after": "06e0a4ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf114",
+      "pc": "0x300f114",
+      "before": "80e2f0e8",
+      "after": "06e09cab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf11e",
+      "pc": "0x300f11e",
+      "before": "80e2ebe8",
+      "after": "06e097ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf12a",
+      "pc": "0x300f12a",
+      "before": "80e2e5e8",
+      "after": "06e091ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf136",
+      "pc": "0x300f136",
+      "before": "80e2dfe8",
+      "after": "06e08bab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf140",
+      "pc": "0x300f140",
+      "before": "80e2dae8",
+      "after": "06e086ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf14a",
+      "pc": "0x300f14a",
+      "before": "80e2d5e8",
+      "after": "06e081ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf154",
+      "pc": "0x300f154",
+      "before": "80e2d0e8",
+      "after": "06e07cab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf164",
+      "pc": "0x300f164",
+      "before": "80e2c8e8",
+      "after": "06e074ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf174",
+      "pc": "0x300f174",
+      "before": "80e2c0e8",
+      "after": "06e06cab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf17e",
+      "pc": "0x300f17e",
+      "before": "80e2bbe8",
+      "after": "06e067ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf188",
+      "pc": "0x300f188",
+      "before": "80e2b6e8",
+      "after": "06e062ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf192",
+      "pc": "0x300f192",
+      "before": "80e2b1e8",
+      "after": "06e05dab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf1ac",
+      "pc": "0x300f1ac",
+      "before": "80e2a4e8",
+      "after": "06e050ab",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf27c",
+      "pc": "0x300f27c",
+      "before": "80e23ce8",
+      "after": "06e0e8aa",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf2d4",
+      "pc": "0x300f2d4",
+      "before": "80e210e8",
+      "after": "06e0bcaa",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf2de",
+      "pc": "0x300f2de",
+      "before": "80e20be8",
+      "after": "06e0b7aa",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0xf2ea",
+      "pc": "0x300f2ea",
+      "before": "80e205e8",
+      "after": "06e0b1aa",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x13a2e",
+      "pc": "0x3013a2e",
+      "before": "80e263c4",
+      "after": "06e00f87",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x13a38",
+      "pc": "0x3013a38",
+      "before": "80e25ec4",
+      "after": "06e00a87",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x1beb2",
+      "pc": "0x301beb2",
+      "before": "80e24582",
+      "after": "06e0e944",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x1bede",
+      "pc": "0x301bede",
+      "before": "80e20b82",
+      "after": "06e0b744",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x1c080",
+      "pc": "0x301c080",
+      "before": "80e23a81",
+      "after": "06e0e643",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x2fa14",
+      "pc": "0x302fa14",
+      "before": "7fe270e4",
+      "after": "05e01ca7",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x2fae8",
+      "pc": "0x302fae8",
+      "before": "7fe206e4",
+      "after": "05e0b2a6",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x2fccc",
+      "pc": "0x302fccc",
+      "before": "7fe214e3",
+      "after": "05e0c0a5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x2fd90",
+      "pc": "0x302fd90",
+      "before": "7fe2b2e2",
+      "after": "05e05ea5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54b80",
+      "pc": "0x3054b80",
+      "before": "7ee2babb",
+      "after": "04e0667e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54b8c",
+      "pc": "0x3054b8c",
+      "before": "7ee2b4bb",
+      "after": "04e0607e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54b96",
+      "pc": "0x3054b96",
+      "before": "7ee2afbb",
+      "after": "04e05b7e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54bc4",
+      "pc": "0x3054bc4",
+      "before": "7ee298bb",
+      "after": "04e0447e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54bdc",
+      "pc": "0x3054bdc",
+      "before": "7ee28cbb",
+      "after": "04e0387e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54be8",
+      "pc": "0x3054be8",
+      "before": "7ee286bb",
+      "after": "04e0327e",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54d6c",
+      "pc": "0x3054d6c",
+      "before": "7ee2c4ba",
+      "after": "04e0707d",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x54d84",
+      "pc": "0x3054d84",
+      "before": "7ee2b8ba",
+      "after": "04e0647d",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x59578",
+      "pc": "0x3059578",
+      "before": "7ee2be96",
+      "after": "04e06a59",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x595d2",
+      "pc": "0x30595d2",
+      "before": "7ee29196",
+      "after": "04e03d59",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x5bc80",
+      "pc": "0x305bc80",
+      "before": "7ee23a83",
+      "after": "04e0e645",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x5bf0c",
+      "pc": "0x305bf0c",
+      "before": "7ee2f481",
+      "after": "04e0a044",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x5f9b4",
+      "pc": "0x305f9b4",
+      "before": "7ee2a064",
+      "after": "04e04c27",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x5fa42",
+      "pc": "0x305fa42",
+      "before": "7ee25964",
+      "after": "04e00527",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x5fa6e",
+      "pc": "0x305fa6e",
+      "before": "7ee24364",
+      "after": "04e0ef26",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x60ee6",
+      "pc": "0x3060ee6",
+      "before": "7ee2075a",
+      "after": "04e0b31c",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x60ff0",
+      "pc": "0x3060ff0",
+      "before": "7ee28259",
+      "after": "04e02e1c",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x63cbe",
+      "pc": "0x3063cbe",
+      "before": "7ee21b43",
+      "after": "04e0c705",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x63d96",
+      "pc": "0x3063d96",
+      "before": "7ee2af42",
+      "after": "04e05b05",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64066",
+      "pc": "0x3064066",
+      "before": "7ee26b41",
+      "after": "04e00f04",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x64542",
+      "pc": "0x3064542",
+      "before": "7ee2d93e",
+      "after": "04e08501",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64554",
+      "pc": "0x3064554",
+      "before": "7ee2d03e",
+      "after": "04e07c01",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6455e",
+      "pc": "0x306455e",
+      "before": "7ee2cb3e",
+      "after": "04e07701",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64920",
+      "pc": "0x3064920",
+      "before": "7ee2ea3c",
+      "after": "03e096ff",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x649c0",
+      "pc": "0x30649c0",
+      "before": "7ee29a3c",
+      "after": "03e046ff",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64a0c",
+      "pc": "0x3064a0c",
+      "before": "7ee2743c",
+      "after": "03e020ff",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64afe",
+      "pc": "0x3064afe",
+      "before": "7ee2fb3b",
+      "after": "03e0a7fe",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64b98",
+      "pc": "0x3064b98",
+      "before": "7ee2ae3b",
+      "after": "03e05afe",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x64bec",
+      "pc": "0x3064bec",
+      "before": "7ee2843b",
+      "after": "03e030fe",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x66f54",
+      "pc": "0x3066f54",
+      "before": "7ee2d029",
+      "after": "03e07cec",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x66fbc",
+      "pc": "0x3066fbc",
+      "before": "7ee29c29",
+      "after": "03e048ec",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6702e",
+      "pc": "0x306702e",
+      "before": "7ee26329",
+      "after": "03e00fec",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67086",
+      "pc": "0x3067086",
+      "before": "7ee23729",
+      "after": "03e0e3eb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x671c8",
+      "pc": "0x30671c8",
+      "before": "7ee29628",
+      "after": "03e042eb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x671d4",
+      "pc": "0x30671d4",
+      "before": "7ee29028",
+      "after": "03e03ceb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x671e0",
+      "pc": "0x30671e0",
+      "before": "7ee28a28",
+      "after": "03e036eb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x671ec",
+      "pc": "0x30671ec",
+      "before": "7ee28428",
+      "after": "03e030eb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x671f6",
+      "pc": "0x30671f6",
+      "before": "7ee27f28",
+      "after": "03e02beb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67200",
+      "pc": "0x3067200",
+      "before": "7ee27a28",
+      "after": "03e026eb",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x673e2",
+      "pc": "0x30673e2",
+      "before": "7ee28927",
+      "after": "03e035ea",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x673ec",
+      "pc": "0x30673ec",
+      "before": "7ee28427",
+      "after": "03e030ea",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x674e8",
+      "pc": "0x30674e8",
+      "before": "7ee20627",
+      "after": "03e0b2e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x674f2",
+      "pc": "0x30674f2",
+      "before": "7ee20127",
+      "after": "03e0ade9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x674fc",
+      "pc": "0x30674fc",
+      "before": "7ee2fc26",
+      "after": "03e0a8e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6750c",
+      "pc": "0x306750c",
+      "before": "7ee2f426",
+      "after": "03e0a0e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6751a",
+      "pc": "0x306751a",
+      "before": "7ee2ed26",
+      "after": "03e099e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67524",
+      "pc": "0x3067524",
+      "before": "7ee2e826",
+      "after": "03e094e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6752e",
+      "pc": "0x306752e",
+      "before": "7ee2e326",
+      "after": "03e08fe9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67538",
+      "pc": "0x3067538",
+      "before": "7ee2de26",
+      "after": "03e08ae9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67542",
+      "pc": "0x3067542",
+      "before": "7ee2d926",
+      "after": "03e085e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6754c",
+      "pc": "0x306754c",
+      "before": "7ee2d426",
+      "after": "03e080e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67554",
+      "pc": "0x3067554",
+      "before": "7ee2d026",
+      "after": "03e07ce9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6755e",
+      "pc": "0x306755e",
+      "before": "7ee2cb26",
+      "after": "03e077e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67566",
+      "pc": "0x3067566",
+      "before": "7ee2c726",
+      "after": "03e073e9",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x678f8",
+      "pc": "0x30678f8",
+      "before": "7ee22225",
+      "after": "03e0c6e7",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67900",
+      "pc": "0x3067900",
+      "before": "7ee21e25",
+      "after": "03e0c2e7",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67976",
+      "pc": "0x3067976",
+      "before": "7ee2e324",
+      "after": "03e087e7",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67990",
+      "pc": "0x3067990",
+      "before": "7ee2d624",
+      "after": "03e07ae7",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x679da",
+      "pc": "0x30679da",
+      "before": "7ee28d24",
+      "after": "03e039e7",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x679e4",
+      "pc": "0x30679e4",
+      "before": "7ee28824",
+      "after": "03e034e7",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67a48",
+      "pc": "0x3067a48",
+      "before": "7ee25624",
+      "after": "03e002e7",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67a52",
+      "pc": "0x3067a52",
+      "before": "7ee25124",
+      "after": "03e0fde6",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67c74",
+      "pc": "0x3067c74",
+      "before": "7ee24023",
+      "after": "03e0ece5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67c7e",
+      "pc": "0x3067c7e",
+      "before": "7ee23b23",
+      "after": "03e0e7e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67cb2",
+      "pc": "0x3067cb2",
+      "before": "7ee24523",
+      "after": "03e0e9e5",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67cbc",
+      "pc": "0x3067cbc",
+      "before": "7ee21c23",
+      "after": "03e0c8e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67cc2",
+      "pc": "0x3067cc2",
+      "before": "7ee23d23",
+      "after": "03e0e1e5",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67cf0",
+      "pc": "0x3067cf0",
+      "before": "7ee20223",
+      "after": "03e0aee5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67cf6",
+      "pc": "0x3067cf6",
+      "before": "7ee22323",
+      "after": "03e0c7e5",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67d00",
+      "pc": "0x3067d00",
+      "before": "7ee2fa22",
+      "after": "03e0a6e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d0a",
+      "pc": "0x3067d0a",
+      "before": "7ee2f522",
+      "after": "03e0a1e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d14",
+      "pc": "0x3067d14",
+      "before": "7ee2f022",
+      "after": "03e09ce5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d1c",
+      "pc": "0x3067d1c",
+      "before": "7ee2ec22",
+      "after": "03e098e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d2c",
+      "pc": "0x3067d2c",
+      "before": "7ee2e422",
+      "after": "03e090e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d34",
+      "pc": "0x3067d34",
+      "before": "7ee2e022",
+      "after": "03e08ce5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d3c",
+      "pc": "0x3067d3c",
+      "before": "7ee2dc22",
+      "after": "03e088e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d46",
+      "pc": "0x3067d46",
+      "before": "7ee2d722",
+      "after": "03e083e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d50",
+      "pc": "0x3067d50",
+      "before": "7ee2d222",
+      "after": "03e07ee5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d58",
+      "pc": "0x3067d58",
+      "before": "7ee2ce22",
+      "after": "03e07ae5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d6c",
+      "pc": "0x3067d6c",
+      "before": "7ee2c422",
+      "after": "03e070e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d7e",
+      "pc": "0x3067d7e",
+      "before": "7ee2bb22",
+      "after": "03e067e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67d88",
+      "pc": "0x3067d88",
+      "before": "7ee2b622",
+      "after": "03e062e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67da0",
+      "pc": "0x3067da0",
+      "before": "7ee2ce22",
+      "after": "03e072e5",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67db0",
+      "pc": "0x3067db0",
+      "before": "7ee2a222",
+      "after": "03e04ee5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67db6",
+      "pc": "0x3067db6",
+      "before": "7ee2c322",
+      "after": "03e067e5",
+      "symbol": "trace_rf_read"
+    },
+    {
+      "offset": "0x67ddc",
+      "pc": "0x3067ddc",
+      "before": "7ee28c22",
+      "after": "03e038e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67de4",
+      "pc": "0x3067de4",
+      "before": "7ee28822",
+      "after": "03e034e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67dec",
+      "pc": "0x3067dec",
+      "before": "7ee28422",
+      "after": "03e030e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67df4",
+      "pc": "0x3067df4",
+      "before": "7ee28022",
+      "after": "03e02ce5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67dfc",
+      "pc": "0x3067dfc",
+      "before": "7ee27c22",
+      "after": "03e028e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e04",
+      "pc": "0x3067e04",
+      "before": "7ee27822",
+      "after": "03e024e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e0c",
+      "pc": "0x3067e0c",
+      "before": "7ee27422",
+      "after": "03e020e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e16",
+      "pc": "0x3067e16",
+      "before": "7ee26f22",
+      "after": "03e01be5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e20",
+      "pc": "0x3067e20",
+      "before": "7ee26a22",
+      "after": "03e016e5",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e54",
+      "pc": "0x3067e54",
+      "before": "7ee25022",
+      "after": "03e0fce4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x67e5e",
+      "pc": "0x3067e5e",
+      "before": "7ee24b22",
+      "after": "03e0f7e4",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6830e",
+      "pc": "0x306830e",
+      "before": "7ee2f31f",
+      "after": "03e09fe2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6832a",
+      "pc": "0x306832a",
+      "before": "7ee2e51f",
+      "after": "03e091e2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x68334",
+      "pc": "0x3068334",
+      "before": "7ee2e01f",
+      "after": "03e08ce2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x6838e",
+      "pc": "0x306838e",
+      "before": "7ee2b31f",
+      "after": "03e05fe2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x683de",
+      "pc": "0x30683de",
+      "before": "7ee28b1f",
+      "after": "03e037e2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x683fa",
+      "pc": "0x30683fa",
+      "before": "7ee27d1f",
+      "after": "03e029e2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x68404",
+      "pc": "0x3068404",
+      "before": "7ee2781f",
+      "after": "03e024e2",
+      "symbol": "trace_rf_write"
+    },
+    {
+      "offset": "0x68444",
+      "pc": "0x3068444",
+      "before": "7ee2581f",
+      "after": "03e004e2",
+      "symbol": "trace_rf_write"
+    }
+  ]
+}

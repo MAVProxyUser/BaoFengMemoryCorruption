@@ -1,0 +1,212 @@
+{
+  "repository": "https://github.com/M7OCM/DM-32UV",
+  "branches": {
+    "original": "8adda786178b95120118b154d7609fbb44612e9b",
+    "hr-vocoder": "2380f5b759c4a0da1a52266f2686b241c3f7dc69",
+    "official": "4664251c5dd8787e1fbc6c4813dc1dd9a30d1509"
+  },
+  "images": [
+    {
+      "family": "original",
+      "version": "DM32.01.01.032",
+      "path": "stock-images/DM32.01.01.032-5ee2cb549792.bin",
+      "bytes": 872708,
+      "sha256": "5ee2cb549792d5596fa50bb826613cde212e38f58b10b0084fdfd7b6032ec44d",
+      "git_blob": "bf943b479235c583223eb13d2846880d21281056",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.032.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.037",
+      "path": "stock-images/DM32.01.01.037-249bcd25a021.bin",
+      "bytes": 867280,
+      "sha256": "249bcd25a021bb5e384633232c3a2da5fb5cf0881d08fc4ab573faaf3a1fb28a",
+      "git_blob": "6ab26d38449ef3654e66b5f6a3928c7755e5a012",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.037.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.039",
+      "path": "stock-images/DM32.01.01.039-101dd348b11b.bin",
+      "bytes": 868572,
+      "sha256": "101dd348b11b21ba67274d40e1b2cc8248863e442c7da0471bc9f7db09f61f6b",
+      "git_blob": "1c7961198eb449546bd10e4a6efe2ca84c1d1c91",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.039.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.040",
+      "path": "stock-images/DM32.01.01.040-016962d82b92.bin",
+      "bytes": 868588,
+      "sha256": "016962d82b926e489e729abee46b13f97d223f8e97e07fe3b8bcba1dd1e37058",
+      "git_blob": "604b5e86ce505acac007b1600ca1f6b884bacfbd",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.040.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.046",
+      "path": "stock-images/DM32.01.01.046-ab21bc8dedb2.bin",
+      "bytes": 868984,
+      "sha256": "ab21bc8dedb225a3e48c72e07af029fd0c453f00018f3b83a062fd0b9a3e3049",
+      "git_blob": "444f87e9f8fb9f24cfe064478f391643b53a008a",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.046.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.047",
+      "path": "stock-images/DM32.01.01.047-7c045763c5b9.bin",
+      "bytes": 869748,
+      "sha256": "7c045763c5b98c85836e932d9b4612f2c97fe67f5a4893ff564ecff27cfe1005",
+      "git_blob": "e59df7a2a4dee38c129c6b48f48b10ac7640e237",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.047.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.01.049",
+      "path": "stock-images/DM32.01.01.049-03107b6f600e.bin",
+      "bytes": 869688,
+      "sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+      "git_blob": "24af90e7b57360992b4f8f7a2e9c2b687859a799",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.01.049.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.02.046",
+      "path": "stock-images/DM32.01.02.046-1930cbe7c8ae.bin",
+      "bytes": 868952,
+      "sha256": "1930cbe7c8ae173badff868f5e6f1f754f8601956965696d1de4ce48433cbc93",
+      "git_blob": "0c1227eaecba0be2a56d652824945f4c826b9de1",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.02.046.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.01.L01.048",
+      "path": "stock-images/DM32.01.L01.048-fda860febfcf.bin",
+      "bytes": 860416,
+      "sha256": "fda860febfcf1a234eed7fa73272112891074aac83746e4f8dfe224a2a700f8f",
+      "git_blob": "e36cdb2d991836792a065ba9f32f85e1a2419477",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32.01.L01.048.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.NRF.02.049",
+      "path": "stock-images/DM32.NRF.02.049-a8a5fc80e711.bin",
+      "bytes": 874028,
+      "sha256": "a8a5fc80e7116e8e8c9926f9c5e6d56a72689d70e09db3f0fec57b3a01ec4a31",
+      "git_blob": "f13e9fc0a4041dd2b2cb5a19a54a100d9a9a7867",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32_Fanti_049_20251106.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.NRF.01.049",
+      "path": "stock-images/DM32.NRF.01.049-aff6b4dc09dc.bin",
+      "bytes": 873964,
+      "sha256": "aff6b4dc09dcce45847173defba26e94157cc628af86826e21e5af227bdc52dd",
+      "git_blob": "4a238716fef4d658d3e926afe217d01c02cca2d4",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32_NRF_049_20251017.bin",
+      "archive_member": null
+    },
+    {
+      "family": "original",
+      "version": "DM32.NRFB.01.050",
+      "path": "stock-images/DM32.NRFB.01.050-6e7b9b9379b8.bin",
+      "bytes": 872424,
+      "sha256": "6e7b9b9379b88b37a797153fbefe8f00f433c77e7ccda1c170aa397acbf6171e",
+      "git_blob": "a4c478fd82ebd97069e12df1692e7a364631bfe7",
+      "source_commit": "8adda786178b95120118b154d7609fbb44612e9b",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/New-Hardware-version-DM32_NRFB_050_20260529.bin",
+      "archive_member": null
+    },
+    {
+      "family": "hr-vocoder",
+      "version": "DM32.00.01.034",
+      "path": "stock-images/DM32.00.01.034-0a5ac843a930.bin",
+      "bytes": 887908,
+      "sha256": "0a5ac843a930a619ac0207af37cd2e396e4514dac44fc9ce825dc0c500dd53a5",
+      "git_blob": "cf13b92d291e25a65655833932057410fada40ed",
+      "source_commit": "2380f5b759c4a0da1a52266f2686b241c3f7dc69",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/2380f5b759c4a0da1a52266f2686b241c3f7dc69/DM32.00.01.034HRVocoder.bin",
+      "archive_member": null
+    },
+    {
+      "family": "hr-vocoder",
+      "version": "DM32.00.01.037",
+      "path": "stock-images/DM32.00.01.037-c3d8c5b1e26a.bin",
+      "bytes": 888668,
+      "sha256": "c3d8c5b1e26a2ec38a6f36525ebb434f1bab9e3089f5ecf5cd37563a96a8830c",
+      "git_blob": "58434ebaeb4fc6d64d48650e281cb08d52d30eec",
+      "source_commit": "2380f5b759c4a0da1a52266f2686b241c3f7dc69",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/2380f5b759c4a0da1a52266f2686b241c3f7dc69/DM32.00.01.037HRVocoder.bin",
+      "archive_member": null
+    },
+    {
+      "family": "hr-vocoder",
+      "version": "DM32.00.01.046",
+      "path": "stock-images/DM32.00.01.046-f8484c13c994.bin",
+      "bytes": 890516,
+      "sha256": "f8484c13c994e920649d7b7bc2b98a98a76cfd0836865e5995a00627fc0c2887",
+      "git_blob": "9f99bd03c8c55573cc570ace5feeeac9c5858593",
+      "source_commit": "2380f5b759c4a0da1a52266f2686b241c3f7dc69",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/2380f5b759c4a0da1a52266f2686b241c3f7dc69/DM32.00.01.046HRVocoder.bin",
+      "archive_member": null
+    },
+    {
+      "family": "official",
+      "version": "DM32.01.L01.048",
+      "path": "stock-images/DM32.01.L01.048-fda860febfcf.bin",
+      "bytes": 860416,
+      "sha256": "fda860febfcf1a234eed7fa73272112891074aac83746e4f8dfe224a2a700f8f",
+      "git_blob": "592f5a3ec9ab06a4c2543a0a4834e476d4e5063e",
+      "source_commit": "4664251c5dd8787e1fbc6c4813dc1dd9a30d1509",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/4664251c5dd8787e1fbc6c4813dc1dd9a30d1509/Baofeng_DM-32_UV_Firmware_20250822.zip",
+      "archive_member": "Baofeng_DM-32_UV_Firmware_20250822.zip!DM32_L01_048_20250821.bin"
+    },
+    {
+      "family": "official",
+      "version": "DM32.01.01.046",
+      "path": "stock-images/DM32.01.01.046-ab21bc8dedb2.bin",
+      "bytes": 868984,
+      "sha256": "ab21bc8dedb225a3e48c72e07af029fd0c453f00018f3b83a062fd0b9a3e3049",
+      "git_blob": "ae75d08aa617158eeecfb5029cb49961ffacad74",
+      "source_commit": "4664251c5dd8787e1fbc6c4813dc1dd9a30d1509",
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/4664251c5dd8787e1fbc6c4813dc1dd9a30d1509/Baofeng_DM_32UV_Firmware_046_20250327.zip",
+      "archive_member": "Baofeng_DM_32UV_Firmware_046_20250327.zip!DM32_046_20250327.bin"
+    },
+    {
+      "family": "hr-vocoder",
+      "version": "DM32.00.01.048",
+      "path": "stock-images/DM32.00.01.048-c7c46f9f131f.bin",
+      "bytes": 860416,
+      "sha256": "c7c46f9f131f062eec29ec8dec12169cae80f2bfb87a1b6f1dfa28debda11c84",
+      "source_url": "https://github.com/awkaplan/dm32uv-re/blob/024a0a9ad269f725d24534d355b0f5c975ddb292/data/firmware/DM32.00.01.048.bin",
+      "source_commit": "024a0a9ad269f725d24534d355b0f5c975ddb292"
+    }
+  ],
+  "excluded_variants": [
+    {
+      "source_url": "https://raw.githubusercontent.com/M7OCM/DM-32UV/8adda786178b95120118b154d7609fbb44612e9b/DM32_049_no_check_ALPU.zip",
+      "reason": "modified authentication-bypass image, outside the stock-firmware catalog"
+    }
+  ]
+}

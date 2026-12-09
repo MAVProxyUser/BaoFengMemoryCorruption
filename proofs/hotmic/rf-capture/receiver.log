@@ -1,0 +1,81 @@
+call hackrf_set_sample_rate(8000000 Hz/8.000 MHz)
+call hackrf_set_baseband_filter_bandwidth(1750000 Hz/1.750 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(145275000 Hz/145.275 MHz)
+call hackrf_set_amp_enable(0)
+call hackrf_set_antenna_enable(0)
+samples_to_xfer 480000000/480Mio
+Stop with Ctrl-C
+16.0 MB / 1.004 sec = 15.9 MB/second, average power -35.1 dBfs, 16160 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.996 sec = 16.1 MB/second, average power -35.1 dBfs, 13760 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 6336 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -35.1 dBfs, 6400 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 15936 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 8992 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 18336 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 6432 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 20288 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 13024 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 14240 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -35.1 dBfs, 16192 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 7712 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -35.1 dBfs, 18848 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -27.3 dBfs, 9696 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -20.2 dBfs, 20832 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -14.4 dBfs, 12096 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.999 sec = 16.0 MB/second, average power -13.9 dBfs, 6368 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -14.1 dBfs, 12768 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -13.1 dBfs, 20608 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -12.5 dBfs, 9920 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -11.0 dBfs, 9632 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.4 dBfs, 13216 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -8.7 dBfs, 6752 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -8.8 dBfs, 21216 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -8.1 dBfs, 7360 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.7 dBfs, 21152 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.6 dBfs, 10784 bytes free in buffer, 0 overruns, longest 0 bytes
+16.3 MB / 1.000 sec = 16.2 MB/second, average power -7.5 dBfs, 6624 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.5 dBfs, 17888 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.4 dBfs, 9184 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.5 dBfs, 6656 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.4 dBfs, 11264 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.5 dBfs, 13952 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.2 dBfs, 8192 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.9 dBfs, 21600 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.999 sec = 16.0 MB/second, average power -7.2 dBfs, 16416 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -7.4 dBfs, 19552 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -9.9 dBfs, 20352 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -9.9 dBfs, 9920 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.999 sec = 16.0 MB/second, average power -8.7 dBfs, 20544 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.8 dBfs, 19328 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -10.1 dBfs, 20096 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.2 dBfs, 14848 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.999 sec = 16.0 MB/second, average power -10.1 dBfs, 9376 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.3 dBfs, 19136 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.3 dBfs, 15328 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.001 sec = 16.0 MB/second, average power -10.2 dBfs, 18688 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.4 dBfs, 10720 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.3 dBfs, 18592 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.1 dBfs, 6944 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.3 dBfs, 18496 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.8 dBfs, 14528 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.7 dBfs, 8128 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.9 dBfs, 17280 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.9 dBfs, 11616 bytes free in buffer, 0 overruns, longest 0 bytes
+16.3 MB / 1.000 sec = 16.3 MB/second, average power -10.9 dBfs, 19104 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 0.999 sec = 16.0 MB/second, average power -10.8 dBfs, 20256 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -10.3 dBfs, 12800 bytes free in buffer, 0 overruns, longest 0 bytes
+16.0 MB / 1.000 sec = 16.0 MB/second, average power -7.2 dBfs, 22176 bytes free in buffer, 0 overruns, longest 0 bytes
+ 0.3 MB / 0.015 sec = 17.4 MB/second, average power -16.2 dBfs, 18400 bytes free in buffer, 0 overruns, longest 0 bytes
+
+Exiting...
+Total time: 60.01674 s
+hackrf_stop_rx() done
+Transfer statistics:
+960265664 bytes transferred by M0
+960249856 bytes transferred by M4
+0 overruns, longest 0 bytes
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit

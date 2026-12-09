@@ -1,0 +1,136 @@
+{
+  "scope": "independently captured DMR header and all 83 ten-byte data fields for each autonomous message",
+  "source_capture_sha256": "c9908b70e0c499549edf3ac7dc294b7a5ab476c4a66c1413e2137ed4114a44fc",
+  "image_sha256": "11b607a4377a5875891706cfc4480c51082246a81bfa1aa55ac90cab6205716a",
+  "expected_jobs": 18,
+  "matched_jobs": 18,
+  "jobs": [
+    {
+      "job": 0,
+      "header_hex": "433000007b12d687d300b327",
+      "payload_sha256": "cdb39521a0178920099e63b9a2a255bb257adeaa738ffbecc92aad0049bc3c45",
+      "pdu_index": 64,
+      "matched": true
+    },
+    {
+      "job": 1,
+      "header_hex": "433000007b12d687d310a116",
+      "payload_sha256": "cdb39521a0178920099e63b9a2a255bb257adeaa738ffbecc92aad0049bc3c45",
+      "pdu_index": 213,
+      "matched": true
+    },
+    {
+      "job": 2,
+      "header_hex": "433000007b12d687d3209745",
+      "payload_sha256": "0e7ac36852c2b336e6e3b255e5b4cce67af45c6a394b18a213d286afdf8c0176",
+      "pdu_index": 362,
+      "matched": true
+    },
+    {
+      "job": 3,
+      "header_hex": "433000007b12d687d3308574",
+      "payload_sha256": "0e7ac36852c2b336e6e3b255e5b4cce67af45c6a394b18a213d286afdf8c0176",
+      "pdu_index": 511,
+      "matched": true
+    },
+    {
+      "job": 4,
+      "header_hex": "433000007b12d687d340fbe3",
+      "payload_sha256": "3a7f105b85a687a38bb9fa4dbe4a65ab4a03304bc887d5130b2e7a4169bce07a",
+      "pdu_index": 660,
+      "matched": true
+    },
+    {
+      "job": 5,
+      "header_hex": "433000007b12d687d350e9d2",
+      "payload_sha256": "3a7f105b85a687a38bb9fa4dbe4a65ab4a03304bc887d5130b2e7a4169bce07a",
+      "pdu_index": 807,
+      "matched": true
+    },
+    {
+      "job": 6,
+      "header_hex": "433000007b12d687d360df81",
+      "payload_sha256": "9351cef6ccbc3d6733b3cd4547e847c9d70b3d348bc5e4c244411b0f96e3878e",
+      "pdu_index": 956,
+      "matched": true
+    },
+    {
+      "job": 7,
+      "header_hex": "433000007b12d687d370cdb0",
+      "payload_sha256": "9351cef6ccbc3d6733b3cd4547e847c9d70b3d348bc5e4c244411b0f96e3878e",
+      "pdu_index": 1105,
+      "matched": true
+    },
+    {
+      "job": 8,
+      "header_hex": "433000007b12d687d300b327",
+      "payload_sha256": "652434de2f44e92eae2d6cb98821a8074860cd7fc1e3d7870016a2fa8df5dc94",
+      "pdu_index": 1254,
+      "matched": true
+    },
+    {
+      "job": 9,
+      "header_hex": "433000007b12d687d310a116",
+      "payload_sha256": "652434de2f44e92eae2d6cb98821a8074860cd7fc1e3d7870016a2fa8df5dc94",
+      "pdu_index": 1403,
+      "matched": true
+    },
+    {
+      "job": 10,
+      "header_hex": "433000007b12d687d3209745",
+      "payload_sha256": "e4034f5c7d002ebe6b356bdf1955dda4bb002f4ce8e1e9b99d08ac11bb0846da",
+      "pdu_index": 1550,
+      "matched": true
+    },
+    {
+      "job": 11,
+      "header_hex": "433000007b12d687d3308574",
+      "payload_sha256": "e4034f5c7d002ebe6b356bdf1955dda4bb002f4ce8e1e9b99d08ac11bb0846da",
+      "pdu_index": 1697,
+      "matched": true
+    },
+    {
+      "job": 12,
+      "header_hex": "433000007b12d687d340fbe3",
+      "payload_sha256": "bbc3c0cac0c2b7e4bb6965330377f3d27dd977e05423be0288d9d052da59ab96",
+      "pdu_index": 1844,
+      "matched": true
+    },
+    {
+      "job": 13,
+      "header_hex": "433000007b12d687d350e9d2",
+      "payload_sha256": "bbc3c0cac0c2b7e4bb6965330377f3d27dd977e05423be0288d9d052da59ab96",
+      "pdu_index": 1993,
+      "matched": true
+    },
+    {
+      "job": 14,
+      "header_hex": "433000007b12d687d360df81",
+      "payload_sha256": "38f5bc38fd95a391ad37f10766f8e7e6e1c6d0fb37dc55c5af589488c446c99e",
+      "pdu_index": 2140,
+      "matched": true
+    },
+    {
+      "job": 15,
+      "header_hex": "433000007b12d687d370cdb0",
+      "payload_sha256": "38f5bc38fd95a391ad37f10766f8e7e6e1c6d0fb37dc55c5af589488c446c99e",
+      "pdu_index": 2287,
+      "matched": true
+    },
+    {
+      "job": 16,
+      "header_hex": "433000007b12d687d300b327",
+      "payload_sha256": "e17b7c7c0e189fbf80a27114b9edd181bc6d8f640371cc9554138c300baebfff",
+      "pdu_index": 2435,
+      "matched": true
+    },
+    {
+      "job": 17,
+      "header_hex": "433000007b12d687d310a116",
+      "payload_sha256": "e17b7c7c0e189fbf80a27114b9edd181bc6d8f640371cc9554138c300baebfff",
+      "pdu_index": 2582,
+      "matched": true
+    }
+  ],
+  "passed": true
+}

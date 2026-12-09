@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "components": [
+    {
+      "component": "gps-resident",
+      "sha256": "01ce10265200829d0553431863496e8a14b2d481a409976e587ea4744d99cdc4",
+      "source_rebuild_matches": true
+    },
+    {
+      "component": "gps-requester",
+      "sha256": "281810a5404083c12e1c948856f21e0c050f6655503dc68e32a67c0ed68a8594",
+      "source_rebuild_matches": true
+    },
+    {
+      "component": "debug-receiver",
+      "sha256": "350258f00528def94c599299af6f02f8511cef8a5ce7821aef132e25c4d969f7",
+      "source_rebuild_matches": true
+    }
+  ]
+}

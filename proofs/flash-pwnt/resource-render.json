@@ -1,0 +1,19 @@
+{
+  "scope": "resource patch and cold boot only; no emulated or physical flash-write claim",
+  "stock": {
+    "text_hex": "4d656e7500",
+    "crop_sha256": "f93ef9e5358f23e630b189514e248e7c40c31f15e32d7f95788ce071ffc459b3",
+    "image_sha256": "c72259f7ea6250333dee943bc8c4cd2516856f25517fbc318002c1e81b240e7f"
+  },
+  "patched_first": {
+    "text_hex": "50574e5400",
+    "crop_sha256": "03c7023673d87a3c4ce51cd6e6ea11122b5d96ee720533f86facdc0d86910196",
+    "image_sha256": "f60d5f0fd841bf80171bcbb6df0d8d7cce1a9651be68234b86157a521aa13d7b"
+  },
+  "patched_second": {
+    "text_hex": "50574e5400",
+    "crop_sha256": "03c7023673d87a3c4ce51cd6e6ea11122b5d96ee720533f86facdc0d86910196",
+    "image_sha256": "f60d5f0fd841bf80171bcbb6df0d8d7cce1a9651be68234b86157a521aa13d7b"
+  },
+  "passed": true
+}

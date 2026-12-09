@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "records_compared": 906,
+  "record_multisets_match": true,
+  "record_order_matches": false,
+  "bytes_sha256": "94447db8f9861ea5206bb612ff76102ac584bbfc28a7674d398771073c5a4c90",
+  "boundary": "native sender modem output compared with the complete generated record multiset; native queue interleaving changes record order"
+}

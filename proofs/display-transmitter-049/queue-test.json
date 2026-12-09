@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "boundary": "actual sender C and private codeplug; capacity-50 queue contract; no RF",
+  "bench_private_destination": 123,
+  "records_compared": 4228,
+  "packets_compared": 28,
+  "switches_tick_channel": [
+    [
+      18000,
+      7
+    ],
+    [
+      36000,
+      8
+    ],
+    [
+      54000,
+      7
+    ],
+    [
+      72000,
+      8
+    ]
+  ],
+  "batch_source_ids": [
+    16090562,
+    15966453,
+    16469847,
+    981633
+  ],
+  "stdout": "SELECT 18000 7\nSELECT 36000 8\nSELECT 54000 7\nSELECT 72000 8\nRESULT 4 4228 28 74181\n"
+}

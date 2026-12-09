@@ -1,0 +1,98 @@
+Confirmed-data header (12 decoded bytes):
+  +00 GI:7 A:6 reserved:5 PAD[4]:4 DPF:3..0
+  +01 SAP:7..4 PAD[3:0]:3..0
+  +02..04 destination ID (big-endian u24)
+  +05..07 source ID (big-endian u24)
+  +08 F:7 blocks-to-follow:6..0
+  +09 resynchronize:7 send-sequence:6..4 fragment-sequence:3..0
+  +10..11 CRC16 (big-endian, confirmed-data mask 0x3333)
+Confirmed half-rate block: +00 DBSN:7..1 CRC9[8]:0; +01 CRC9[7:0]; +02..11 data[10].
+Header 433000007b12d64e9b50d5d1: DPF=3 SAP=3 private=True destination=123 source=1234510 sequence=5 blocks=27
+Acquisition records=64; message bytes=270; checks={'record_alignment': True, 'frames_sha256': True, 'header_matches': True, 'header_crc16': True, 'declared_blocks': True, 'crc9': True, 'crc32': True, 'ordinary_reassembly': True, 'message_file': True, 'content_file': True}
+DBSN RECORD CRC9 WIRE (12 bytes)          RAM       DATA ASCII
+000  065    022  00220000000012277e277e24 0003c02e  |.....'~'~$| application discriminator / APRS-text prefix
+001  066    0c0  02c04750524d432c2c2c3131 0003c038  |GPRMC,,,11| 
+002  067    1f3  05f331313131313131313131 0003c042  |1111111111| 
+003  068    1aa  07aa31313131313131313131 0003c04c  |1111111111| 
+004  069    025  082531313131313131313131 0003c056  |1111111111| 
+005  070    07c  0a7c31313131313131313131 0003c060  |1111111111| 
+006  071    097  0c9731313131313131313131 0003c06a  |1111111111| 
+007  072    045  0e4592c003002c2c2c2c2c2c 0003c074  |....,,,,,,| 
+008  073    1e8  11e82c2c2c2a31410d0a0000 0003c07e  |,,,*1A....| 
+009  074    1c7  13c700000000000000000000 0003c088  |..........| 
+010  075    1ed  15ed20ea040000ec003021ea 0003c092  | ......0!.| RX installer
+011  076    19a  179a030021ecf2c022ea0000 0003c09c  |..!..."...| RX installer
+012  077    0b7  18b742ec420023ea020063ec 0003c0a6  |B.B.#...c.| RX installer
+013  078    0e8  1ae838b3cd7b22ea040042ec 0003c0b0  |8..{"...B.| RX installer
+014  079    1eb  1deb003223ea000063ec0000 0003c0ba  |.2#...c...| RX installer
+015  080    0fa  1efa60b222ea040042ecfc23 0003c0c4  |`."...B..#| RX installer
+016  081    15e  215e23ea040063ec003060b2 0003c0ce  |#...c..0`.| RX installer
+017  082    1ca  23ca00342c35003600370038 0003c0d8  |.4,5.6.7.8| RX installer
+018  083    0cd  24cd0039003a003b23ea0403 0003c0e2  |.9.:.;#...| RX installer
+019  084    1ab  27ab63ec027d0c7822ea0400 0003c0ec  |c..}.x"...| RX installer; relocated resident
+020  085    041  284142ec00326092002360b2 0003c0f6  |B..2`..#`.| relocated resident
+021  086    1a4  2ba422ea040042ec08246092 0003c100  |"...B..$`.| relocated resident
+022  087    131  2d31274b21e4012020ea1014 0003c10a  |'K!..  ...| relocated resident
+023  088    1a9  2fa980d900200cc42c282cc4 0003c114  |... ..,(,.| relocated resident
+024  089    023  30232c28403904080cc44c28 0003c11e  |,(@9....L(| relocated resident
+025  090    17e  337e03042cc44c2880dd0020 0003c128  |..,.L(... | relocated resident
+026  091    0f4  34f43c7800000000f009235a 0003c132  |<x......#Z| relocated resident
+
+Machine-code interpretation:
+Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source.
+Install the received resident at 0x43000, update its callback/state, and return to the firmware caller.
+
+RX installer: message+0x64, executes at 0x0003c092, 96 bytes
+  msg+0064 DBSN 010-010  0003c092  20ea0400  movih r0, 4  ; r0 = 0x40000
+  msg+0068 DBSN 010-010  0003c096  00ec0030  ori r0, r0, 12288  ; r0 = 0x43000
+  msg+006c DBSN 010-011  0003c09a  21ea0300  movih r1, 3  ; r1 = 0x30000
+  msg+0070 DBSN 011-011  0003c09e  21ecf2c0  ori r1, r1, 49394  ; r1 = 0x3c0f2
+  msg+0074 DBSN 011-011  0003c0a2  22ea0000  movih r2, 0  ; r2 = 0x0
+  msg+0078 DBSN 012-012  0003c0a6  42ec4200  ori r2, r2, 66  ; r2 = 0x42
+  msg+007c DBSN 012-012  0003c0aa  23ea0200  movih r3, 2  ; r3 = 0x20000
+  msg+0080 DBSN 012-013  0003c0ae  63ec38b3  ori r3, r3, 45880  ; r3 = os.memcpy
+  msg+0084 DBSN 013-013  0003c0b2  cd7b      jsr r3  ; call os.memcpy
+  msg+0086 DBSN 013-013  0003c0b4  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+008a DBSN 013-014  0003c0b8  42ec0032  ori r2, r2, 12800  ; r2 = 0x43200
+  msg+008e DBSN 014-014  0003c0bc  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0092 DBSN 014-014  0003c0c0  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+0096 DBSN 015-015  0003c0c4  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43200 = 0x0
+  msg+0098 DBSN 015-015  0003c0c6  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+009c DBSN 015-015  0003c0ca  42ecfc23  ori r2, r2, 9212  ; r2 = os.idle_hook
+  msg+00a0 DBSN 016-016  0003c0ce  23ea0400  movih r3, 4  ; r3 = 0x40000
+  msg+00a4 DBSN 016-016  0003c0d2  63ec0030  ori r3, r3, 12288  ; r3 = 0x43000
+  msg+00a8 DBSN 016-016  0003c0d6  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = 0x43000
+  msg+00aa DBSN 017-017  0003c0d8  0034      movi r4, 0  ; r4 = 0x0
+  msg+00ac DBSN 017-017  0003c0da  2c35      movi r5, 44  ; r5 = 0x2c
+  msg+00ae DBSN 017-017  0003c0dc  0036      movi r6, 0  ; r6 = 0x0
+  msg+00b0 DBSN 017-017  0003c0de  0037      movi r7, 0  ; r7 = 0x0
+  msg+00b2 DBSN 017-017  0003c0e0  0038      cmphsi r0, 1  ; set condition: r0, 1
+  msg+00b4 DBSN 018-018  0003c0e2  0039      cmphsi r1, 1  ; set condition: r1, 1
+  msg+00b6 DBSN 018-018  0003c0e4  003a      cmphsi r2, 1  ; set condition: r2, 1
+  msg+00b8 DBSN 018-018  0003c0e6  003b      cmphsi r3, 1  ; set condition: r3, 1
+  msg+00ba DBSN 018-018  0003c0e8  23ea0403  movih r3, 772  ; r3 = 0x3040000
+  msg+00be DBSN 019-019  0003c0ec  63ec027d  ori r3, r3, 32002  ; r3 = aprs.menu_continue
+  msg+00c2 DBSN 019-019  0003c0f0  0c78      jmp r3  ; tail-call aprs.menu_continue
+
+relocated resident: message+0xc4, executes at 0x00043000, 66 bytes
+  msg+00c4 DBSN 019-019  00043000  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+00c8 DBSN 020-020  00043004  42ec0032  ori r2, r2, 12800  ; r2 = 0x43200
+  msg+00cc DBSN 020-020  00043008  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)0x43200
+  msg+00ce DBSN 020-020  0004300a  0023      addi r3, 1
+  msg+00d0 DBSN 020-020  0004300c  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x43200 = r3
+  msg+00d2 DBSN 021-021  0004300e  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+00d6 DBSN 021-021  00043012  42ec0824  ori r2, r2, 9224  ; r2 = os.tick
+  msg+00da DBSN 021-021  00043016  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)os.tick
+  msg+00dc DBSN 022-022  00043018  274b      lsri r1, r3, 7
+  msg+00de DBSN 022-022  0004301a  21e40120  andi r1, r1, 1
+  msg+00e2 DBSN 022-022  0004301e  20ea1014  movih r0, 5136  ; r0 = GPIOB_DR
+  msg+00e6 DBSN 023-023  00043022  80d90020  ld.w r12, (r0, 0x0)  ; r12 = *(u32 *)GPIOB_DR
+  msg+00ea DBSN 023-023  00043026  0cc42c28  bclri r12, r12, 0
+  msg+00ee DBSN 023-024  0004302a  2cc42c28  bclri r12, r12, 1
+  msg+00f2 DBSN 024-024  0004302e  4039      cmpnei r1, 0  ; set condition: r1, 0
+  msg+00f4 DBSN 024-024  00043030  0408      bt 0x43038  ; branch 0x43038
+  msg+00f6 DBSN 024-024  00043032  0cc44c28  bseti r12, r12, 0
+  msg+00fa DBSN 025-025  00043036  0304      br 0x4303c  ; branch 0x4303c
+  msg+00fc DBSN 025-025  00043038  2cc44c28  bseti r12, r12, 1
+  msg+0100 DBSN 025-025  0004303c  80dd0020  st.w r12, (r0, 0x0)  ; *(u32 *)r0+0x0 = r12
+  msg+0104 DBSN 026-026  00043040  3c78      rts  ; return to caller

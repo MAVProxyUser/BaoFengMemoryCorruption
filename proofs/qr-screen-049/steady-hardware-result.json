@@ -1,0 +1,14 @@
+{
+  "firmware": "DM32.01.01.049",
+  "payload": "payloads/qr-screen-049-steady/plan.json",
+  "frame_sha256": "28bc9110bde6f5e2b500e2ec92cf9b86915104ea8c98e1d7cfbb0b6089f59280",
+  "iq_sha256": "8ffa2b617d00862d68aeae17089731562d0cc74b481dca167b909688e3503de4",
+  "frequency_hz": 145525000,
+  "channel": 8,
+  "replays": 2,
+  "completed_utc": "2026-12-08T15:30:19.564949+00:00",
+  "debugger_writes": false,
+  "operator_screen_observation": "pending",
+  "physical_display_success": null,
+  "steady_refresh_confirmed": null
+}

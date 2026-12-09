@@ -1,0 +1,22 @@
+{
+  "finding": "Native synchronized channel reload leaves the receive ADC disabled unless its caller restores the radio-mode ADC setting.",
+  "stock_firmware": "DM32.01.01.049",
+  "addresses": {
+    "channel_load_synchronized": "0x03058098",
+    "reset_sequence": "0x0301e844",
+    "adc_set_clear": "0x0301e490",
+    "adc_from_radio_mode": "0x0305b9cc",
+    "stock_channel_change_call": "0x0305819a",
+    "adc_control": "0x11000074",
+    "adc_mask": "0x180"
+  },
+  "hardware_observations": {
+    "requester_after_tx": "0x4043",
+    "target_clean_receiving": "0x41c3",
+    "requester_pre_filter_bursts": 0,
+    "hackrf_independent_complete_crc_valid_no_fix_messages": 2
+  },
+  "fix": "Invoke native 0x0305b9cc after the synchronized channel load in the requester and RX-installed reporter.",
+  "debugger_payload_writes": false,
+  "hardware_end_to_end_verified": false
+}

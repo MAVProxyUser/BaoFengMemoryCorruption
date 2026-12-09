@@ -1,0 +1,23 @@
+{
+  "reply_hex": "06535052444247310100000001000000080000000700000011000000940000001e2a01000100000012000000c65f00000000000000000000020000000889ac08482c970800000000",
+  "magic0": 1380995846,
+  "magic1": 826753604,
+  "phase": 1,
+  "enabled": 1,
+  "home": 8,
+  "target": 7,
+  "job": 17,
+  "record": 148,
+  "next_due": 76318,
+  "completed": 1,
+  "total": 18,
+  "wait_until": 24518,
+  "last_rx": 0,
+  "result": 0,
+  "version": 2,
+  "home_hz": 145525000,
+  "target_hz": 144125000,
+  "setup_result": 0,
+  "phase_name": "waiting",
+  "result_hex": "00000000"
+}

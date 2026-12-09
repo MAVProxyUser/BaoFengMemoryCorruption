@@ -1,0 +1,122 @@
+Plan: payloads/bitmap-screen-049-status/load-04/plan.json
+SHA256 frames12: fe980da5086fe290e16dcefd8830e7b96f97126ce306001f734a799ee89e2d1c
+CC=1 acquisition=64 target=0x000426c4 stage=0x0003c2c8 bytes=568
+Confirmed-data header (12 decoded bytes):
+  +00 GI:7 A:6 reserved:5 PAD[4]:4 DPF:3..0
+  +01 SAP:7..4 PAD[3:0]:3..0
+  +02..04 destination ID (big-endian u24)
+  +05..07 source ID (big-endian u24)
+  +08 F:7 blocks-to-follow:6..0
+  +09 resynchronize:7 send-sequence:6..4 fragment-sequence:3..0
+  +10..11 CRC16 (big-endian, confirmed-data mask 0x3333)
+Confirmed half-rate block: +00 DBSN:7..1 CRC9[8]:0; +01 CRC9[7:0]; +02..11 data[10].
+Message 0: 433000007b12d687d340fbe3 |C0..{....@..|
+  DPF=3 SAP=3 GI=0 A=1 DST=123 SRC=1234567 F=1 NB=83 SEQ=4 PAD=0 RESYNC=0 FRAG=0 CRC16=fbe3 valid=True
+  complete=True CRC32=True payloadSHA256=aed915d2eeb04d46eaf52f4f9f4473dc1ed9f679423274541ab423ec4fae68ec
+  DBSN wire CRC9  twelve-byte record                 |data ASCII| copy address / result
+    0   65 0fd 00 fd 00 00 00 00 12 27 7e 27 7e 00 |.....'~'~.| 0x0003c2b6 next-offset=0x0000000a ; application discriminator / APRS-text prefix
+    1   66 03f 02 3f 00 00 00 00 00 00 00 00 d0 14 |..........| 0x0003c2c0 next-offset=0x00000014 ; staged payload +0x0..+0x2; bitmap chunk loader
+    2   67 01f 04 1f 22 ea 04 00 42 ec c4 26 23 ea |"...B..&#.| 0x0003c2ca next-offset=0x0000001e ; staged payload +0x2..+0xc; bitmap chunk loader
+    3   68 065 06 65 00 00 63 ec 00 00 60 b2 20 ea |..c...`. .| 0x0003c2d4 next-offset=0x00000028 ; staged payload +0xc..+0x16; bitmap chunk loader
+    4   69 178 09 78 00 18 00 ec 00 6a 21 ea 03 00 |.....j!...| 0x0003c2de next-offset=0x00000032 ; staged payload +0x16..+0x20; bitmap chunk loader
+    5   70 090 0a 90 21 ec 00 c3 22 ea 00 00 42 ec |!..."...B.| 0x0003c2e8 next-offset=0x0000003c ; staged payload +0x20..+0x2a; bitmap chunk loader
+    6   71 1a6 0d a6 00 02 23 ea 02 00 63 ec 38 b3 |..#...c.8.| 0x0003c2f2 next-offset=0x00000046 ; staged payload +0x2a..+0x34; bitmap chunk loader
+    7   72 07d 0e 7d cd 7b 90 14 06 09 a8 2a 00 a8 |.{.....*..| 0x0003c2fc next-offset=0x00000050 ; staged payload +0x34..+0x3e; bitmap chunk loader; grey2 image +0xa00, copied to 0x18006a00
+    8   73 1b0 11 b0 ea ff ff ab 1a 00 18 14 64 90 |........d.| 0x0003c306 next-offset=0x0000005a ; staged payload +0x3e..+0x48; grey2 image +0xa00, copied to 0x18006a00
+    9   74 062 12 62 80 aa 6a 00 a0 81 81 02 06 09 |..j.......| 0x0003c310 next-offset=0x00000064 ; staged payload +0x48..+0x52; grey2 image +0xa00, copied to 0x18006a00
+   10   75 1b6 15 b6 a8 2a 00 a8 ea ff ff ab 1a 50 |.*.......P| 0x0003c31a next-offset=0x0000006e ; staged payload +0x52..+0x5c; grey2 image +0xa00, copied to 0x18006a00
+   11   76 109 17 09 19 18 64 90 80 aa aa 06 90 81 |..d.......| 0x0003c324 next-offset=0x00000078 ; staged payload +0x5c..+0x66; grey2 image +0xa00, copied to 0x18006a00
+   12   77 177 19 77 81 02 06 09 a8 2a 50 a9 ea ff |.....*P...| 0x0003c32e next-offset=0x00000082 ; staged payload +0x66..+0x70; grey2 image +0xa00, copied to 0x18006a00
+   13   78 013 1a 13 ff ab 1a a0 1a 14 64 90 80 aa |......d...| 0x0003c338 next-offset=0x0000008c ; staged payload +0x70..+0x7a; grey2 image +0xa00, copied to 0x18006a00
+   14   79 0d6 1c d6 6a 69 90 40 41 02 06 09 28 24 |ji.@A...($| 0x0003c342 next-offset=0x00000096 ; staged payload +0x7a..+0x84; grey2 image +0xa00, copied to 0x18006a00
+   15   80 058 1e 58 a0 aa e5 ff ff 97 1a a0 0a 00 |..........| 0x0003c34c next-offset=0x000000a0 ; staged payload +0x84..+0x8e; grey2 image +0xa00, copied to 0x18006a00
+   16   81 0ca 20 ca 64 90 80 aa 1a 60 90 00 40 02 |d....`..@.| 0x0003c356 next-offset=0x000000aa ; staged payload +0x8e..+0x98; grey2 image +0xa00, copied to 0x18006a00
+   17   82 0ac 22 ac 06 09 18 24 a0 6a e9 ff ff a7 |...$.j....| 0x0003c360 next-offset=0x000000b4 ; staged payload +0x98..+0xa2; grey2 image +0xa00, copied to 0x18006a00
+   18   83 0cd 24 cd 1a a0 0a 00 60 90 40 aa 1a 60 |....`.@..`| 0x0003c36a next-offset=0x000000be ; staged payload +0xa2..+0xac; grey2 image +0xa00, copied to 0x18006a00
+   19   84 189 27 89 90 00 40 02 06 09 18 24 90 aa |..@....$..| 0x0003c374 next-offset=0x000000c8 ; staged payload +0xac..+0xb6; grey2 image +0xa00, copied to 0x18006a00
+   20   85 0ac 28 ac d5 ff ff 6b 1a a0 06 29 60 90 |...k...)`.| 0x0003c37e next-offset=0x000000d2 ; staged payload +0xb6..+0xc0; grey2 image +0xa00, copied to 0x18006a00
+   21   86 1f2 2b f2 00 90 2a 00 50 90 02 02 00 09 |..*.P.....| 0x0003c388 next-offset=0x000000dc ; staged payload +0xc0..+0xca; grey2 image +0xa00, copied to 0x18006a00
+   22   87 1b3 2d b3 00 24 00 a4 ea ff ff 6b 1a a0 |.$.....k..| 0x0003c392 next-offset=0x000000e6 ; staged payload +0xca..+0xd4; grey2 image +0xa00, copied to 0x18006a00
+   23   88 1bc 2f bc 06 29 50 90 00 90 6a 00 60 90 |.)P...j.`.| 0x0003c39c next-offset=0x000000f0 ; staged payload +0xd4..+0xde; grey2 image +0xa00, copied to 0x18006a00
+   24   89 17d 31 7d 02 06 00 19 00 28 00 a4 d6 ff |.....(....| 0x0003c3a6 next-offset=0x000000fa ; staged payload +0xde..+0xe8; grey2 image +0xa00, copied to 0x18006a00
+   25   90 05b 32 5b ff 5b 6a a5 56 6a 65 a5 55 95 |.[j.Vje.U.| 0x0003c3b0 next-offset=0x00000104 ; staged payload +0xe8..+0xf2; grey2 image +0xa00, copied to 0x18006a00
+   26   91 0f2 34 f2 aa 55 69 a5 56 5a 95 6a 55 6a |.Ui.VZ.jUj| 0x0003c3ba next-offset=0x0000010e ; staged payload +0xf2..+0xfc; grey2 image +0xa00, copied to 0x18006a00
+   27   92 08c 36 8c 55 a5 d5 ff ff a7 aa aa aa aa |U.........| 0x0003c3c4 next-offset=0x00000118 ; staged payload +0xfc..+0x106; grey2 image +0xa00, copied to 0x18006a00
+   28   93 121 39 21 aa aa aa aa aa aa aa aa aa aa |..........| 0x0003c3ce next-offset=0x00000122 ; staged payload +0x106..+0x110; grey2 image +0xa00, copied to 0x18006a00
+   29   94 182 3b 82 aa aa aa aa aa aa ea ff ff ab |..........| 0x0003c3d8 next-offset=0x0000012c ; staged payload +0x110..+0x11a; grey2 image +0xa00, copied to 0x18006a00
+   30   95 0a6 3c a6 aa aa aa aa aa a9 aa aa aa aa |..........| 0x0003c3e2 next-offset=0x00000136 ; staged payload +0x11a..+0x124; grey2 image +0xa00, copied to 0x18006a00
+   31   96 03f 3e 3f aa 9a aa aa aa aa a6 aa 6a aa |........j.| 0x0003c3ec next-offset=0x00000140 ; staged payload +0x124..+0x12e; grey2 image +0xa00, copied to 0x18006a00
+   32   97 06d 40 6d e9 ff ff ab aa 5a aa 14 55 a5 |.....Z..U.| 0x0003c3f6 next-offset=0x0000014a ; staged payload +0x12e..+0x138; grey2 image +0xa00, copied to 0x18006a00
+   33   98 096 42 96 a8 5a aa a6 aa 56 aa 9a aa aa |.Z...V....| 0x0003c400 next-offset=0x00000154 ; staged payload +0x138..+0x142; grey2 image +0xa00, copied to 0x18006a00
+   34   99 05b 44 5b 51 48 55 a9 e5 ff ff a7 aa 55 |QHU......U| 0x0003c40a next-offset=0x0000015e ; staged payload +0x142..+0x14c; grey2 image +0xa00, copied to 0x18006a00
+   35  100 114 47 14 a5 59 55 65 55 55 55 55 55 56 |.YUeUUUUUV| 0x0003c414 next-offset=0x00000168 ; staged payload +0x14c..+0x156; grey2 image +0xa00, copied to 0x18006a00
+   36  101 146 49 46 55 55 55 95 55 45 a6 69 d5 ff |UUU.UE.i..| 0x0003c41e next-offset=0x00000172 ; staged payload +0x156..+0x160; grey2 image +0xa00, copied to 0x18006a00
+   37  102 1db 4b db ff ab aa 55 a5 55 55 a5 55 55 |...U.UU.UU| 0x0003c428 next-offset=0x0000017c ; staged payload +0x160..+0x16a; grey2 image +0xa00, copied to 0x18006a00
+   38  103 14e 4d 4e 55 56 55 56 55 55 55 95 55 55 |UVUVUUU.UU| 0x0003c432 next-offset=0x00000186 ; staged payload +0x16a..+0x174; grey2 image +0xa00, copied to 0x18006a00
+   39  104 0a8 4e a8 56 a9 da ff ff 67 aa 55 a5 55 |V....g.U.U| 0x0003c43c next-offset=0x00000190 ; staged payload +0x174..+0x17e; grey2 image +0xa00, copied to 0x18006a00
+   40  105 080 50 80 55 a5 55 55 55 56 55 56 55 55 |U.UUUVUVUU| 0x0003c446 next-offset=0x0000019a ; staged payload +0x17e..+0x188; grey2 image +0xa00, copied to 0x18006a00
+   41  106 01f 52 1f 55 95 55 55 55 a9 e9 ff ff ab |U.UUU.....| 0x0003c450 next-offset=0x000001a4 ; staged payload +0x188..+0x192; grey2 image +0xa00, copied to 0x18006a00
+   42  107 1c8 55 c8 aa aa aa aa aa aa aa aa aa aa |..........| 0x0003c45a next-offset=0x000001ae ; staged payload +0x192..+0x19c; grey2 image +0xa00, copied to 0x18006a00
+   43  108 031 56 31 56 aa aa aa aa 96 aa aa aa aa |V.........| 0x0003c464 next-offset=0x000001b8 ; staged payload +0x19c..+0x1a6; grey2 image +0xa00, copied to 0x18006a00
+   44  109 074 58 74 d6 ff ff ab aa aa aa aa aa aa |..........| 0x0003c46e next-offset=0x000001c2 ; staged payload +0x1a6..+0x1b0; grey2 image +0xa00, copied to 0x18006a00
+   45  110 047 5a 47 aa aa aa aa aa aa aa aa aa aa |..........| 0x0003c478 next-offset=0x000001cc ; staged payload +0x1b0..+0x1ba; grey2 image +0xa00, copied to 0x18006a00
+   46  111 104 5d 04 aa aa aa 6a ea ff ff 57 96 56 |...j...W.V| 0x0003c482 next-offset=0x000001d6 ; staged payload +0x1ba..+0x1c4; grey2 image +0xa00, copied to 0x18006a00
+   47  112 09e 5e 9e 6a 6a aa 56 aa 5a a6 6a aa 6a |jj.V.Z.j.j| 0x0003c48c next-offset=0x000001e0 ; staged payload +0x1c4..+0x1ce; grey2 image +0xa00, copied to 0x18006a00
+   48  113 1e5 61 e5 5a 59 6a a6 aa a5 9a 55 ea ff |ZYj....U..| 0x0003c496 next-offset=0x000001ea ; staged payload +0x1ce..+0x1d8; grey2 image +0xa00, copied to 0x18006a00
+   49  114 1da 63 da ff 97 65 5a a5 9a a6 95 6a 96 |..eZ....j.| 0x0003c4a0 next-offset=0x000001f4 ; staged payload +0x1d8..+0x1e2; grey2 image +0xa00, copied to 0x18006a00
+   50  115 05a 64 5a 66 6a a9 aa 5a 95 6a a9 a6 95 |fj..Z.j...| 0x0003c4aa next-offset=0x000001fe ; staged payload +0x1e2..+0x1ec; grey2 image +0xa00, copied to 0x18006a00
+   51  116 02b 66 2b aa aa ea ff ff 6b 9a 65 a5 a6 |.....k.e..| 0x0003c4b4 next-offset=0x00000208 ; staged payload +0x1ec..+0x1f6; grey2 image +0xa00, copied to 0x18006a00
+   52  117 1f0 69 f0 aa 56 9a 69 a9 5a aa 96 96 a6 |.V.i.Z....| 0x0003c4be next-offset=0x00000212 ; staged payload +0x1f6..+0x200; grey2 image +0xa00, copied to 0x18006a00
+   53  118 063 6a 63 56 aa 6a 59 a9 9a da ff ff a7 |V.jY......| 0x0003c4c8 next-offset=0x0000021c ; staged payload +0x200..+0x20a; grey2 image +0xa00, copied to 0x18006a00
+   54  119 053 6c 53 95 95 95 aa 96 6a 69 6a 65 55 |.....jijeU| 0x0003c4d2 next-offset=0x00000226 ; staged payload +0x20a..+0x214; grey2 image +0xa00, copied to 0x18006a00
+   55  120 018 6e 18 aa aa 5a 9a 9a 9a 9a 9a a5 56 |..Z......V| 0x0003c4dc next-offset=0x00000230 ; staged payload +0x214..+0x21e; grey2 image +0xa00, copied to 0x18006a00
+   56  121 026 70 26 e9 ff ff ab 96 a6 56 9a 6a aa |......V.j.| 0x0003c4e6 next-offset=0x0000023a ; staged payload +0x21e..+0x228; grey2 image +0xa00, copied to 0x18006a00
+   57  122 001 72 01 a5 aa a5 95 a6 a5 6a a9 56 59 |......j.VY| 0x0003c4f0 next-offset=0x00000244 ; staged payload +0x228..+0x232; grey2 image +0xa00, copied to 0x18006a00
+   58  123 059 74 59 9a a9 a6 55 d6 ff 00 00 00 00 |...U......| 0x0003c4fa next-offset=0x0000024e ; staged payload +0x232..+0x238; grey2 image +0xa00, copied to 0x18006a00
+   59  124 04a 76 4a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c504 next-offset=0x00000258
+   60  125 1c5 79 c5 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c50e next-offset=0x00000262
+   61  126 19c 7b 9c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c518 next-offset=0x0000026c
+   62  127 177 7d 77 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c522 next-offset=0x00000276
+   63  128 12e 7f 2e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c52c next-offset=0x00000280
+   64  129 135 81 35 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c536 next-offset=0x0000028a
+   65  130 16c 83 6c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c540 next-offset=0x00000294
+   66  131 187 85 87 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c54a next-offset=0x0000029e
+   67  132 1de 87 de 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c554 next-offset=0x000002a8
+   68  133 051 88 51 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c55e next-offset=0x000002b2
+   69  134 008 8a 08 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c568 next-offset=0x000002bc
+   70  135 0e3 8c e3 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c572 next-offset=0x000002c6
+   71  136 0ba 8e ba 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c57c next-offset=0x000002d0
+   72  137 1a4 91 a4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c586 next-offset=0x000002da
+   73  138 1fd 93 fd 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c590 next-offset=0x000002e4
+   74  139 116 95 16 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c59a next-offset=0x000002ee
+   75  140 14f 97 4f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5a4 next-offset=0x000002f8
+   76  141 0a2 98 a2 23 db f1 37 00 00 00 00 00 00 |#..7......| 0x0003c5ae next-offset=0x00000302 ; CRC32 fixup
+   77  142 099 9a 99 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5b8 next-offset=0x0000030c
+   78  143 072 9c 72 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5c2 next-offset=0x00000316
+   79  144 02b 9e 2b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5cc next-offset=0x00000320
+   80  145 017 a0 17 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5d6 next-offset=0x0000032a
+   81  146 01f a2 1f 04 64 00 00 00 00 00 00 00 00 |.d........| 0x0003c5e0 counter<-0x00006404 next-offset=0x0000640e ; chosen copy offset; adjacent reassembly bytes
+   82  147 18c a5 8c c8 c2 03 00 00 00 00 00 00 00 |..........| 0x000426c4 next-offset=0x00006418 ; callback pointer; specified neighboring bytes / message CRC32
+CRC checks passed: True
+
+Machine-code interpretation:
+Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source.
+
+bitmap chunk loader: message+0x12, executes at 0x0003c2c8, 56 bytes
+  msg+0012 DBSN 001-001  0003c2c8  d014      push r15
+  msg+0014 DBSN 002-002  0003c2ca  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0018 DBSN 002-002  0003c2ce  42ecc426  ori r2, r2, 9924  ; r2 = os.idle_hook
+  msg+001c DBSN 002-003  0003c2d2  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0020 DBSN 003-003  0003c2d6  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+0024 DBSN 003-003  0003c2da  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = 0x0
+  msg+0026 DBSN 003-004  0003c2dc  20ea0018  movih r0, 6144  ; r0 = 0x18000000
+  msg+002a DBSN 004-004  0003c2e0  00ec006a  ori r0, r0, 27136  ; r0 = 0x18006a00
+  msg+002e DBSN 004-004  0003c2e4  21ea0300  movih r1, 3  ; r1 = 0x30000
+  msg+0032 DBSN 005-005  0003c2e8  21ec00c3  ori r1, r1, 49920  ; r1 = 0x3c300
+  msg+0036 DBSN 005-005  0003c2ec  22ea0000  movih r2, 0  ; r2 = 0x0
+  msg+003a DBSN 005-006  0003c2f0  42ec0002  ori r2, r2, 512  ; r2 = 0x200
+  msg+003e DBSN 006-006  0003c2f4  23ea0200  movih r3, 2  ; r3 = 0x20000
+  msg+0042 DBSN 006-006  0003c2f8  63ec38b3  ori r3, r3, 45880  ; r3 = os.memcpy
+  msg+0046 DBSN 007-007  0003c2fc  cd7b      jsr r3  ; call os.memcpy
+  msg+0048 DBSN 007-007  0003c2fe  9014      pop r15  ; return to caller
+Data: message+0x4a..+0x24a: grey2 image +0xa00, copied to 0x18006a00

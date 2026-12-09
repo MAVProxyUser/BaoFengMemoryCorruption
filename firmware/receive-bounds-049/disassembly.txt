@@ -1,0 +1,74 @@
+
+bounds.elf:     file format elf32-csky-little
+
+
+Disassembly of section .text:
+
+030e4000 <reassembly_copy>:
+ 30e4000:	107a      	lrw      	r3, 0x3c2b6	// 30e4068 <copy_string+0x12>
+ 30e4002:	586d      	subu      	r3, r0, r3
+ 30e4004:	ea0c0320 	movi      	r12, 800
+ 30e4008:	64f0      	cmphs      	r12, r3
+ 30e400a:	0c06      	bf      	0x30e4016	// 30e4016 <reject_message>
+ 30e400c:	630e      	subu      	r12, r3
+ 30e400e:	64b0      	cmphs      	r12, r2
+ 30e4010:	0c03      	bf      	0x30e4016	// 30e4016 <reject_message>
+ 30e4012:	1077      	lrw      	r3, 0x2b338	// 30e406c <copy_string+0x16>
+ 30e4014:	780c      	jmp      	r3
+
+030e4016 <reject_message>:
+ 30e4016:	1077      	lrw      	r3, 0x3c25c	// 30e4070 <copy_string+0x1a>
+ 30e4018:	3200      	movi      	r2, 0
+ 30e401a:	dc4320e1 	st.w      	r2, (r3, 0x384)
+ 30e401e:	dc43003b 	st.b      	r2, (r3, 0x3b)
+ 30e4022:	dc43003c 	st.b      	r2, (r3, 0x3c)
+ 30e4026:	1074      	lrw      	r3, 0x3be8c	// 30e4074 <copy_string+0x1e>
+ 30e4028:	8320      	ld.b      	r1, (r3, 0x0)
+ 30e402a:	1074      	lrw      	r3, 0x3c604	// 30e4078 <copy_string+0x22>
+ 30e402c:	60c4      	addu      	r3, r1
+ 30e402e:	a342      	st.b      	r2, (r3, 0x2)
+ 30e4030:	1073      	lrw      	r3, 0x3025ad0	// 30e407c <copy_string+0x26>
+ 30e4032:	780c      	jmp      	r3
+
+030e4034 <aprs_record_entry>:
+ 30e4034:	7445      	zexth      	r1, r1
+ 30e4036:	3246      	movi      	r2, 70
+ 30e4038:	6448      	cmphs      	r2, r1
+ 30e403a:	0c03      	bf      	0x30e4040	// 30e4040 <reject_record>
+ 30e403c:	b802      	st.w      	r0, (r14, 0x8)
+ 30e403e:	783c      	rts
+
+030e4040 <reject_record>:
+ 30e4040:	1070      	lrw      	r3, 0x3062df6	// 30e4080 <copy_string+0x2a>
+ 30e4042:	780c      	jmp      	r3
+
+030e4044 <aprs_decode_copy>:
+ 30e4044:	3343      	movi      	r3, 67
+ 30e4046:	648c      	cmphs      	r3, r2
+ 30e4048:	0807      	bt      	0x30e4056	// 30e4056 <copy_string>
+ 30e404a:	3200      	movi      	r2, 0
+ 30e404c:	0405      	br      	0x30e4056	// 30e4056 <copy_string>
+
+030e404e <aprs_field_copy>:
+ 30e404e:	3313      	movi      	r3, 19
+ 30e4050:	648c      	cmphs      	r3, r2
+ 30e4052:	0802      	bt      	0x30e4056	// 30e4056 <copy_string>
+ 30e4054:	3200      	movi      	r2, 0
+
+030e4056 <copy_string>:
+ 30e4056:	14d2      	push      	r4-r5, r15
+ 30e4058:	6d03      	mov      	r4, r0
+ 30e405a:	6d4b      	mov      	r5, r2
+ 30e405c:	1064      	lrw      	r3, 0x2b338	// 30e406c <copy_string+0x16>
+ 30e405e:	7bcd      	jsr      	r3
+ 30e4060:	6114      	addu      	r4, r5
+ 30e4062:	3300      	movi      	r3, 0
+ 30e4064:	a460      	st.b      	r3, (r4, 0x0)
+ 30e4066:	1492      	pop      	r4-r5, r15
+ 30e4068:	0003c2b6 	.long	0x0003c2b6
+ 30e406c:	0002b338 	.long	0x0002b338
+ 30e4070:	0003c25c 	.long	0x0003c25c
+ 30e4074:	0003be8c 	.long	0x0003be8c
+ 30e4078:	0003c604 	.long	0x0003c604
+ 30e407c:	03025ad0 	.long	0x03025ad0
+ 30e4080:	03062df6 	.long	0x03062df6

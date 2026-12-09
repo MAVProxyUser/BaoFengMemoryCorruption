@@ -1,0 +1,92 @@
+{
+  "firmware": "DM32.01.01.049",
+  "stock_update_sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+  "application_sha256": "00f95b132e575b034ca3078ceabb67937a2eeec4391fe9307d9e4b9e400d4a74",
+  "update_sha256": "65dc7ffae5e6fbb1b28733824b4fae6560f1ee393b5df08b5c5fa8551e7bda19",
+  "code_address": "0x30e4000",
+  "code_bytes": 132,
+  "code_hex": "7a106d580cea2003f064060c0e63b064030c77100c787710003243dce12043dc3b0043dc3c00741020837410c46042a373100c78457446324864030c02b83c7870100c7843338c6407080032050413338c6402080032d214036d4b6d6410cd7b1461003360a49214b6c2030038b302005cc203008cbe030004c60300d05a0203f62d0603",
+  "code_sha256": "97914438255032929df048d6d65e60b1c84beedd80a305310e208d2218331dbf",
+  "reassembly_capacity": 800,
+  "aprs_record_max": 70,
+  "aprs_field_max": 19,
+  "symbols": {
+    "reassembly_copy": 51265536,
+    "reject_message": 51265558,
+    "aprs_record_entry": 51265588,
+    "reject_record": 51265600,
+    "aprs_decode_copy": 51265604,
+    "aprs_field_copy": 51265614,
+    "copy_string": 51265622,
+    "__bss_start": 536870912,
+    "__ebss__": 536870912,
+    "__sbss__": 536870912,
+    "_edata": 536870912,
+    "_end": 536870912
+  },
+  "patches": [
+    {
+      "flash_address": "0x30254c6",
+      "application_offset": "0x194c6",
+      "vendor_file_offset": "0x195c6",
+      "before": "80e2392f",
+      "after": "05e09df5",
+      "target": "reassembly_copy",
+      "target_address": "0x30e4000"
+    },
+    {
+      "flash_address": "0x3025510",
+      "application_offset": "0x19510",
+      "vendor_file_offset": "0x19610",
+      "before": "80e2142f",
+      "after": "05e078f5",
+      "target": "reassembly_copy",
+      "target_address": "0x30e4000"
+    },
+    {
+      "flash_address": "0x30258f4",
+      "application_offset": "0x198f4",
+      "vendor_file_offset": "0x199f4",
+      "before": "80e2222d",
+      "after": "05e086f3",
+      "target": "reassembly_copy",
+      "target_address": "0x30e4000"
+    },
+    {
+      "flash_address": "0x305d49c",
+      "application_offset": "0x5149c",
+      "vendor_file_offset": "0x5159c",
+      "before": "7ee24e6f",
+      "after": "04e0d435",
+      "target": "aprs_decode_copy",
+      "target_address": "0x30e4044"
+    },
+    {
+      "flash_address": "0x3062ca8",
+      "application_offset": "0x56ca8",
+      "vendor_file_offset": "0x56da8",
+      "before": "02b84574",
+      "after": "04e0c609",
+      "target": "aprs_record_entry",
+      "target_address": "0x30e4034"
+    },
+    {
+      "flash_address": "0x3063692",
+      "application_offset": "0x57692",
+      "vendor_file_offset": "0x57792",
+      "before": "7ee2533e",
+      "after": "04e0de04",
+      "target": "aprs_field_copy",
+      "target_address": "0x30e404e"
+    },
+    {
+      "flash_address": "0x306371e",
+      "application_offset": "0x5771e",
+      "vendor_file_offset": "0x5781e",
+      "before": "7ee20d3e",
+      "after": "04e09804",
+      "target": "aprs_field_copy",
+      "target_address": "0x30e404e"
+    }
+  ]
+}

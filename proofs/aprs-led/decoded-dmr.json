@@ -1,0 +1,212 @@
+{
+  "header_hex": "433000007b12d64e9b50d5d1",
+  "dpf": 3,
+  "sap": 3,
+  "group": false,
+  "destination": 123,
+  "source": 1234510,
+  "sequence": 5,
+  "warmup_records": 64,
+  "data_blocks": 27,
+  "message_bytes": 270,
+  "checks": {
+    "frames_sha256": true,
+    "header_crc16": true,
+    "declared_blocks": true,
+    "crc9": true,
+    "crc32": true,
+    "ordinary_reassembly": true
+  },
+  "message_sha256": "77ef38456cfc265d04acca76376eb729508daf6a6e90bcff9d8b21362a7adb9f",
+  "blocks": [
+    {
+      "dbsn": 0,
+      "wire": "00220000000012277e277e24",
+      "destination": 245806,
+      "data": "0000000012277e277e24",
+      "ascii": ".....'~'~$"
+    },
+    {
+      "dbsn": 1,
+      "wire": "02c04750524d432c2c2c3131",
+      "destination": 245816,
+      "data": "4750524d432c2c2c3131",
+      "ascii": "GPRMC,,,11"
+    },
+    {
+      "dbsn": 2,
+      "wire": "05f331313131313131313131",
+      "destination": 245826,
+      "data": "31313131313131313131",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 3,
+      "wire": "07aa31313131313131313131",
+      "destination": 245836,
+      "data": "31313131313131313131",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 4,
+      "wire": "082531313131313131313131",
+      "destination": 245846,
+      "data": "31313131313131313131",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 5,
+      "wire": "0a7c31313131313131313131",
+      "destination": 245856,
+      "data": "31313131313131313131",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 6,
+      "wire": "0c9731313131313131313131",
+      "destination": 245866,
+      "data": "31313131313131313131",
+      "ascii": "1111111111"
+    },
+    {
+      "dbsn": 7,
+      "wire": "0e4592c003002c2c2c2c2c2c",
+      "destination": 245876,
+      "data": "92c003002c2c2c2c2c2c",
+      "ascii": "....,,,,,,"
+    },
+    {
+      "dbsn": 8,
+      "wire": "11e82c2c2c2a31410d0a0000",
+      "destination": 245886,
+      "data": "2c2c2c2a31410d0a0000",
+      "ascii": ",,,*1A...."
+    },
+    {
+      "dbsn": 9,
+      "wire": "13c700000000000000000000",
+      "destination": 245896,
+      "data": "00000000000000000000",
+      "ascii": ".........."
+    },
+    {
+      "dbsn": 10,
+      "wire": "15ed20ea040000ec003021ea",
+      "destination": 245906,
+      "data": "20ea040000ec003021ea",
+      "ascii": " ......0!."
+    },
+    {
+      "dbsn": 11,
+      "wire": "179a030021ecf2c022ea0000",
+      "destination": 245916,
+      "data": "030021ecf2c022ea0000",
+      "ascii": "..!...\"..."
+    },
+    {
+      "dbsn": 12,
+      "wire": "18b742ec420023ea020063ec",
+      "destination": 245926,
+      "data": "42ec420023ea020063ec",
+      "ascii": "B.B.#...c."
+    },
+    {
+      "dbsn": 13,
+      "wire": "1ae838b3cd7b22ea040042ec",
+      "destination": 245936,
+      "data": "38b3cd7b22ea040042ec",
+      "ascii": "8..{\"...B."
+    },
+    {
+      "dbsn": 14,
+      "wire": "1deb003223ea000063ec0000",
+      "destination": 245946,
+      "data": "003223ea000063ec0000",
+      "ascii": ".2#...c..."
+    },
+    {
+      "dbsn": 15,
+      "wire": "1efa60b222ea040042ecfc23",
+      "destination": 245956,
+      "data": "60b222ea040042ecfc23",
+      "ascii": "`.\"...B..#"
+    },
+    {
+      "dbsn": 16,
+      "wire": "215e23ea040063ec003060b2",
+      "destination": 245966,
+      "data": "23ea040063ec003060b2",
+      "ascii": "#...c..0`."
+    },
+    {
+      "dbsn": 17,
+      "wire": "23ca00342c35003600370038",
+      "destination": 245976,
+      "data": "00342c35003600370038",
+      "ascii": ".4,5.6.7.8"
+    },
+    {
+      "dbsn": 18,
+      "wire": "24cd0039003a003b23ea0403",
+      "destination": 245986,
+      "data": "0039003a003b23ea0403",
+      "ascii": ".9.:.;#..."
+    },
+    {
+      "dbsn": 19,
+      "wire": "27ab63ec027d0c7822ea0400",
+      "destination": 245996,
+      "data": "63ec027d0c7822ea0400",
+      "ascii": "c..}.x\"..."
+    },
+    {
+      "dbsn": 20,
+      "wire": "284142ec00326092002360b2",
+      "destination": 246006,
+      "data": "42ec00326092002360b2",
+      "ascii": "B..2`..#`."
+    },
+    {
+      "dbsn": 21,
+      "wire": "2ba422ea040042ec08246092",
+      "destination": 246016,
+      "data": "22ea040042ec08246092",
+      "ascii": "\"...B..$`."
+    },
+    {
+      "dbsn": 22,
+      "wire": "2d31274b21e4012020ea1014",
+      "destination": 246026,
+      "data": "274b21e4012020ea1014",
+      "ascii": "'K!..  ..."
+    },
+    {
+      "dbsn": 23,
+      "wire": "2fa980d900200cc42c282cc4",
+      "destination": 246036,
+      "data": "80d900200cc42c282cc4",
+      "ascii": "... ..,(,."
+    },
+    {
+      "dbsn": 24,
+      "wire": "30232c28403904080cc44c28",
+      "destination": 246046,
+      "data": "2c28403904080cc44c28",
+      "ascii": ",(@9....L("
+    },
+    {
+      "dbsn": 25,
+      "wire": "337e03042cc44c2880dd0020",
+      "destination": 246056,
+      "data": "03042cc44c2880dd0020",
+      "ascii": "..,.L(... "
+    },
+    {
+      "dbsn": 26,
+      "wire": "34f43c7800000000f009235a",
+      "destination": 246066,
+      "data": "3c7800000000f009235a",
+      "ascii": "<x......#Z"
+    }
+  ]
+}

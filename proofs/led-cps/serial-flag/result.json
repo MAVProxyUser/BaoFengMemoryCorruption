@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-05T04:14:50.568100+00:00",
+  "plan": "payloads/led-cps/plan.json",
+  "stock": true,
+  "reset": {
+    "time": "2026-12-05T04:14:50.575521+00:00",
+    "port": "/dev/cu.usbserial-2120",
+    "method": "stock CPS PROGRAM handshake, no programming data",
+    "idle_wait": 0,
+    "attempts": [
+      {
+        "request_hex": "50524f4752414d",
+        "reply_hex": "06"
+      }
+    ],
+    "acknowledged": true
+  },
+  "cps": {
+    "request_hex": "50534541524348",
+    "reply_hex": "06524345464c4147",
+    "result": "executed"
+  },
+  "passed": true
+}

@@ -1,0 +1,18 @@
+{
+  "boundary": "captured native modem output replayed through hardware RX RAM; no debugger writes",
+  "frames": 1812,
+  "slot_override": null,
+  "interburst_seconds": 0.06,
+  "idle": 352492,
+  "draw_count": 10,
+  "observed_hash": 1678077024,
+  "image_sha256": "6cb5bc15e50849d27cf6d26e40a93543348dae78b556d3cb460d3d9de28df56c",
+  "image_chunks_match": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "passed": true
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "observer": "radio owner",
+  "observation": "Yes, TX then RX",
+  "firmware": "pristine stock .032",
+  "fresh_boot": true,
+  "serial_commands_sent": false,
+  "independent_rf_capture": true,
+  "microphone_audio_verified": false
+}

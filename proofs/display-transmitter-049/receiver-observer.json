@@ -1,0 +1,29 @@
+{
+  "valid": true,
+  "raw_hex": "0652584f30343921f30de450606c05642e3230460000000000000000f50400009cff5b1edc47fc17000000000000000026924706b60b2bc08da86f8f1343bed98500d83e07975d6e",
+  "bitmap_fnv": "50e40df3",
+  "expected_fnv": "64056c60",
+  "bitmap_matches": false,
+  "draws": 1177563694,
+  "idle": "0x0",
+  "deferred": "0x0",
+  "tick": 1269,
+  "resident_fnv": "1e5bff9c",
+  "observer_rx_counter": "0x17fc47dc",
+  "observer_rx_flags": "0x0",
+  "channel_mode": "0x0",
+  "chunk_fnv": [
+    "06479226",
+    "c02b0bb6",
+    "8f6fa88d",
+    "d9be4313",
+    "3ed80085"
+  ],
+  "resident_first_word": "0x6e5d9707",
+  "boundary": "native stock receive and CPS paths; debugger reads only",
+  "bitmap_unchanged": true,
+  "resident_unchanged": true,
+  "idle_unchanged": true,
+  "cps_restored": true,
+  "passed": true
+}

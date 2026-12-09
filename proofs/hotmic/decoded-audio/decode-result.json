@@ -1,0 +1,36 @@
+{
+  "decoder_command": [
+    "docker",
+    "run",
+    "--rm",
+    "-v",
+    "proofs/hotmic/decoded-audio:/work",
+    "-w",
+    "/work",
+    "baofeng-dsd-fme:cb579258",
+    "-fs",
+    "-i",
+    "discriminator.wav",
+    "-o",
+    "null",
+    "-w",
+    "decoded.wav",
+    "-d",
+    "mbe"
+  ],
+  "sample_rate": 8000,
+  "decoded_seconds": 44.88,
+  "rms_pcm": 906.4657307522981,
+  "peak_pcm": 16934.0,
+  "listening_gain": 3.545174234973586,
+  "voice_frames_present": true,
+  "files": {
+    "decoded-listen.wav": "e01a5de21e2c8889893e23e52606225ac07f801b1b559d40b96d13bee9db3011",
+    "decoded.wav": "67da72edd92f6c84b1beeb50035e6e0cbd893f1140152ec91c205230104acbd1",
+    "discriminator.wav": "3760cfab5ff2c480797d1e5b0a148cfb12a24793e9cc646d5d95e104f8ae2759",
+    "dsd.log": "a5dc3bdb2e385d8e0d2c297a438508bfe8c77b240c0b5169c8f14d6764c1af1d",
+    "fm-listen.wav": "6d78778291af80fc42733a52ac1e10e98a91a61b562528970b5f28a45b7d99e6",
+    "mbe20261207_181833_4567_S1.amb": "4542cfcdf0a97d7e162abed29e46084a622361742a533e9fe146b04be85d5ccc",
+    "result.json": "929e247c9e03e726ef658c84db704385e905a77dd29f06e3f642ae6de6d94e54"
+  }
+}

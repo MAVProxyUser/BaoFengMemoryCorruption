@@ -1,0 +1,92 @@
+{
+  "boundary": "DSD-FME demodulated RF; header CRC16 and complete payload CRC32 independently checked; DSD-FME strips confirmed-block CRC9 bytes",
+  "pdu_count": 142,
+  "confirmed_headers": [
+    {
+      "line": 143,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b8420591d"
+    },
+    {
+      "line": 147,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b8420591d"
+    },
+    {
+      "line": 151,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b8420591d"
+    },
+    {
+      "line": 155,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b8420591d"
+    },
+    {
+      "line": 302,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b84304b2c"
+    },
+    {
+      "line": 306,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b84304b2c"
+    },
+    {
+      "line": 310,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b84304b2c"
+    },
+    {
+      "line": 314,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "hex": "433000007b00007b84304b2c"
+    }
+  ],
+  "messages": [
+    {
+      "header_line": 155,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "header_hex": "433000007b00007b8420591d",
+      "end_line": 170,
+      "payload_hex": "0000000012277e277e2447505458542c30312c30312c30322c4e4f204649582a33420d0a06addce2",
+      "payload_sha256": "c8377e7191f4faedb5b1d97d40bb4b9b4647f38420ac700fc987f5f5f594343d",
+      "payload_crc32_valid": true,
+      "nmea": "$GPTXT,01,01,02,NO FIX*3B",
+      "nmea_checksum_valid": true
+    },
+    {
+      "header_line": 314,
+      "source": 123,
+      "destination": 123,
+      "blocks": 4,
+      "header_hex": "433000007b00007b84304b2c",
+      "end_line": 329,
+      "payload_hex": "0000000012277e277e2447505458542c30312c30312c30322c4e4f204649582a33420d0a06addce2",
+      "payload_sha256": "c8377e7191f4faedb5b1d97d40bb4b9b4647f38420ac700fc987f5f5f594343d",
+      "payload_crc32_valid": true,
+      "nmea": "$GPTXT,01,01,02,NO FIX*3B",
+      "nmea_checksum_valid": true
+    }
+  ],
+  "incomplete_messages": [],
+  "valid_gps_status_messages": 2
+}

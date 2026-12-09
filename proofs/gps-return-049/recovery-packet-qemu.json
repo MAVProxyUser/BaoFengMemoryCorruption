@@ -1,0 +1,9 @@
+{
+  "boundary": "native two-image DMR path; no guest memory/register writes",
+  "loader_handshake": [
+    "06",
+    "4d0109",
+    "4246555633322d5632"
+  ],
+  "passed": true
+}

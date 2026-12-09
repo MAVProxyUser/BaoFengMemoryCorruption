@@ -1,0 +1,18 @@
+{
+  "boundary": "independent passive HackRF capture decoded with DSD-FME",
+  "capture_sha256": "de88074950f2a7283267446079fa4cf8e806173cc8cb9ad590a71ed762d3c1dc",
+  "sender_application_sha256": "72bd84bb264e5f9b69d8aa15ec1ca7f1871d47e7ec7ec3b4de63d3ab27e04ea3",
+  "receiver_firmware": "DM32.01.01.049",
+  "operator_observation": "normal screen",
+  "receiver_execution_confirmed": false,
+  "artwork_copies": {
+    "load-00": 2,
+    "load-01": 2,
+    "load-02": 2,
+    "load-03": 2,
+    "load-04": 2,
+    "activate": 2
+  },
+  "qr_copies": 2,
+  "decoded_payloads_match": true
+}

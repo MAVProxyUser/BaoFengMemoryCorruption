@@ -1,0 +1,13 @@
+{
+  "reply_hex": "065053544731212102000000f958b432f958b4320000000000000000f958b432",
+  "phase": 2,
+  "staged_fnv": 850680057,
+  "before_fnv": 850680057,
+  "erase_return": 0,
+  "program_return": 0,
+  "after_fnv": 850680057,
+  "phase_name": "sector verified",
+  "staged_fnv_hex": "32b458f9",
+  "before_fnv_hex": "32b458f9",
+  "after_fnv_hex": "32b458f9"
+}

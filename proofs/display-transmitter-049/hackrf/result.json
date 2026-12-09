@@ -1,0 +1,60 @@
+{
+  "time": "2026-12-08T18:14:18.238356+00:00",
+  "receiver_command": [
+    "/Users/kfinisterre/Desktop/boba-test/baofeng-research/hackrf-host/build/hackrf-tools/src/hackrf_transfer",
+    "-d",
+    "000000000000000014d463dc2f7a4fe1",
+    "-r",
+    "local_evidence/display-transmitter-049/hackrf-cycle-05/rx.cs8",
+    "-f",
+    "144825000",
+    "-s",
+    "8000000",
+    "-b",
+    "3500000",
+    "-a",
+    "0",
+    "-p",
+    "0",
+    "-l",
+    "0",
+    "-g",
+    "0",
+    "-n",
+    "4160000000",
+    "-B"
+  ],
+  "reset_command": [],
+  "sample_rate": 8000000,
+  "center_hz": 144825000,
+  "target_hz": 144125000,
+  "format": "signed int8 interleaved I,Q",
+  "sdr_transmission": false,
+  "serial_commands_sent": false,
+  "events": [
+    {
+      "name": "receiver_started",
+      "monotonic_seconds": 450984.879041916,
+      "capture_bytes": 0
+    },
+    {
+      "name": "observation_start",
+      "monotonic_seconds": 450986.928410541,
+      "capture_bytes": 32505856
+    },
+    {
+      "name": "observation_end",
+      "monotonic_seconds": 450986.928416833,
+      "capture_bytes": 32505856
+    },
+    {
+      "name": "receiver_end",
+      "monotonic_seconds": 451504.955608166,
+      "capture_bytes": 8320000000
+    }
+  ],
+  "passed": true,
+  "receiver_returncode": 0,
+  "capture_bytes": 8320000000,
+  "capture_sha256": "de88074950f2a7283267446079fa4cf8e806173cc8cb9ad590a71ed762d3c1dc"
+}

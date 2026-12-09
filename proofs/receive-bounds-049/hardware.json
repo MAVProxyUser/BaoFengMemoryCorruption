@@ -1,0 +1,127 @@
+{
+  "firmware": "DM32.01.01.049",
+  "application_sha256": "00f95b132e575b034ca3078ceabb67937a2eeec4391fe9307d9e4b9e400d4a74",
+  "flash_completed": true,
+  "flash_blocks": 974,
+  "flash_log_sha256": "d36f103c16be1d178f4e4f5e21626596a4a507526b5851a93cb8eb71fe579032",
+  "cps_before": {
+    "utc": "2026-12-09T02:50:07.808429+00:00",
+    "model": "DP570UV",
+    "firmware": {
+      "raw": "444d33322e30312e30312e303439",
+      "text": "DM32.01.01.049"
+    },
+    "responsive": true,
+    "method": "stock CPS handshake, version read, explicit session exit"
+  },
+  "cps_after_reassembly": {
+    "utc": "2026-12-09T02:50:58.450482+00:00",
+    "model": "DP570UV",
+    "firmware": {
+      "raw": "444d33322e30312e30312e303439",
+      "text": "DM32.01.01.049"
+    },
+    "responsive": true,
+    "method": "stock CPS handshake, version read, explicit session exit"
+  },
+  "bench_channels": [
+    {
+      "number": 7,
+      "rx_hz": 144125000,
+      "tx_hz": 144125000,
+      "color_code": 1,
+      "timeslot": 1,
+      "radio_id_index": 0,
+      "source_id": 123
+    },
+    {
+      "number": 8,
+      "rx_hz": 145525000,
+      "tx_hz": 145525000,
+      "color_code": 1,
+      "timeslot": 1,
+      "radio_id_index": 0,
+      "source_id": 123
+    }
+  ],
+  "transmissions": [
+    {
+      "kind": "reassembly exploit",
+      "utc": "2026-12-09T02:50:39.148812+00:00",
+      "iq_sha256": "20455954e28c200cf264d34dd398a6322ac284091baad045613ae556930e7fb7",
+      "returncode": 0,
+      "frequency_hz": 145525000,
+      "gain_db": 45
+    },
+    {
+      "kind": "APRS exploit",
+      "utc": "2026-12-09T02:51:05.823133+00:00",
+      "iq_sha256": "68dadeaa6ccb1591055f56a3133090f77564f71e7c584a188d5aecbd1a6d53ef",
+      "returncode": 0,
+      "frequency_hz": 145525000,
+      "gain_db": 45
+    },
+    {
+      "kind": "ordinary APRS control",
+      "utc": "2026-12-09T02:53:16.677060+00:00",
+      "iq_sha256": "9c3b8044814c2dac8df47c77d467e062b3605f0783fcf8d29b7063d58847befb",
+      "returncode": 0,
+      "frequency_hz": 145525000,
+      "gain_db": 45
+    }
+  ],
+  "operator_observation": "Radio remains responsive with normal screen, empty APRS list, and no observed signal-bar movement.",
+  "physical_rf_regression_confirmed": false,
+  "status": "Candidate repair flashed and identified; physical RF regression not established. Pristine stock also failed the unchanged LED baseline on the same bench.",
+  "receive_path_correction": "Operator identified receiver on channel 7 and selected channel 8; APRS Info list cleared.",
+  "channel8_transmissions": [
+    {
+      "kind": "channel8-normal",
+      "utc": "2026-12-09T03:06:22.731427+00:00",
+      "iq_sha256": "ed8b0ca4fecc479e120bdd95f039ebbdee757579e2cd695a7b330113fa7f9727",
+      "returncode": 0,
+      "frequency_hz": 145525000
+    },
+    {
+      "kind": "channel8-malformed",
+      "utc": "2026-12-09T03:06:36.268249+00:00",
+      "iq_sha256": "46fef86c1f59a0ce94678961bcd291480f7bc1421c3c5cad09bb60558b93f5f7",
+      "returncode": 0,
+      "frequency_hz": 145525000
+    },
+    {
+      "kind": "channel8-reassembly",
+      "utc": "2026-12-09T03:06:53.142789+00:00",
+      "iq_sha256": "20455954e28c200cf264d34dd398a6322ac284091baad045613ae556930e7fb7",
+      "returncode": 0,
+      "frequency_hz": 145525000
+    }
+  ],
+  "pristine_baseline": {
+    "firmware": "DM32.01.01.049",
+    "stock_update_sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+    "application_sha256": "97106fc968c848d552a5ee906cc81173e49fd7069fec21d85af631e1cb2e70e5",
+    "flash_completed": true,
+    "flash_log_sha256": "a1cd58bcd42740a99cccaceb535d7346f829c50932f0d9b1c8120cbc77031c5b",
+    "known_good_iq_sha256": "20455954e28c200cf264d34dd398a6322ac284091baad045613ae556930e7fb7",
+    "replay_completed": true,
+    "physical_execution_confirmed": false,
+    "transmission_utc": "2026-12-09T03:16:02.942370+00:00",
+    "transmission_returncode": 0,
+    "serial_opened_during_replay": false,
+    "operator_observation": "Screen normal; APRS list empty; no continuous LED alternation reported."
+  },
+  "unpatched_receive_trace": {
+    "installed_application_sha256": "350258f00528def94c599299af6f02f8511cef8a5ce7821aef132e25c4d969f7",
+    "headers": 0,
+    "blocks": 0,
+    "idle_hook": 0,
+    "programmed_frequency_hz": 145525000,
+    "pll_status": 640,
+    "rssi_register_min": 126,
+    "rssi_register_max": 238,
+    "observed_before_dbm": -97,
+    "peak_dbm": -41,
+    "meaning": "RF energy reached the front end; no DMR header/block delivery was established. Debugger observations were read-only."
+  }
+}

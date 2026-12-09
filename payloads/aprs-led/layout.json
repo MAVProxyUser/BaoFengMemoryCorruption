@@ -1,0 +1,12 @@
+{
+  "status": "physically RF-validated; operator confirms red/green LEDs",
+  "entry": 245906,
+  "return_pc": 50625794,
+  "resident": 274432,
+  "idle_hook": 271356,
+  "stage_length": 162,
+  "resident_length": 66,
+  "stage_sha256": "11630633fa0332f8e5d5de186705cc50307223f4eb531f55f6317bf8457eaccd",
+  "field_hex": "3131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313192c00300",
+  "frame_bytes_sha256": "520f29609f1ea2c3b954c1c416db82a9a472c0c187922d6289ddc6771ca6f918"
+}

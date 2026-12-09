@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": {
+    "catalog_hashes": 18,
+    "distinct_images": 16,
+    "known_hardware_and_duplicate_uart_anchors": true,
+    "all_three_copy_layouts_verified": true,
+    "truncated_image_not_invented": true,
+    "raw_application_equivalence": true,
+    "changed_copy_rejected": true,
+    "unknown_layout_rejected": true,
+    "annotated_bytes_match_packets": true,
+    "led_candidates_built_from_profiles": [
+      "DM32.01.01.032",
+      "DM32.01.01.037",
+      "DM32.01.01.039",
+      "DM32.01.01.040",
+      "DM32.01.01.046",
+      "DM32.01.01.047",
+      "DM32.01.01.049",
+      "DM32.01.02.046",
+      "DM32.01.L01.048",
+      "DM32.NRF.02.049",
+      "DM32.NRF.01.049",
+      "DM32.NRFB.01.050",
+      "DM32.00.01.034",
+      "DM32.00.01.037",
+      "DM32.00.01.046",
+      "DM32.00.01.048"
+    ],
+    "led_049_matches_physical_packet": true
+  }
+}

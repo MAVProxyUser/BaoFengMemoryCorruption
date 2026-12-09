@@ -1,0 +1,1010 @@
+Linked image SHA256 11b607a4377a5875891706cfc4480c51082246a81bfa1aa55ac90cab6205716a; 3452 bytes at 0x030e4000.
+Installer jobs 00/01 carry image[0:640], 02/03 carry image[640:1280], and so on.
+A listed instruction may cross a message boundary; it executes only after the sector is assembled and committed.
+IMAGE+ JOBS   RUN VA    BYTES     ASSEMBLY / PSEUDOCODE
+0000   00/01   030e4000  d014      push r15
+0002   00/01   030e4002  00e0fd02  bsr 0x30e45fc  ; call agent.agent_poll
+0006   00/01   030e4006  6410      lrw r3, 0x423fc  ; r3 = os.idle_hook
+0008   00/01   030e4008  6093      ld.w r3, (r3, 0x0)  ; r3 = *(u32 *)os.idle_hook
+000a   00/01   030e400a  4410      lrw r2, 0x30e45fc  ; r2 = agent.agent_poll
+000c   00/01   030e400c  8e64      cmpne r3, r2  ; set condition: r3, r2
+000e   00/01   030e400e  0208      bt 0x30e4012  ; branch 0x30e4012
+0010   00/01   030e4010  0033      movi r3, 0  ; r3 = 0x0
+0012   00/01   030e4012  9014      pop r15  ; return to caller
+0014   00/01   030e4014  fc230400  .word 0x423fc  ; literal os.idle_hook
+0018   00/01   030e4018  fc450e03  .word 0x30e45fc  ; literal agent.agent_poll
+001c   00/01   030e401c  d214      push r4-r5, r15
+001e   00/01   030e401e  20ea0100  movih r0, 1  ; r0 = 0x10000
+0022   00/01   030e4022  00e48b01  addi r0, r0, 396  ; r0 = os.irq_save
+0026   00/01   030e4026  c17b      jsr r0  ; call os.irq_save
+0028   00/01   030e4028  23ea0100  movih r3, 1  ; r3 = 0x10000
+002c   00/01   030e402c  63e43b02  addi r3, r3, 572  ; r3 = os.sched_lock
+0030   00/01   030e4030  436d      mov r5, r0  ; r5 = r0
+0032   00/01   030e4032  cd7b      jsr r3  ; call os.sched_lock
+0034   00/01   030e4034  0130      movi r0, 1  ; r0 = 0x1
+0036   00/01   030e4036  00e01702  bsr 0x30e4464  ; call agent.hook_change
+003a   00/01   030e403a  23ea0100  movih r3, 1  ; r3 = 0x10000
+003e   00/01   030e403e  63e45f02  addi r3, r3, 608  ; r3 = os.sched_unlock
+0042   00/01   030e4042  036d      mov r4, r0  ; r4 = r0
+0044   00/01   030e4044  cd7b      jsr r3  ; call os.sched_unlock
+0046   00/01   030e4046  176c      mov r0, r5  ; r0 = r0
+0048   00/01   030e4048  00e03600  bsr 0x30e40b4  ; call agent.irq_restore
+004c   00/01   030e404c  4b10      lrw r2, 0x18004c00  ; r2 = 0x18004c00
+004e   00/01   030e404e  0033      movi r3, 0  ; r3 = 0x0
+0050   00/01   030e4050  63b2      st.w r3, (r2, 0xc)  ; *(u32 *)0x18004c0c = 0x0
+0052   00/01   030e4052  04e90f00  bez r4, 0x30e4070  ; branch r4, 0x30e4070
+0056   00/01   030e4056  4f6c      mov r1, r3  ; r1 = r3
+0058   00/01   030e4058  2db2      st.w r1, (r2, 0x34)  ; *(u32 *)r2+0x34 = r3
+005a   00/01   030e405a  0831      movi r1, 8  ; r1 = 0x8
+005c   00/01   030e405c  22b2      st.w r1, (r2, 0x8)  ; *(u32 *)r2+0x8 = 0x8
+005e   00/01   030e405e  02ea8023  movi r2, 9088  ; r2 = 0x2380
+0062   00/01   030e4062  b23a      bseti r2, 18
+0064   00/01   030e4064  2610      lrw r1, 0x30e45fc  ; r1 = agent.agent_poll
+0066   00/01   030e4066  1f92      ld.w r0, (r2, 0x7c)  ; r0 = *(u32 *)r2+0x7c
+0068   00/01   030e4068  4264      cmpne r0, r1  ; set condition: r0, r1
+006a   00/01   030e406a  0208      bt 0x30e406e  ; branch 0x30e406e
+006c   00/01   030e406c  7fb2      st.w r3, (r2, 0x7c)  ; *(u32 *)r2+0x7c = r3
+006e   00/01   030e406e  9214      pop r4-r5, r15  ; return to caller
+0070   00/01   030e4070  01ea0105  movi r1, 1281  ; r1 = 0x501
+0074   00/01   030e4074  f207      br 0x30e4058  ; branch 0x30e4058
+0076   00/01   030e4076  0000      bkpt
+0078   00/01   030e4078  004c0018  .word 0x18004c00  ; literal 0x18004c00
+007c   00/01   030e407c  fc450e03  .word 0x30e45fc  ; literal agent.agent_poll
+0080   00/01   030e4080  8060      addu r2, r0
+0082   00/01   030e4082  6081      ld.b r3, (r1, 0x0)  ; r3 = *(u8 *)r1+0x0
+0084   00/01   030e4084  60a0      st.b r3, (r0, 0x0)  ; *(u8 *)r0+0x0 = r3
+0086   00/01   030e4086  0020      addi r0, 1
+0088   00/01   030e4088  8264      cmpne r0, r2  ; set condition: r0, r2
+008a   00/01   030e408a  0021      addi r1, 1
+008c   00/01   030e408c  fb0b      bt 0x30e4082  ; branch 0x30e4082
+008e   00/01   030e408e  3c78      rts  ; return to caller
+0090   00/01   030e4090  c36c      mov r3, r0  ; r3 = r0
+0092   00/01   030e4092  4060      addu r1, r0
+0094   00/01   030e4094  22ea0001  movih r2, 256  ; r2 = 0x1000000
+0098   00/01   030e4098  42e49201  addi r2, r2, 403  ; r2 = 0x1000193
+009c   00/01   030e409c  0510      lrw r0, 0x811c9dc5  ; r0 = 0x811c9dc5
+009e   00/01   030e409e  4e64      cmpne r3, r1  ; set condition: r3, r1
+00a0   00/01   030e40a0  0208      bt 0x30e40a4  ; branch 0x30e40a4
+00a2   00/01   030e40a2  3c78      rts  ; return to caller
+00a4   00/01   030e40a4  83d90000  ld.b r12, (r3, 0x0)  ; r12 = *(u8 *)r3+0x0
+00a8   00/01   030e40a8  316c      xor r0, r12
+00aa   00/01   030e40aa  087c      mult r0, r2
+00ac   00/01   030e40ac  0023      addi r3, 1
+00ae   00/01   030e40ae  f807      br 0x30e409e  ; branch 0x30e409e
+00b0   00/01   030e40b0  c59d1c81  .word 0x811c9dc5  ; literal 0x811c9dc5
+00b4   00/01   030e40b4  d014      push r15
+00b6   00/01   030e40b6  23ea0100  movih r3, 1  ; r3 = 0x10000
+00ba   00/01   030e40ba  63e49b01  addi r3, r3, 412  ; r3 = os.irq_restore
+00be   00/01   030e40be  cd7b      jsr r3  ; call os.irq_restore
+00c0   00/01   030e40c0  9014      pop r15  ; return to caller
+00c2   00/01   030e40c2  0000      bkpt
+00c4   00/01   030e40c4  02eac0f7  movi r2, 63424  ; r2 = 0xf7c0
+00c8   00/01   030e40c8  42c40249  rotli r2, r2, 2
+00cc   00/01   030e40cc  0a31      movi r1, 10  ; r1 = 0xa
+00ce   00/01   030e40ce  7492      ld.w r3, (r2, 0x50)  ; r3 = *(u32 *)r2+0x50
+00d0   00/01   030e40d0  20c42080  divu r0, r0, r1
+00d4   00/01   030e40d4  0e64      cmpne r3, r0  ; set condition: r3, r0
+00d6   00/01   030e40d6  0508      bt 0x30e40e0  ; branch 0x30e40e0
+00d8   00/01   030e40d8  5592      ld.w r2, (r2, 0x54)  ; r2 = *(u32 *)r2+0x54
+00da   00/01   030e40da  8e64      cmpne r3, r2  ; set condition: r3, r2
+00dc   00/01   030e40dc  0364      mvcv r0
+00de   00/01   030e40de  3c78      rts  ; return to caller
+00e0   00/01   030e40e0  0030      movi r0, 0  ; r0 = 0x0
+00e2   00/01   030e40e2  fe07      br 0x30e40de  ; branch 0x30e40de
+00e4   00/01   030e40e4  7049      lsri r3, r1, 16
+00e6   00/01   030e40e6  20a8      st.h r1, (r0, 0x0)  ; *(u16 *)r0+0x0 = r1
+00e8   00/01   030e40e8  3849      lsri r1, r1, 24
+00ea   00/01   030e40ea  62a0      st.b r3, (r0, 0x2)  ; *(u8 *)r0+0x2 = r3
+00ec   00/01   030e40ec  23a0      st.b r1, (r0, 0x3)  ; *(u8 *)r0+0x3 = r1
+00ee   00/01   030e40ee  3c78      rts  ; return to caller
+00f0   00/01   030e40f0  d014      push r15
+00f2   00/01   030e40f2  4839      cmpnei r1, 8  ; set condition: r1, 8
+00f4   00/01   030e40f4  1108      bt 0x30e4116  ; branch 0x30e4116
+00f6   00/01   030e40f6  c36c      mov r3, r0  ; r3 = r0
+00f8   00/01   030e40f8  4910      lrw r2, 0x30e4a7c  ; r2 = agent.stock.0
+00fa   00/01   030e40fa  80e50700  addi r12, r0, 8
+00fe   00/01   030e40fe  e3d90000  ld.b r15, (r3, 0x0)  ; r15 = *(u8 *)r3+0x0
+0102   00/01   030e4102  a2d90000  ld.b r13, (r2, 0x0)  ; r13 = *(u8 *)agent.stock.0
+0106   00/01   030e4106  7e67      cmpne r15, r13  ; set condition: r15, r13
+0108   00/01   030e4108  0708      bt 0x30e4116  ; branch 0x30e4116
+010a   00/01   030e410a  0023      addi r3, 1
+010c   00/01   030e410c  0e67      cmpne r3, r12  ; set condition: r3, r12
+010e   00/01   030e410e  0022      addi r2, 1
+0110   00/01   030e4110  f70b      bt 0x30e40fe  ; branch 0x30e40fe
+0112   00/01   030e4112  4831      movi r1, 72  ; r1 = 0x48
+0114   00/01   030e4114  0310      lrw r0, 0x18004c00  ; r0 = 0x18004c00
+0116   00/01   030e4116  6410      lrw r3, 0x302b2e8  ; r3 = cps.transmit
+0118   00/01   030e4118  cd7b      jsr r3  ; call cps.transmit
+011a   00/01   030e411a  9014      pop r15  ; return to caller
+011c   00/01   030e411c  7c4a0e03  .word 0x30e4a7c  ; literal agent.stock.0
+0120   00/01   030e4120  004c0018  .word 0x18004c00  ; literal 0x18004c00
+0124   00/01   030e4124  e8b20203  .word 0x302b2e8  ; literal cps.transmit
+0128   00/01   030e4128  d214      push r4-r5, r15
+012a   00/01   030e412a  9f10      lrw r4, 0x18004c00  ; r4 = 0x18004c00
+012c   00/01   030e412c  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)0x18004c08
+012e   00/01   030e412e  463b      cmpnei r3, 6  ; set condition: r3, 6
+0130   00/01   030e4130  1508      bt 0x30e415a  ; branch 0x30e415a
+0132   00/01   030e4132  0131      movi r1, 1  ; r1 = 0x1
+0134   00/01   030e4134  7d10      lrw r3, 0x30576ec  ; r3 = dmr.select_channel
+0136   00/01   030e4136  0494      ld.w r0, (r4, 0x10)  ; r0 = *(u32 *)r4+0x10
+0138   00/01   030e4138  cd7b      jsr r3  ; call dmr.select_channel
+013a   00/01   030e413a  0133      movi r3, 1  ; r3 = 0x1
+013c   00/01   030e413c  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x1
+013e   00/01   030e413e  03ea0024  movi r3, 9216  ; r3 = 0x2400
+0142   00/01   030e4142  b23b      bseti r3, 18
+0144   00/01   030e4144  01ea4c04  movi r1, 1100  ; r1 = 0x44c
+0148   00/01   030e4148  4293      ld.w r2, (r3, 0x8)  ; r2 = *(u32 *)r3+0x8
+014a   00/01   030e414a  6a94      ld.w r3, (r4, 0x28)  ; r3 = *(u32 *)r4+0x28
+014c   00/01   030e414c  c47c      mult r3, r1
+014e   00/01   030e414e  fa31      movi r1, 250  ; r1 = 0xfa
+0150   00/01   030e4150  2741      lsli r1, r1, 7
+0152   00/01   030e4152  8460      addu r2, r1
+0154   00/01   030e4154  c860      addu r3, r2
+0156   00/01   030e4156  68b4      st.w r3, (r4, 0x20)  ; *(u32 *)r4+0x20 = r3
+0158   00/01   030e4158  9214      pop r4-r5, r15  ; return to caller
+015a   00/01   030e415a  423b      cmpnei r3, 2  ; set condition: r3, 2
+015c   00/01   030e415c  0508      bt 0x30e4166  ; branch 0x30e4166
+015e   00/01   030e415e  0594      ld.w r0, (r4, 0x14)  ; r0 = *(u32 *)r4+0x14
+0160   00/01   030e4160  0131      movi r1, 1  ; r1 = 0x1
+0162   00/01   030e4162  7210      lrw r3, 0x30576ec  ; r3 = dmr.select_channel
+0164   00/01   030e4164  cd7b      jsr r3  ; call dmr.select_channel
+0166   00/01   030e4166  9010      lrw r4, 0x18004c00  ; r4 = 0x18004c00
+0168   00/01   030e4168  1094      ld.w r0, (r4, 0x40)  ; r0 = *(u32 *)0x18004c40
+016a   00/01   030e416a  ffe3adff  bsr 0x30e40c4  ; call agent.frequency
+016e   00/01   030e416e  20e90800  bnez r0, 0x30e417e  ; branch r0, 0x30e417e
+0172   00/01   030e4172  03ea0101  movi r3, 257  ; r3 = 0x101
+0176   00/01   030e4176  6db4      st.w r3, (r4, 0x34)  ; *(u32 *)r4+0x34 = 0x101
+0178   00/01   030e4178  0633      movi r3, 6  ; r3 = 0x6
+017a   00/01   030e417a  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x6
+017c   00/01   030e417c  ee07      br 0x30e4158  ; branch 0x30e4158
+017e   00/01   030e417e  4c10      lrw r2, 0x18004c44  ; r2 = 0x18004c44
+0180   00/01   030e4180  0031      movi r1, 0  ; r1 = 0x0
+0182   00/01   030e4182  0130      movi r0, 1  ; r0 = 0x1
+0184   00/01   030e4184  6b10      lrw r3, 0x301db6c  ; r3 = dmr.data_call_setup
+0186   00/01   030e4186  cd7b      jsr r3  ; call dmr.data_call_setup
+0188   00/01   030e4188  436d      mov r5, r0  ; r5 = r0
+018a   00/01   030e418a  00e90500  bez r0, 0x30e4194  ; branch r0, 0x30e4194
+018e   00/01   030e418e  60ec0002  ori r3, r0, 512  ; r3 = r3
+0192   00/01   030e4192  f207      br 0x30e4176  ; branch 0x30e4176
+0194   00/01   030e4194  6810      lrw r3, 0x30235b8  ; r3 = dmr.start_data_call
+0196   00/01   030e4196  cd7b      jsr r3  ; call dmr.start_data_call
+0198   00/01   030e4198  6810      lrw r3, 0x300d0a4  ; r3 = dmr.post_tx_event
+019a   00/01   030e419a  0830      movi r0, 8  ; r0 = 0x8
+019c   00/01   030e419c  cd7b      jsr r3  ; call dmr.post_tx_event
+019e   00/01   030e419e  a7b4      st.w r5, (r4, 0x1c)  ; *(u32 *)r4+0x1c = r5
+01a0   00/01   030e41a0  0333      movi r3, 3  ; r3 = 0x3
+01a2   00/01   030e41a2  ec07      br 0x30e417a  ; branch 0x30e417a
+01a4   00/01   030e41a4  004c0018  .word 0x18004c00  ; literal 0x18004c00
+01a8   00/01   030e41a8  ec760503  .word 0x30576ec  ; literal dmr.select_channel
+01ac   00/01   030e41ac  444c0018  .word 0x18004c44  ; literal 0x18004c44
+01b0   00/01   030e41b0  6cdb0103  .word 0x301db6c  ; literal dmr.data_call_setup
+01b4   00/01   030e41b4  b8350203  .word 0x30235b8  ; literal dmr.start_data_call
+01b8   00/01   030e41b8  a4d00003  .word 0x300d0a4  ; literal dmr.post_tx_event
+01bc   00/01   030e41bc  6e10      lrw r3, 0x18004c00  ; r3 = 0x18004c00
+01be   00/01   030e41be  0030      movi r0, 0  ; r0 = 0x0
+01c0   00/01   030e41c0  4e10      lrw r2, 0x18004c48  ; r2 = 0x18004c48
+01c2   00/01   030e41c2  4f6c      mov r1, r3  ; r1 = 0x18004c00
+01c4   00/01   030e41c4  0023      addi r3, 1  ; r3 = 0x18004c01
+01c6   00/01   030e41c6  8e64      cmpne r3, r2  ; set condition: r3, r2
+01c8   00/01   030e41c8  00a1      st.b r0, (r1, 0x0)  ; *(u8 *)0x18004c00 = 0x0
+01ca   00/01   030e41ca  fc0b      bt 0x30e41c2  ; branch 0x30e41c2
+01cc   00/01   030e41cc  4a10      lrw r2, 0x18004c00  ; r2 = 0x18004c00
+01ce   00/01   030e41ce  6c10      lrw r3, 0x52505306  ; r3 = 0x52505306
+01d0   00/01   030e41d0  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)0x18004c00 = 0x52505306
+01d2   00/01   030e41d2  6c10      lrw r3, 0x31474244  ; r3 = 0x31474244
+01d4   00/01   030e41d4  61b2      st.w r3, (r2, 0x4)  ; *(u32 *)0x18004c04 = 0x31474244
+01d6   00/01   030e41d6  0133      movi r3, 1  ; r3 = 0x1
+01d8   00/01   030e41d8  63b2      st.w r3, (r2, 0xc)  ; *(u32 *)0x18004c0c = 0x1
+01da   00/01   030e41da  0233      movi r3, 2  ; r3 = 0x2
+01dc   00/01   030e41dc  6eb2      st.w r3, (r2, 0x38)  ; *(u32 *)0x18004c38 = 0x2
+01de   00/01   030e41de  6a10      lrw r3, 0x1d7b  ; r3 = 0x1d7b
+01e0   00/01   030e41e0  6c4b      lsri r3, r3, 12
+01e2   00/01   030e41e2  6443      lsli r3, r3, 4
+01e4   00/01   030e41e4  0123      addi r3, 2
+01e6   00/01   030e41e6  6ab2      st.w r3, (r2, 0x28)  ; *(u32 *)0x18004c28 = r3
+01e8   00/01   030e41e8  03ea0032  movi r3, 12800  ; r3 = 0x3200
+01ec   00/01   030e41ec  b23b      bseti r3, 18
+01ee   00/01   030e41ee  4710      lrw r2, 0x31525053  ; r2 = 0x31525053
+01f0   00/01   030e41f0  40b3      st.w r2, (r3, 0x0)  ; *(u32 *)r3+0x0 = 0x31525053
+01f2   00/01   030e41f2  3c78      rts  ; return to caller
+01f4   00/01   030e41f4  004c0018  .word 0x18004c00  ; literal 0x18004c00
+01f8   00/01   030e41f8  484c0018  .word 0x18004c48  ; literal 0x18004c48
+01fc   00/01   030e41fc  06535052  .word 0x52505306  ; literal 0x52505306
+0200   00/01   030e4200  44424731  .word 0x31474244  ; literal 0x31474244
+0204   00/01   030e4204  7b1d0000  .word 0x1d7b  ; literal 0x1d7b
+0208   00/01   030e4208  53505231  .word 0x31525053  ; literal 0x31525053
+020c   00/01   030e420c  d214      push r4-r5, r15
+020e   00/01   030e420e  8413      lrw r4, 0x1d7b  ; r4 = 0x1d7b
+0210   00/01   030e4210  6c4c      lsri r3, r4, 12
+0212   00/01   030e4212  6443      lsli r3, r3, 4
+0214   00/01   030e4214  c064      cmphs r0, r3  ; set condition: r0, r3
+0216   00/01   030e4216  240c      bf 0x30e425e  ; branch 0x30e425e
+0218   00/01   030e4218  0123      addi r3, 2
+021a   00/01   030e421a  c064      cmphs r0, r3  ; set condition: r0, r3
+021c   00/01   030e421c  bc08      bt 0x30e4394  ; branch 0x30e4394
+021e   00/01   030e421e  4832      movi r2, 72  ; r2 = 0x48
+0220   00/01   030e4220  2013      lrw r1, 0x30e4a88  ; r1 = agent.activation_template
+0222   00/01   030e4222  0113      lrw r0, 0x18005400  ; r0 = 0x18005400
+0224   00/01   030e4224  ffe32eff  bsr 0x30e4080  ; call agent.copy
+0228   00/01   030e4228  24e4fe1f  subi r1, r4, 4095
+022c   00/01   030e422c  1f12      lrw r0, 0x18005434  ; r0 = 0x18005434
+022e   00/01   030e422e  ffe35bff  bsr 0x30e40e4  ; call agent.le32
+0232   00/01   030e4232  24e4fe1f  subi r1, r4, 4095
+0236   00/01   030e4236  00ea90c3  movi r0, 50064  ; r0 = 0xc390
+023a   00/01   030e423a  40c50049  rotli r0, r0, 10
+023e   00/01   030e423e  ffe329ff  bsr 0x30e4090  ; call agent.fnv
+0242   00/01   030e4242  436c      mov r1, r0  ; r1 = r0
+0244   00/01   030e4244  1a12      lrw r0, 0x18005440  ; r0 = 0x18005440
+0246   00/01   030e4246  ffe34fff  bsr 0x30e40e4  ; call agent.le32
+024a   00/01   030e424a  3a12      lrw r1, 0x30e4514  ; r1 = agent.agent_activate
+024c   00/01   030e424c  1a12      lrw r0, 0x18005444  ; r0 = 0x18005444
+024e   00/01   030e424e  ffe34bff  bsr 0x30e40e4  ; call agent.le32
+0252   00/01   030e4252  4832      movi r2, 72  ; r2 = 0x48
+0254   00/01   030e4254  3412      lrw r1, 0x18005400  ; r1 = 0x18005400
+0256   00/01   030e4256  1912      lrw r0, 0x18005000  ; r0 = 0x18005000
+0258   00/01   030e4258  00e02803  bsr 0x30e48a8  ; call agent.persistent_packet
+025c   00/01   030e425c  921460e4  .word 0xe4601492  ; literal 0xe4601492
+0262   00/01   030e4262  a448      lsri r5, r0, 4
+0264   00/01   030e4264  02eae430  movi r2, 12516  ; r2 = 0x30e4
+0268   00/01   030e4268  0d3b      cmphsi r3, 14  ; set condition: r3, 14
+026a   00/01   030e426a  4861      addu r5, r2
+026c   00/01   030e426c  ac45      lsli r5, r5, 12
+026e   00/01   030e426e  7708      bt 0x30e435c  ; branch 0x30e435c
+0270   00/01   030e4270  614b      lsri r3, r3, 1
+0272   00/01   030e4272  a034      movi r4, 160  ; r4 = 0xa0
+0274   00/01   030e4274  463b      cmpnei r3, 6  ; set condition: r3, 6
+0276   00/01   030e4276  8244      lsli r4, r4, 2
+0278   00/01   030e4278  83c42184  mult r1, r3, r4
+027c   00/01   030e427c  0308      bt 0x30e4282  ; branch 0x30e4282
+027e   00/01   030e427e  8034      movi r4, 128  ; r4 = 0x80
+0280   02/03   030e4280  8144      lsli r4, r4, 1
+0282   02/03   030e4282  6912      lrw r3, 0x18005400  ; r3 = 0x18005400
+0284   02/03   030e4284  02ead014  movi r2, 5328  ; r2 = 0x14d0
+0288   02/03   030e4288  0d12      lrw r0, 0x18005404  ; r0 = 0x18005404
+028a   02/03   030e428a  40ab      st.h r2, (r3, 0x0)  ; *(u16 *)0x18005400 = 0x14d0
+028c   02/03   030e428c  2cea42ec  movih r12, 60482  ; r12 = 0xec420000
+0290   02/03   030e4290  4cc44c28  bseti r12, r12, 2
+0294   02/03   030e4294  02eadd15  movi r2, 5597  ; r2 = 0x15dd
+0298   02/03   030e4298  8a6c      nor r2, r2
+029a   02/03   030e429a  41ab      st.h r2, (r3, 0x2)  ; *(u16 *)0x18005402 = r2
+029c   02/03   030e429c  80dd0020  st.w r12, (r0, 0x0)  ; *(u32 *)0x18005404 = r12
+02a0   02/03   030e42a0  00eafc23  movi r0, 9212  ; r0 = 0x23fc
+02a4   02/03   030e42a4  04ab      st.h r0, (r3, 0x8)  ; *(u16 *)0x18005408 = 0x23fc
+02a6   02/03   030e42a6  00eadc15  movi r0, 5596  ; r0 = 0x15dc
+02aa   02/03   030e42aa  026c      nor r0, r0
+02ac   02/03   030e42ac  05ab      st.h r0, (r3, 0xa)  ; *(u16 *)0x1800540a = r0
+02ae   02/03   030e42ae  0512      lrw r0, 0x1800540c  ; r0 = 0x1800540c
+02b0   02/03   030e42b0  2cea63ec  movih r12, 60515  ; r12 = 0xec630000
+02b4   02/03   030e42b4  80dd0020  st.w r12, (r0, 0x0)  ; *(u32 *)0x1800540c = 0xec630000
+02b8   02/03   030e42b8  0cea22ea  movi r12, 59938  ; r12 = 0xea22
+02bc   02/03   030e42bc  4cc64c28  bseti r12, r12, 18
+02c0   02/03   030e42c0  83dd0520  .word 0x2005dd83  ; literal 0x2005dd83
+02c4   02/03   030e42c4  8cea4000  lrw r12, 0x2408ec42  ; r12 = 0x2408ec42
+02c8   02/03   030e42c8  4fab      st.h r2, (r3, 0x1e)  ; *(u16 *)0x1800541e = r2
+02ca   02/03   030e42ca  83dd0620  st.w r12, (r3, 0x18)  ; *(u32 *)0x18005418 = 0x2408ec42
+02ce   02/03   030e42ce  0cea9f6d  movi r12, 28063  ; r12 = 0x6d9f
+02d2   02/03   030e42d2  326f      nor r12, r12
+02d4   02/03   030e42d4  83dd0e10  st.h r12, (r3, 0x1c)  ; *(u16 *)0x1800541c = r12
+02d8   02/03   030e42d8  5c11      lrw r2, 0x18005420  ; r2 = 0x18005420
+02da   02/03   030e42da  0030      movi r0, 0  ; r0 = 0x0
+02dc   02/03   030e42dc  8cea3c00  lrw r12, 0xec421800  ; r12 = 0xec421800
+02e0   02/03   030e42e0  08ab      st.h r0, (r3, 0x10)  ; *(u16 *)0x18005410 = 0x0
+02e2   02/03   030e42e2  00ea9f4d  movi r0, 19871  ; r0 = 0x4d9f
+02e6   02/03   030e42e6  026c      nor r0, r0
+02e8   02/03   030e42e8  09ab      st.h r0, (r3, 0x12)  ; *(u16 *)0x18005412 = r0
+02ea   02/03   030e42ea  82dd0020  st.w r12, (r2, 0x0)  ; *(u32 *)0x18005420 = 0xec421800
+02ee   02/03   030e42ee  13ab      st.h r0, (r3, 0x26)  ; *(u16 *)0x18005426 = r0
+02f0   02/03   030e42f0  1811      lrw r0, 0x1800ea20  ; r0 = 0x1800ea20
+02f2   02/03   030e42f2  0cea304c  movi r12, 19504  ; r12 = 0x4c30
+02f6   02/03   030e42f6  0ab3      st.w r0, (r3, 0x28)  ; *(u32 *)0x18005428 = 0x1800ea20
+02f8   02/03   030e42f8  00eaff13  movi r0, 5119  ; r0 = 0x13ff
+02fc   02/03   030e42fc  026c      nor r0, r0
+02fe   02/03   030e42fe  83dd1210  st.h r12, (r3, 0x24)  ; *(u16 *)0x18005424 = 0x4c30
+0302   02/03   030e4302  16ab      st.h r0, (r3, 0x2c)  ; *(u16 *)0x1800542c = r0
+0304   02/03   030e4304  0cea03c0  movi r12, 49155  ; r12 = 0xc003
+0308   02/03   030e4308  acc40c49  rotli r12, r12, 5
+030c   02/03   030e430c  0849      lsri r0, r1, 8
+030e   02/03   030e430e  3060      addu r0, r12
+0310   02/03   030e4310  2ea2      st.b r1, (r2, 0xe)  ; *(u8 *)0x1800542e = r1
+0312   02/03   030e4312  0fa2      st.b r0, (r2, 0xf)  ; *(u8 *)0x1800542f = r0
+0314   02/03   030e4314  02ea6dc8  movi r2, 51309  ; r2 = 0xc86d
+0318   02/03   030e4318  42c44208  ixw r2, r2, r2
+031c   02/03   030e431c  4cb3      st.w r2, (r3, 0x30)  ; *(u32 *)0x18005430 = r2
+031e   02/03   030e431e  4e11      lrw r2, 0xc08cec21  ; r2 = 0xc08cec21
+0320   02/03   030e4320  9fab      st.h r4, (r3, 0x3e)  ; *(u16 *)0x1800543e = r4
+0322   02/03   030e4322  4db3      st.w r2, (r3, 0x34)  ; *(u32 *)0x18005434 = 0xc08cec21
+0324   02/03   030e4324  02ea22ea  movi r2, 59938  ; r2 = 0xea22
+0328   02/03   030e4328  4eb3      st.w r2, (r3, 0x38)  ; *(u32 *)0x18005438 = 0xea22
+032a   02/03   030e432a  02eabd13  movi r2, 5053  ; r2 = 0x13bd
+032e   02/03   030e432e  8a6c      nor r2, r2
+0330   02/03   030e4330  5eab      st.h r2, (r3, 0x3c)  ; *(u16 *)0x1800543c = r2
+0332   02/03   030e4332  02ea23ea  movi r2, 59939  ; r2 = 0xea23
+0336   02/03   030e4336  b13a      bseti r2, 17
+0338   02/03   030e4338  50b3      st.w r2, (r3, 0x40)  ; *(u32 *)0x18005440 = r2
+033a   02/03   030e433a  4811      lrw r2, 0xb338ec63  ; r2 = 0xb338ec63
+033c   02/03   030e433c  5460      addu r1, r5
+033e   02/03   030e433e  51b3      st.w r2, (r3, 0x44)  ; *(u32 *)0x18005444 = 0xb338ec63
+0340   02/03   030e4340  7b10      lrw r3, 0x18005440  ; r3 = 0x18005440
+0342   02/03   030e4342  02eacd7b  movi r2, 31693  ; r2 = 0x7bcd
+0346   02/03   030e4346  44ab      st.h r2, (r3, 0x8)  ; *(u16 *)0x18005448 = 0x7bcd
+0348   02/03   030e4348  02ea9014  movi r2, 5264  ; r2 = 0x1490
+034c   02/03   030e434c  45ab      st.h r2, (r3, 0xa)  ; *(u16 *)0x1800544a = 0x1490
+034e   02/03   030e434e  0411      lrw r0, 0x1800544c  ; r0 = 0x1800544c
+0350   02/03   030e4350  936c      mov r2, r4  ; r2 = r4
+0352   02/03   030e4352  ffe397fe  bsr 0x30e4080  ; call agent.copy
+0356   02/03   030e4356  44e44b00  addi r2, r4, 76
+035a   02/03   030e435a  7d07      br 0x30e4254  ; branch 0x30e4254
+035c   02/03   030e435c  02ea1602  movi r2, 534  ; r2 = 0x216
+0360   02/03   030e4360  20111110  .word 0x10111120  ; literal 0x10111120
+0364   02/03   030e4364  ffe38efe  bsr 0x30e4080  ; call agent.copy
+0368   02/03   030e4368  8031      movi r1, 128  ; r1 = 0x80
+036a   02/03   030e436a  2541      lsli r1, r1, 5
+036c   02/03   030e436c  176c      mov r0, r5  ; r0 = r5
+036e   02/03   030e436e  ffe391fe  bsr 0x30e4090  ; call agent.fnv
+0372   02/03   030e4372  036d      mov r4, r0  ; r4 = r0
+0374   02/03   030e4374  576c      mov r1, r5  ; r1 = r5
+0376   02/03   030e4376  1c10      lrw r0, 0x180055de  ; r0 = 0x180055de
+0378   02/03   030e4378  ffe3b6fe  bsr 0x30e40e4  ; call agent.le32
+037c   02/03   030e437c  25e4ff0f  addi r1, r5, 4096
+0380   02/03   030e4380  1a10      lrw r0, 0x180055e6  ; r0 = 0x180055e6
+0382   02/03   030e4382  ffe3b1fe  bsr 0x30e40e4  ; call agent.le32
+0386   02/03   030e4386  536c      mov r1, r4  ; r1 = r0
+0388   02/03   030e4388  1910      lrw r0, 0x180055d2  ; r0 = 0x180055d2
+038a   02/03   030e438a  ffe3adfe  bsr 0x30e40e4  ; call agent.le32
+038e   02/03   030e438e  02ea1602  movi r2, 534  ; r2 = 0x216
+0392   02/03   030e4392  6107      br 0x30e4254  ; branch 0x30e4254
+0394   02/03   030e4394  0030      movi r0, 0  ; r0 = 0x0
+0396   02/03   030e4396  0028      subi r0, 1  ; r0 = 0xffffffff
+0398   02/03   030e4398  62070000  .word 0x762  ; literal 0x762
+039c   02/03   030e439c  7b1d0000  .word 0x1d7b  ; literal 0x1d7b
+03a0   02/03   030e43a0  884a0e03  .word 0x30e4a88  ; literal agent.activation_template
+03a4   02/03   030e43a4  00540018  .word 0x18005400  ; literal 0x18005400
+03a8   02/03   030e43a8  34540018  .word 0x18005434  ; literal 0x18005434
+03ac   02/03   030e43ac  40540018  .word 0x18005440  ; literal 0x18005440
+03b0   02/03   030e43b0  14450e03  .word 0x30e4514  ; literal agent.agent_activate
+03b4   02/03   030e43b4  44540018  .word 0x18005444  ; literal 0x18005444
+03b8   02/03   030e43b8  00500018  .word 0x18005000  ; literal 0x18005000
+03bc   02/03   030e43bc  04540018  .word 0x18005404  ; literal 0x18005404
+03c0   02/03   030e43c0  0c540018  .word 0x1800540c  ; literal 0x1800540c
+03c4   02/03   030e43c4  42ec0824  .word 0x2408ec42  ; literal 0x2408ec42
+03c8   02/03   030e43c8  20540018  .word 0x18005420  ; literal 0x18005420
+03cc   02/03   030e43cc  001842ec  .word 0xec421800  ; literal 0xec421800
+03d2   02/03   030e43d2  0018      addi r0, r14, 0
+03d4   02/03   030e43d4  21ec8cc0  .word 0xc08cec21  ; literal 0xc08cec21
+03d8   02/03   030e43d8  63ec38b3  .word 0xb338ec63  ; literal 0xb338ec63
+03dc   02/03   030e43dc  4c540018  .word 0x1800544c  ; literal 0x1800544c
+03e0   02/03   030e43e0  d04a0e03  .word 0x30e4ad0  ; literal agent.commit_template
+03e4   02/03   030e43e4  de550018  .word 0x180055de  ; literal 0x180055de
+03e8   02/03   030e43e8  e6550018  .word 0x180055e6  ; literal 0x180055e6
+03ec   02/03   030e43ec  d2550018  .word 0x180055d2  ; literal 0x180055d2
+03f0   02/03   030e43f0  d514      push r4-r8, r15
+03f2   02/03   030e43f2  436d      mov r5, r0  ; r5 = r0
+03f4   02/03   030e43f4  0334      movi r4, 3  ; r4 = 0x3
+03f6   02/03   030e43f6  06eae8bd  movi r6, 48616  ; r6 = 0xbde8
+03fa   02/03   030e43fa  b13e      bseti r6, 17
+03fc   02/03   030e43fc  07eab8be  movi r7, 48824  ; r7 = 0xbeb8
+0400   02/03   030e4400  b13f88ea  .word 0xea883fb1  ; literal 0xea883fb1
+0406   02/03   030e4406  8031      movi r1, 128  ; r1 = 0x80
+0408   02/03   030e4408  2541      lsli r1, r1, 5
+040a   02/03   030e440a  176c      mov r0, r5  ; r0 = r0
+040c   02/03   030e440c  d97b      jsr r6  ; call r6
+040e   02/03   030e440e  20e91f00  bnez r0, 0x30e444c  ; branch r0, 0x30e444c
+0412   02/03   030e4412  8031      movi r1, 128  ; r1 = 0x80
+0414   02/03   030e4414  02ea03c0  movi r2, 49155  ; r2 = 0xc003
+0418   02/03   030e4418  a2c50249  rotli r2, r2, 13
+041c   02/03   030e441c  2541      lsli r1, r1, 5
+041e   02/03   030e441e  176c      mov r0, r5  ; r0 = r5
+0420   02/03   030e4420  dd7b      jsr r7  ; call r7
+0422   02/03   030e4422  20e91500  bnez r0, 0x30e444c  ; branch r0, 0x30e444c
+0426   02/03   030e4426  6e10      lrw r3, 0xe000f000  ; r3 = 0xe000f000
+0428   02/03   030e4428  013241b3  .word 0xb3413201  ; literal 0xb3413201
+042c   02/03   030e442c  03ea03c0  movi r3, 49155  ; r3 = 0xc003
+0430   02/03   030e4430  a3c50349  rotli r3, r3, 13
+0434   02/03   030e4434  545b      addu r2, r3, r5
+0436   02/03   030e4436  2b10      lrw r1, 0xe7ffa000  ; r1 = 0xe7ffa000
+0438   02/03   030e4438  8460      addu r2, r1
+043a   02/03   030e443a  2082      ld.b r1, (r2, 0x0)  ; r1 = *(u8 *)r2+0x0
+043c   02/03   030e443c  4083      ld.b r2, (r3, 0x0)  ; r2 = *(u8 *)r3+0x0
+043e   02/03   030e443e  4a64      cmpne r2, r1  ; set condition: r2, r1
+0440   02/03   030e4440  0023      addi r3, 1
+0442   02/03   030e4442  0508      bt 0x30e444c  ; branch 0x30e444c
+0444   02/03   030e4444  0e66      cmpne r3, r8  ; set condition: r3, r8
+0446   02/03   030e4446  f70b      bt 0x30e4434  ; branch 0x30e4434
+0448   02/03   030e4448  0130      movi r0, 1  ; r0 = 0x1
+044a   02/03   030e444a  9514      pop r4-r8, r15  ; return to caller
+044c   02/03   030e444c  002c      subi r4, 1
+044e   02/03   030e444e  24e9dcff  bnez r4, 0x30e4406  ; branch r4, 0x30e4406
+0452   02/03   030e4452  136c      mov r0, r4  ; r0 = r4
+0454   02/03   030e4454  fb07      br 0x30e444a  ; branch 0x30e444a
+0456   02/03   030e4456  0000      bkpt
+0458   02/03   030e4458  00700018  .word 0x18007000  ; literal 0x18007000
+045c   02/03   030e445c  00f000e0  .word 0xe000f000  ; literal 0xe000f000
+0460   02/03   030e4460  00a0ffe7  .word 0xe7ffa000  ; literal 0xe7ffa000
+0466   02/03   030e4466  036d      mov r4, r0  ; r4 = r0
+0468   02/03   030e4468  8031      movi r1, 128  ; r1 = 0x80
+046a   02/03   030e446a  c330      movi r0, 195  ; r0 = 0xc3
+046c   02/03   030e446c  2541      lsli r1, r1, 5
+046e   02/03   030e446e  1240      lsli r0, r0, 18
+0470   02/03   030e4470  ffe310fe  bsr 0x30e4090  ; call agent.fnv
+0474   02/03   030e4474  04e91100  bez r4, 0x30e4496  ; branch r4, 0x30e4496
+0478   02/03   030e4478  6011      lrw r3, 0xae008668  ; r3 = 0xae008668
+047a   02/03   030e447a  c264      cmpne r0, r3  ; set condition: r0, r3
+047c   02/03   030e447c  0b0c      bf 0x30e4492  ; branch 0x30e4492
+047e   02/03   030e447e  a011      lrw r5, 0x3449c4fa  ; r5 = 0x3449c4fa
+0480   02/03   030e4480  4265      cmpne r0, r5  ; set condition: r0, r5
+0482   02/03   030e4482  080c      bf 0x30e4492  ; branch 0x30e4492
+0484   02/03   030e4484  5f10      lrw r2, 0x7ca7731a  ; r2 = 0x7ca7731a
+0486   02/03   030e4486  8264      cmpne r0, r2  ; set condition: r0, r2
+0488   02/03   030e4488  130c      bf 0x30e44ae  ; branch 0x30e44ae
+048a   02/03   030e448a  7f10      lrw r3, 0x90c84e48  ; r3 = 0x90c84e48
+048c   02/03   030e448c  c264      cmpne r0, r3  ; set condition: r0, r3
+048e   02/03   030e448e  110c      bf 0x30e44b0  ; branch 0x30e44b0
+0490   02/03   030e4490  0034      movi r4, 0  ; r4 = 0x0
+0492   02/03   030e4492  136c      mov r0, r4  ; r0 = 0x0
+0494   02/03   030e4494  9214      pop r4-r5, r15  ; return to caller
+0496   02/03   030e4496  bb10      lrw r5, 0x7ca7731a  ; r5 = 0x7ca7731a
+0498   02/03   030e4498  4265      cmpne r0, r5  ; set condition: r0, r5
+049a   02/03   030e449a  2d0c      bf 0x30e44f4  ; branch 0x30e44f4
+049c   02/03   030e449c  7a10      lrw r3, 0x90c84e48  ; r3 = 0x90c84e48
+049e   02/03   030e449e  c264      cmpne r0, r3  ; set condition: r0, r3
+04a0   02/03   030e44a0  2a0c      bf 0x30e44f4  ; branch 0x30e44f4
+04a2   02/03   030e44a2  5610      lrw r2, 0xae008668  ; r2 = 0xae008668
+04a4   02/03   030e44a4  8264      cmpne r0, r2  ; set condition: r0, r2
+04a6   02/03   030e44a6  050c      bf 0x30e44b0  ; branch 0x30e44b0
+04a8   02/03   030e44a8  5510      lrw r2, 0x3449c4fa  ; r2 = 0x3449c4fa
+04aa   02/03   030e44aa  8264      cmpne r0, r2  ; set condition: r0, r2
+04ac   02/03   030e44ac  f20b      bt 0x30e4490  ; branch 0x30e4490
+04ae   02/03   030e44ae  4f6d      mov r5, r3  ; r5 = r3
+04b0   02/03   030e44b0  8032      movi r2, 128  ; r2 = 0x80
+04b2   02/03   030e44b2  c331      movi r1, 195  ; r1 = 0xc3
+04b4   02/03   030e44b4  4542      lsli r2, r2, 5
+04b6   02/03   030e44b6  3241      lsli r1, r1, 18
+04b8   02/03   030e44b8  00ea03c0  movi r0, 49155  ; r0 = 0xc003
+04bc   02/03   030e44bc  a0c50049  rotli r0, r0, 13
+04c0   02/03   030e44c0  ffe3e0fd  bsr 0x30e4080  ; call agent.copy
+04c4   02/03   030e44c4  04e91600  bez r4, 0x30e44f0  ; branch r4, 0x30e44f0
+04c8   02/03   030e44c8  3010      lrw r1, 0x93601275  ; r1 = 0x93601275
+04ca   02/03   030e44ca  1110      lrw r0, 0x18006ea6  ; r0 = 0x18006ea6
+04cc   02/03   030e44cc  ffe30cfe  bsr 0x30e40e4  ; call agent.le32
+04d0   02/03   030e44d0  8031      movi r1, 128  ; r1 = 0x80
+04d2   02/03   030e44d2  2541      lsli r1, r1, 5
+04d4   02/03   030e44d4  00ea03c0  movi r0, 49155  ; r0 = 0xc003
+04d8   02/03   030e44d8  a0c50049  rotli r0, r0, 13
+04dc   02/03   030e44dc  ffe3dafd  bsr 0x30e4090  ; call agent.fnv
+04e0   02/03   030e44e0  4265      cmpne r0, r5  ; set condition: r0, r5
+04e2   02/03   030e44e2  d70b      bt 0x30e4490  ; branch 0x30e4490
+04e4   02/03   030e44e4  c330      movi r0, 195  ; r0 = 0xc3
+04e6   02/03   030e44e6  1240      lsli r0, r0, 18
+04e8   02/03   030e44e8  ffe384ff  bsr 0x30e43f0  ; call agent.write_sector
+04ec   02/03   030e44ec  036d      mov r4, r0  ; r4 = r0
+04ee   02/03   030e44ee  d207      br 0x30e4492  ; branch 0x30e4492
+04f0   02/03   030e44f0  2810      lrw r1, 0x9c99e186  ; r1 = 0x9c99e186
+04f2   02/03   030e44f2  ec07      br 0x30e44ca  ; branch 0x30e44ca
+04f4   02/03   030e44f4  0134      movi r4, 1  ; r4 = 0x1
+04f6   02/03   030e44f6  ce07      br 0x30e4492  ; branch 0x30e4492
+04f8   02/03   030e44f8  688600ae  .word 0xae008668  ; literal 0xae008668
+04fc   02/03   030e44fc  fac44934  .word 0x3449c4fa  ; literal 0x3449c4fa
+0500   04/05   030e4500  1a73a77c  .word 0x7ca7731a  ; literal 0x7ca7731a
+0504   04/05   030e4504  484ec890  .word 0x90c84e48  ; literal 0x90c84e48
+0508   04/05   030e4508  75126093  .word 0x93601275  ; literal 0x93601275
+050c   04/05   030e450c  a66e0018  .word 0x18006ea6  ; literal 0x18006ea6
+0510   04/05   030e4510  86e1999c  .word 0x9c99e186  ; literal 0x9c99e186
+0514   04/05   030e4514  d214      push r4-r5, r15
+0516   04/05   030e4516  036d      mov r4, r0  ; r4 = r0
+0518   04/05   030e4518  3011      lrw r1, 0xd7c  ; r1 = 0xd7c
+051a   04/05   030e451a  00ea90c3  movi r0, 50064  ; r0 = 0xc390
+051e   04/05   030e451e  40c50049  rotli r0, r0, 10
+0522   04/05   030e4522  ffe3b7fd  bsr 0x30e4090  ; call agent.fnv
+0526   04/05   030e4526  0265      cmpne r0, r4  ; set condition: r0, r4
+0528   04/05   030e4528  2f08      bt 0x30e4586  ; branch 0x30e4586
+052a   04/05   030e452a  20ea0100  movih r0, 1  ; r0 = 0x10000
+052e   04/05   030e452e  00e48b01  addi r0, r0, 396  ; r0 = os.irq_save
+0532   04/05   030e4532  c17b      jsr r0  ; call os.irq_save
+0534   04/05   030e4534  23ea0100  movih r3, 1  ; r3 = 0x10000
+0538   04/05   030e4538  63e43b02  addi r3, r3, 572  ; r3 = os.sched_lock
+053c   04/05   030e453c  436d      mov r5, r0  ; r5 = r0
+053e   04/05   030e453e  cd7b      jsr r3  ; call os.sched_lock
+0540   04/05   030e4540  8031      movi r1, 128  ; r1 = 0x80
+0542   04/05   030e4542  2541      lsli r1, r1, 5
+0544   04/05   030e4544  00eaf0c2  movi r0, 49904  ; r0 = 0xc2f0
+0548   04/05   030e4548  40c50049  rotli r0, r0, 10
+054c   04/05   030e454c  ffe3a2fd  bsr 0x30e4090  ; call agent.fnv
+0550   04/05   030e4550  8311      lrw r4, 0xb7301e5  ; r4 = 0xb7301e5
+0552   04/05   030e4552  0265      cmpne r0, r4  ; set condition: r0, r4
+0554   04/05   030e4554  1a08      bt 0x30e4588  ; branch 0x30e4588
+0556   04/05   030e4556  0030      movi r0, 0  ; r0 = 0x0
+0558   04/05   030e4558  ffe386ff  bsr 0x30e4464  ; call agent.hook_change
+055c   04/05   030e455c  036d      mov r4, r0  ; r4 = r0
+055e   04/05   030e455e  23ea0100  movih r3, 1  ; r3 = 0x10000
+0562   04/05   030e4562  63e45f02  addi r3, r3, 608  ; r3 = os.sched_unlock
+0566   04/05   030e4566  cd7b      jsr r3  ; call os.sched_unlock
+0568   04/05   030e4568  176c      mov r0, r5  ; r0 = r5
+056a   04/05   030e456a  ffe3a5fd  bsr 0x30e40b4  ; call agent.irq_restore
+056e   04/05   030e456e  04e90c00  bez r4, 0x30e4586  ; branch r4, 0x30e4586
+0572   04/05   030e4572  ffe325fe  bsr 0x30e41bc  ; call agent.report_init
+0576   04/05   030e4576  7b10      lrw r3, 0x18000a80  ; r3 = 0x18000a80
+0578   04/05   030e4578  5b10      lrw r2, 0x30e40f0  ; r2 = agent.agent_cps
+057a   04/05   030e457a  42b3      st.w r2, (r3, 0x8)  ; *(u32 *)cps.tx_slot = agent.agent_cps
+057c   04/05   030e457c  03ea8023  movi r3, 9088  ; r3 = 0x2380
+0580   04/05   030e4580  b23b      bseti r3, 18
+0582   04/05   030e4582  5a10      lrw r2, 0x30e45fc  ; r2 = agent.agent_poll
+0584   04/05   030e4584  5fb3      st.w r2, (r3, 0x7c)  ; *(u32 *)r3+0x7c = agent.agent_poll
+0586   04/05   030e4586  9214      pop r4-r5, r15  ; return to caller
+0588   04/05   030e4588  7910      lrw r3, 0xab4a19b9  ; r3 = 0xab4a19b9
+058a   04/05   030e458a  c264      cmpne r0, r3  ; set condition: r0, r3
+058c   04/05   030e458c  030c      bf 0x30e4592  ; branch 0x30e4592
+058e   04/05   030e458e  0034      movi r4, 0  ; r4 = 0x0
+0590   04/05   030e4590  e707      br 0x30e455e  ; branch 0x30e455e
+0592   04/05   030e4592  8032      movi r2, 128  ; r2 = 0x80
+0594   04/05   030e4594  4542      lsli r2, r2, 5
+0596   04/05   030e4596  01eaf0c2  movi r1, 49904  ; r1 = 0xc2f0
+059a   04/05   030e459a  41c50149  rotli r1, r1, 10
+059e   04/05   030e459e  00ea03c0  movi r0, 49155  ; r0 = 0xc003
+05a2   04/05   030e45a2  a0c50049  rotli r0, r0, 13
+05a6   04/05   030e45a6  ffe36dfd  bsr 0x30e4080  ; call agent.copy
+05aa   04/05   030e45aa  3210      lrw r1, 0x544e5750  ; r1 = 0x544e5750
+05ac   04/05   030e45ac  1210      lrw r0, 0x18006d70  ; r0 = 0x18006d70
+05ae   04/05   030e45ae  ffe39bfd  bsr 0x30e40e4  ; call agent.le32
+05b2   04/05   030e45b2  8031      movi r1, 128  ; r1 = 0x80
+05b4   04/05   030e45b4  2541      lsli r1, r1, 5
+05b6   04/05   030e45b6  00ea03c0  movi r0, 49155  ; r0 = 0xc003
+05ba   04/05   030e45ba  a0c50049  rotli r0, r0, 13
+05be   04/05   030e45be  ffe369fd  bsr 0x30e4090  ; call agent.fnv
+05c2   04/05   030e45c2  0265      cmpne r0, r4  ; set condition: r0, r4
+05c4   04/05   030e45c4  e50b      bt 0x30e458e  ; branch 0x30e458e
+05c6   04/05   030e45c6  00eaf0c2  movi r0, 49904  ; r0 = 0xc2f0
+05ca   04/05   030e45ca  40c50049  rotli r0, r0, 10
+05ce   04/05   030e45ce  ffe311ff  bsr 0x30e43f0  ; call agent.write_sector
+05d2   04/05   030e45d2  20e9c2ff  bnez r0, 0x30e4556  ; branch r0, 0x30e4556
+05d6   04/05   030e45d6  dc07      br 0x30e458e  ; branch 0x30e458e
+05d8   04/05   030e45d8  7c0d0000  .word 0xd7c  ; literal 0xd7c
+05dc   04/05   030e45dc  e501730b  .word 0xb7301e5  ; literal 0xb7301e5
+05e0   04/05   030e45e0  800a0018  .word 0x18000a80  ; literal 0x18000a80
+05e4   04/05   030e45e4  f0400e03  .word 0x30e40f0  ; literal agent.agent_cps
+05e8   04/05   030e45e8  fc450e03  .word 0x30e45fc  ; literal agent.agent_poll
+05ec   04/05   030e45ec  b9194aab  .word 0xab4a19b9  ; literal 0xab4a19b9
+05f0   04/05   030e45f0  50574e54  .word 0x544e5750  ; literal 0x544e5750
+05f4   04/05   030e45f4  706d0018  .word 0x18006d70  ; literal 0x18006d70
+05f8   04/05   030e45f8  3c78      rts  ; return to caller
+05fa   04/05   030e45fa  0000      bkpt
+05fc   04/05   030e45fc  d414      push r4-r7, r15
+05fe   04/05   030e45fe  03ea0024  movi r3, 9216  ; r3 = 0x2400
+0602   04/05   030e4602  b23b      bseti r3, 18
+0604   04/05   030e4604  a293      ld.w r5, (r3, 0x8)  ; r5 = *(u32 *)r3+0x8
+0606   04/05   030e4606  03ea0032  movi r3, 12800  ; r3 = 0x3200
+060a   04/05   030e460a  b23b      bseti r3, 18
+060c   04/05   030e460c  4093      ld.w r2, (r3, 0x0)  ; r2 = *(u32 *)r3+0x0
+060e   04/05   030e460e  7c03      lrw r3, 0x31525053  ; r3 = 0x31525053
+0610   04/05   030e4610  ca64      cmpne r2, r3  ; set condition: r2, r3
+0612   04/05   030e4612  030c      bf 0x30e4618  ; branch 0x30e4618
+0614   04/05   030e4614  ffe3d4fd  bsr 0x30e41bc  ; call agent.report_init
+0618   04/05   030e4618  9e03      lrw r4, 0x18004c00  ; r4 = 0x18004c00
+061a   04/05   030e461a  6394      ld.w r3, (r4, 0xc)  ; r3 = *(u32 *)0x18004c0c
+061c   04/05   030e461c  03e91200  bez r3, 0x30e4640  ; branch r3, 0x30e4640
+0620   04/05   030e4620  7f03      lrw r3, 0x30e4a84  ; r3 = agent.agent_test_mode
+0622   04/05   030e4622  6093      ld.w r3, (r3, 0x0)  ; r3 = *(u32 *)agent.agent_test_mode
+0624   04/05   030e4624  03e91800  .word 0x18e903  ; literal 0x18e903
+0628   04/05   030e4628  03eaf301  movi r3, 499  ; r3 = 0x1f3
+062c   04/05   030e462c  4c65      cmphs r3, r5  ; set condition: r3, r5
+062e   04/05   030e462e  0908      bt 0x30e4640  ; branch 0x30e4640
+0630   04/05   030e4630  0035      movi r5, 0  ; r5 = 0x0
+0632   04/05   030e4632  976d      mov r6, r5  ; r6 = 0x0
+0634   04/05   030e4634  6a94      ld.w r3, (r4, 0x28)  ; r3 = *(u32 *)r4+0x28
+0636   04/05   030e4636  d464      cmphs r5, r3  ; set condition: r5, r3
+0638   04/05   030e4638  050c      bf 0x30e4642  ; branch 0x30e4642
+063a   04/05   030e463a  0833      movi r3, 8  ; r3 = 0x8
+063c   04/05   030e463c  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x8
+063e   04/05   030e463e  c3b4      st.w r6, (r4, 0xc)  ; *(u32 *)r4+0xc = r6
+0640   04/05   030e4640  9414      pop r4-r7, r15  ; return to caller
+0642   04/05   030e4642  a6b4      st.w r5, (r4, 0x18)  ; *(u32 *)r4+0x18 = r5
+0644   04/05   030e4644  176c      mov r0, r5  ; r0 = r5
+0646   04/05   030e4646  ffe3e3fd  bsr 0x30e420c  ; call agent.make_packet
+064a   04/05   030e464a  0db4      st.w r0, (r4, 0x34)  ; *(u32 *)r4+0x34 = r0
+064c   04/05   030e464c  ffe3d6ff  bsr 0x30e45f8  ; call agent.agent_checkpoint
+0650   04/05   030e4650  0025      addi r5, 1
+0652   04/05   030e4652  f107      br 0x30e4634  ; branch 0x30e4634
+0654   04/05   030e4654  6494      ld.w r3, (r4, 0x10)  ; r3 = *(u32 *)r4+0x10
+0656   04/05   030e4656  23e91d00  bnez r3, 0x30e4690  ; branch r3, 0x30e4690
+065a   04/05   030e465a  03ea2b01  movi r3, 299  ; r3 = 0x12b
+065e   04/05   030e465e  4c65      cmphs r3, r5  ; set condition: r3, r5
+0660   04/05   030e4660  f00b      bt 0x30e4640  ; branch 0x30e4640
+0662   04/05   030e4662  1113      lrw r0, 0x8ac8908  ; r0 = 0x8ac8908
+0664   04/05   030e4664  ffe330fd  bsr 0x30e40c4  ; call agent.frequency
+0668   04/05   030e4668  00e93400  bez r0, 0x30e46d0  ; branch r0, 0x30e46d0
+066c   04/05   030e466c  0833      movi r3, 8  ; r3 = 0x8
+066e   04/05   030e466e  64b4      st.w r3, (r4, 0x10)  ; *(u32 *)r4+0x10 = 0x8
+0670   04/05   030e4670  0733      movi r3, 7  ; r3 = 0x7
+0672   04/05   030e4672  65b4      st.w r3, (r4, 0x14)  ; *(u32 *)r4+0x14 = 0x7
+0674   04/05   030e4674  6c13      lrw r3, 0x8ac8908  ; r3 = 0x8ac8908
+0676   04/05   030e4676  6fb4      st.w r3, (r4, 0x3c)  ; *(u32 *)r4+0x3c = 0x8ac8908
+0678   04/05   030e4678  6c13      lrw r3, 0x8972c48  ; r3 = 0x8972c48
+067a   04/05   030e467a  70b4      st.w r3, (r4, 0x40)  ; *(u32 *)r4+0x40 = 0x8972c48
+067c   04/05   030e467c  6813      lrw r3, 0x18004c00  ; r3 = 0x18004c00
+067e   04/05   030e467e  0132      movi r2, 1  ; r2 = 0x1
+0680   04/05   030e4680  42b3      st.w r2, (r3, 0x8)  ; *(u32 *)0x18004c08 = 0x1
+0682   04/05   030e4682  02ea3075  movi r2, 30000  ; r2 = 0x7530
+0686   04/05   030e4686  9460      addu r2, r5
+0688   04/05   030e4688  48b3      st.w r2, (r3, 0x20)  ; *(u32 *)0x18004c20 = r2
+068a   04/05   030e468a  6913      lrw r3, 0x18000a80  ; r3 = 0x18000a80
+068c   04/05   030e468c  4913      lrw r2, 0x30e40f0  ; r2 = agent.agent_cps
+068e   04/05   030e468e  42b3      st.w r2, (r3, 0x8)  ; *(u32 *)cps.tx_slot = agent.agent_cps
+0690   04/05   030e4690  03ea8023  movi r3, 9088  ; r3 = 0x2380
+0694   04/05   030e4694  b23b      bseti r3, 18
+0696   04/05   030e4696  7f93      ld.w r3, (r3, 0x7c)  ; r3 = *(u32 *)r3+0x7c
+0698   04/05   030e4698  03e90500  bez r3, 0x30e46a2  ; branch r3, 0x30e46a2
+069c   04/05   030e469c  4613      lrw r2, 0x30e45fc  ; r2 = agent.agent_poll
+069e   04/05   030e469e  8e64      cmpne r3, r2  ; set condition: r3, r2
+06a0   04/05   030e46a0  d00b      bt 0x30e4640  ; branch 0x30e4640
+06a2   04/05   030e46a2  9f12      lrw r4, 0x18004c00  ; r4 = 0x18004c00
+06a4   04/05   030e46a4  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)0x18004c08
+06a6   04/05   030e46a6  413b      cmpnei r3, 1  ; set condition: r3, 1
+06a8   04/05   030e46a8  2508      bt 0x30e46f2  ; branch 0x30e46f2
+06aa   04/05   030e46aa  6894      ld.w r3, (r4, 0x20)  ; r3 = *(u32 *)r4+0x20
+06ac   04/05   030e46ac  6d5d      subu r3, r5, r3
+06ae   04/05   030e46ae  83e9c9ff  blz r3, 0x30e4640
+06b2   04/05   030e46b2  4c94      ld.w r2, (r4, 0x30)  ; r2 = *(u32 *)r4+0x30
+06b4   04/05   030e46b4  65e4b71b  subi r3, r5, 3000
+06b8   04/05   030e46b8  ca60      subu r3, r2
+06ba   04/05   030e46ba  83e9c3ff  blz r3, 0x30e4640
+06be   04/05   030e46be  0030      movi r0, 0  ; r0 = 0x0
+06c0   04/05   030e46c0  ffe3a6fd  bsr 0x30e420c  ; call agent.make_packet
+06c4   04/05   030e46c4  00e91300  bez r0, 0x30e46ea  ; branch r0, 0x30e46ea
+06c8   04/05   030e46c8  c033      movi r3, 192  ; r3 = 0xc0
+06ca   04/05   030e46ca  6243      lsli r3, r3, 2
+06cc   04/05   030e46cc  6db4      st.w r3, (r4, 0x34)  ; *(u32 *)r4+0x34 = r3
+06ce   04/05   030e46ce  9904      br 0x30e4800  ; branch 0x30e4800
+06d0   04/05   030e46d0  1612      lrw r0, 0x8972c48  ; r0 = 0x8972c48
+06d2   04/05   030e46d2  ffe3f9fc  bsr 0x30e40c4  ; call agent.frequency
+06d6   04/05   030e46d6  00e9b5ff  bez r0, 0x30e4640  ; branch r0, 0x30e4640
+06da   04/05   030e46da  0733      movi r3, 7  ; r3 = 0x7
+06dc   04/05   030e46dc  64b4      st.w r3, (r4, 0x10)  ; *(u32 *)r4+0x10 = 0x7
+06de   04/05   030e46de  0833      movi r3, 8  ; r3 = 0x8
+06e0   04/05   030e46e0  65b4      st.w r3, (r4, 0x14)  ; *(u32 *)r4+0x14 = 0x8
+06e2   04/05   030e46e2  7212      lrw r3, 0x8972c48  ; r3 = 0x8972c48
+06e4   04/05   030e46e4  6fb4      st.w r3, (r4, 0x3c)  ; *(u32 *)r4+0x3c = 0x8972c48
+06e6   04/05   030e46e6  7012      lrw r3, 0x8ac8908  ; r3 = 0x8ac8908
+06e8   04/05   030e46e8  c907      br 0x30e467a  ; branch 0x30e467a
+06ea   04/05   030e46ea  0233      movi r3, 2  ; r3 = 0x2
+06ec   04/05   030e46ec  06b4      st.w r0, (r4, 0x18)  ; *(u32 *)r4+0x18 = r0
+06ee   04/05   030e46ee  0db4      st.w r0, (r4, 0x34)  ; *(u32 *)r4+0x34 = r0
+06f0   04/05   030e46f0  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x2
+06f2   04/05   030e46f2  8b12      lrw r4, 0x18004c00  ; r4 = 0x18004c00
+06f4   04/05   030e46f4  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)0x18004c08
+06f6   04/05   030e46f6  423b      cmpnei r3, 2  ; set condition: r3, 2
+06f8   04/05   030e46f8  070c      bf 0x30e4706  ; branch 0x30e4706
+06fa   04/05   030e46fa  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)r4+0x8
+06fc   04/05   030e46fc  473b      cmpnei r3, 7  ; set condition: r3, 7
+06fe   04/05   030e46fe  040c      bf 0x30e4706  ; branch 0x30e4706
+0700   04/05   030e4700  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)r4+0x8
+0702   04/05   030e4702  463b      cmpnei r3, 6  ; set condition: r3, 6
+0704   04/05   030e4704  0e08      bt 0x30e4720  ; branch 0x30e4720
+0706   04/05   030e4706  03ea40f8  movi r3, 63552  ; r3 = 0xf840
+070a   04/05   030e470a  43c40349  rotli r3, r3, 2
+070e   04/05   030e470e  5b93      ld.w r2, (r3, 0x6c)  ; r2 = *(u32 *)r3+0x6c
+0710   04/05   030e4710  22e998ff  bnez r2, 0x30e4640  ; branch r2, 0x30e4640
+0714   04/05   030e4714  4912      lrw r2, 0x30e4128  ; r2 = agent.ui_job
+0716   04/05   030e4716  0430      movi r0, 4  ; r0 = 0x4
+0718   04/05   030e4718  5bb3      st.w r2, (r3, 0x6c)  ; *(u32 *)r3+0x6c = agent.ui_job
+071a   04/05   030e471a  6912      lrw r3, 0x3054c4c  ; r3 = ui.post_event
+071c   04/05   030e471c  cd7b      jsr r3  ; call ui.post_event
+071e   04/05   030e471e  9107      br 0x30e4640  ; branch 0x30e4640
+0720   04/05   030e4720  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)r4+0x8
+0722   04/05   030e4722  433b      cmpnei r3, 3  ; set condition: r3, 3
+0724   04/05   030e4724  4308      bt 0x30e47aa  ; branch 0x30e47aa
+0726   04/05   030e4726  1094      ld.w r0, (r4, 0x40)  ; r0 = *(u32 *)r4+0x40
+0728   04/05   030e4728  ffe3cefc  bsr 0x30e40c4  ; call agent.frequency
+072c   04/05   030e472c  20e90500  bnez r0, 0x30e4736  ; branch r0, 0x30e4736
+0730   04/05   030e4730  8133      movi r3, 129  ; r3 = 0x81
+0732   04/05   030e4732  6143      lsli r3, r3, 1
+0734   04/05   030e4734  cc07      br 0x30e46cc  ; branch 0x30e46cc
+0736   04/05   030e4736  4794      ld.w r2, (r4, 0x1c)  ; r2 = *(u32 *)r4+0x1c
+0738   04/05   030e4738  9333      movi r3, 147  ; r3 = 0x93
+073a   04/05   030e473a  8c64      cmphs r3, r2  ; set condition: r3, r2
+073c   04/05   030e473c  0708      bt 0x30e474a  ; branch 0x30e474a
+073e   04/05   030e473e  0433      movi r3, 4  ; r3 = 0x4
+0740   04/05   030e4740  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x4
+0742   04/05   030e4742  a5e4db05  addi r5, r5, 1500
+0746   04/05   030e4746  abb4      st.w r5, (r4, 0x2c)  ; *(u32 *)r4+0x2c = r5
+0748   04/05   030e4748  7c07      br 0x30e4640  ; branch 0x30e4640
+074a   04/05   030e474a  20ea0100  movih r0, 1  ; r0 = 0x10000
+074e   04/05   030e474e  00e48b01  addi r0, r0, 396  ; r0 = os.irq_save
+0752   04/05   030e4752  c17b      jsr r0  ; call os.irq_save
+0754   04/05   030e4754  836d      mov r6, r0  ; r6 = r0
+0756   04/05   030e4756  1b11      lrw r0, 0x3028fb0  ; r0 = dmr.tx_alloc
+0758   04/05   030e4758  c17b      jsr r0  ; call dmr.tx_alloc
+075a   04/05   030e475a  436d      mov r5, r0  ; r5 = r0
+075c   04/05   030e475c  00e92300  bez r0, 0x30e47a2  ; branch r0, 0x30e47a2
+0760   04/05   030e4760  8794      ld.w r4, (r4, 0x1c)  ; r4 = *(u32 *)r4+0x1c
+0762   04/05   030e4762  3f33      movi r3, 63  ; r3 = 0x3f
+0764   04/05   030e4764  0c65      cmphs r3, r4  ; set condition: r3, r4
+0766   04/05   030e4766  1608      bt 0x30e4792  ; branch 0x30e4792
+0768   04/05   030e4768  44e43f10  subi r2, r4, 64
+076c   04/05   030e476c  ec11      lrw r7, 0x18004c00  ; r7 = 0x18004c00
+076e   04/05   030e476e  725d      addi r3, r5, 5
+0770   04/05   030e4770  2697      ld.w r1, (r7, 0x18)  ; r1 = *(u32 *)0x18004c18
+0772   04/05   030e4772  21e40720  andi r1, r1, 7
+0776   04/05   030e4776  1411      lrw r0, 0x18005000  ; r0 = 0x18005000
+0778   04/05   030e4778  00e0f400  bsr 0x30e4960  ; call agent.persistent_record
+077c   04/05   030e477c  a0e90d00  bhsz r0, 0x30e4796
+0780   06/07   030e4780  1b6c      mov r0, r6  ; r0 = r6
+0782   06/07   030e4782  ffe399fc  bsr 0x30e40b4  ; call agent.irq_restore
+0786   06/07   030e4786  03ea0103  movi r3, 769  ; r3 = 0x301
+078a   06/07   030e478a  6db7      st.w r3, (r7, 0x34)  ; *(u32 *)0x18004c34 = 0x301
+078c   06/07   030e478c  0633      movi r3, 6  ; r3 = 0x6
+078e   06/07   030e478e  62b7      st.w r3, (r7, 0x8)  ; *(u32 *)0x18004c08 = 0x6
+0790   06/07   030e4790  5807      br 0x30e4640  ; branch 0x30e4640
+0792   06/07   030e4792  0132      movi r2, 1  ; r2 = 0x1
+0794   06/07   030e4794  ec07      br 0x30e476c  ; branch 0x30e476c
+0796   06/07   030e4796  03a5      st.b r0, (r5, 0x3)  ; *(u8 *)r5+0x3 = r0
+0798   06/07   030e4798  6c11      lrw r3, 0x3029014  ; r3 = dmr.tx_enqueue
+079a   06/07   030e479a  176c      mov r0, r5  ; r0 = r5
+079c   06/07   030e479c  0024      addi r4, 1
+079e   06/07   030e479e  cd7b      jsr r3  ; call dmr.tx_enqueue
+07a0   06/07   030e47a0  87b7      st.w r4, (r7, 0x1c)  ; *(u32 *)r7+0x1c = r4
+07a2   06/07   030e47a2  1b6c      mov r0, r6  ; r0 = r6
+07a4   06/07   030e47a4  ffe388fc  bsr 0x30e40b4  ; call agent.irq_restore
+07a8   06/07   030e47a8  4c07      br 0x30e4640  ; branch 0x30e4640
+07aa   06/07   030e47aa  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)r4+0x8
+07ac   06/07   030e47ac  443b      cmpnei r3, 4  ; set condition: r3, 4
+07ae   06/07   030e47ae  1a08      bt 0x30e47e2  ; branch 0x30e47e2
+07b0   06/07   030e47b0  03ea20f1  movi r3, 61728  ; r3 = 0xf120
+07b4   06/07   030e47b4  43c40349  rotli r3, r3, 2
+07b8   06/07   030e47b8  5c93      ld.w r2, (r3, 0x70)  ; r2 = *(u32 *)r3+0x70
+07ba   06/07   030e47ba  22e90900  bnez r2, 0x30e47cc  ; branch r2, 0x30e47cc
+07be   06/07   030e47be  7d93      ld.w r3, (r3, 0x74)  ; r3 = *(u32 *)r3+0x74
+07c0   06/07   030e47c0  23e90600  bnez r3, 0x30e47cc  ; branch r3, 0x30e47cc
+07c4   06/07   030e47c4  0533      movi r3, 5  ; r3 = 0x5
+07c6   06/07   030e47c6  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x5
+07c8   06/07   030e47c8  6325      addi r5, 100
+07ca   06/07   030e47ca  be07      br 0x30e4746  ; branch 0x30e4746
+07cc   06/07   030e47cc  7410      lrw r3, 0x18004c00  ; r3 = 0x18004c00
+07ce   06/07   030e47ce  4b93      ld.w r2, (r3, 0x2c)  ; r2 = *(u32 *)0x18004c2c
+07d0   06/07   030e47d0  495d      subu r2, r5, r2
+07d2   06/07   030e47d2  82e937ff  blz r2, 0x30e4640
+07d6   06/07   030e47d6  8032      movi r2, 128  ; r2 = 0x80
+07d8   06/07   030e47d8  4342      lsli r2, r2, 3
+07da   06/07   030e47da  4db3      st.w r2, (r3, 0x34)  ; *(u32 *)0x18004c34 = r2
+07dc   06/07   030e47dc  0632      movi r2, 6  ; r2 = 0x6
+07de   06/07   030e47de  42b3      st.w r2, (r3, 0x8)  ; *(u32 *)0x18004c08 = 0x6
+07e0   06/07   030e47e0  3007      br 0x30e4640  ; branch 0x30e4640
+07e2   06/07   030e47e2  6294      ld.w r3, (r4, 0x8)  ; r3 = *(u32 *)r4+0x8
+07e4   06/07   030e47e4  453b      cmpnei r3, 5  ; set condition: r3, 5
+07e6   06/07   030e47e6  2d0b      bt 0x30e4640  ; branch 0x30e4640
+07e8   06/07   030e47e8  6b94      ld.w r3, (r4, 0x2c)  ; r3 = *(u32 *)r4+0x2c
+07ea   06/07   030e47ea  4e61      subu r5, r3
+07ec   06/07   030e47ec  85e92aff  blz r5, 0x30e4640
+07f0   06/07   030e47f0  a694      ld.w r5, (r4, 0x18)  ; r5 = *(u32 *)r4+0x18
+07f2   06/07   030e47f2  0025      addi r5, 1
+07f4   06/07   030e47f4  6a94      ld.w r3, (r4, 0x28)  ; r3 = *(u32 *)r4+0x28
+07f6   06/07   030e47f6  d464      cmphs r5, r3  ; set condition: r5, r3
+07f8   06/07   030e47f8  070c      bf 0x30e4806  ; branch 0x30e4806
+07fa   06/07   030e47fa  6994      ld.w r3, (r4, 0x24)  ; r3 = *(u32 *)r4+0x24
+07fc   06/07   030e47fc  0023      addi r3, 1
+07fe   06/07   030e47fe  69b4      st.w r3, (r4, 0x24)  ; *(u32 *)r4+0x24 = r3
+0800   06/07   030e4800  0633      movi r3, 6  ; r3 = 0x6
+0802   06/07   030e4802  62b4      st.w r3, (r4, 0x8)  ; *(u32 *)r4+0x8 = 0x6
+0804   06/07   030e4804  1e07      br 0x30e4640  ; branch 0x30e4640
+0806   06/07   030e4806  176c      mov r0, r5  ; r0 = r5
+0808   06/07   030e4808  ffe302fd  bsr 0x30e420c  ; call agent.make_packet
+080c   06/07   030e480c  00e92000  bez r0, 0x30e484c  ; branch r0, 0x30e484c
+0810   06/07   030e4810  03ea0203  movi r3, 770  ; r3 = 0x302
+0814   06/07   030e4814  5c07      br 0x30e46cc  ; branch 0x30e46cc
+0816   06/07   030e4816  0000      bkpt
+0818   06/07   030e4818  53505231  .word 0x31525053  ; literal 0x31525053
+081c   06/07   030e481c  004c0018  .word 0x18004c00  ; literal 0x18004c00
+0820   06/07   030e4820  844a0e03  .word 0x30e4a84  ; literal agent.agent_test_mode
+0824   06/07   030e4824  0889ac08  .word 0x8ac8908  ; literal 0x8ac8908
+0828   06/07   030e4828  482c9708  .word 0x8972c48  ; literal 0x8972c48
+082c   06/07   030e482c  800a0018  .word 0x18000a80  ; literal 0x18000a80
+0830   06/07   030e4830  f0400e03  .word 0x30e40f0  ; literal agent.agent_cps
+0834   06/07   030e4834  fc450e03  .word 0x30e45fc  ; literal agent.agent_poll
+0838   06/07   030e4838  28410e03  .word 0x30e4128  ; literal agent.ui_job
+083c   06/07   030e483c  4c4c0503  .word 0x3054c4c  ; literal ui.post_event
+0840   06/07   030e4840  b08f0203  .word 0x3028fb0  ; literal dmr.tx_alloc
+0844   06/07   030e4844  00500018  .word 0x18005000  ; literal 0x18005000
+0848   06/07   030e4848  14900203  .word 0x3029014  ; literal dmr.tx_enqueue
+084c   06/07   030e484c  a6b4      st.w r5, (r4, 0x18)  ; *(u32 *)r4+0x18 = r5
+084e   06/07   030e484e  0733      movi r3, 7  ; r3 = 0x7
+0850   06/07   030e4850  d907      br 0x30e4802  ; branch 0x30e4802
+0852   06/07   030e4852  0000      bkpt
+0854   06/07   030e4854  6849      lsri r3, r1, 8
+0856   06/07   030e4856  20a0      st.b r1, (r0, 0x0)  ; *(u8 *)r0+0x0 = r1
+0858   06/07   030e4858  61a0      st.b r3, (r0, 0x1)  ; *(u8 *)r0+0x1 = r3
+085a   06/07   030e485a  7049      lsri r3, r1, 16
+085c   06/07   030e485c  3849      lsri r1, r1, 24
+085e   06/07   030e485e  62a0      st.b r3, (r0, 0x2)  ; *(u8 *)r0+0x2 = r3
+0860   06/07   030e4860  23a0      st.b r1, (r0, 0x3)  ; *(u8 *)r0+0x3 = r1
+0862   06/07   030e4862  3c78      rts  ; return to caller
+0864   06/07   030e4864  d114      push r4, r15
+0866   06/07   030e4866  436c      mov r1, r0  ; r1 = r0
+0868   06/07   030e4868  0030      movi r0, 0  ; r0 = 0x0
+086a   06/07   030e486a  836c      mov r2, r0  ; r2 = 0x0
+086c   06/07   030e486c  8dea0e00  lrw r13, 0x4c11db7  ; r13 = 0x4c11db7
+0870   06/07   030e4870  c36f      mov r15, r0  ; r15 = 0x0
+0872   06/07   030e4872  62e40140  xori r3, r2, 1
+0876   06/07   030e4876  61d02300  ldr.b r3, (r1, r3 << 0)
+087a   06/07   030e487a  7843      lsli r3, r3, 24
+087c   06/07   030e487c  0d6c      xor r0, r3
+087e   06/07   030e487e  0cea0800  movi r12, 8  ; r12 = 0x8
+0882   06/07   030e4882  8058      addu r4, r0, r0
+0884   06/07   030e4884  a0e90e00  bhsz r0, 0x30e48a0
+0888   06/07   030e4888  f76c      mov r3, r13  ; r3 = 0x4c11db7
+088a   06/07   030e488a  8ce50010  subi r12, r12, 1  ; r12 = 0x7
+088e   06/07   030e488e  64c44024  xor r0, r4, r3
+0892   06/07   030e4892  2ce9f8ff  bnez r12, 0x30e4882  ; branch r12, 0x30e4882
+0896   06/07   030e4896  0022      addi r2, 1
+0898   06/07   030e4898  42eb3a03  cmpnei r2, 826  ; set condition: r2, 826
+089c   06/07   030e489c  eb0b      bt 0x30e4872  ; branch 0x30e4872
+089e   06/07   030e489e  9114      pop r4, r15  ; return to caller
+08a0   06/07   030e48a0  ff6c      mov r3, r15  ; r3 = r15
+08a2   06/07   030e48a2  f407      br 0x30e488a  ; branch 0x30e488a
+08a4   06/07   030e48a4  b71dc104  .word 0x4c11db7  ; literal 0x4c11db7
+08a8   06/07   030e48a8  02ebe602  cmphsi r2, 743  ; set condition: r2, 743
+08ac   06/07   030e48ac  5208      bt 0x30e4950  ; branch 0x30e4950
+08ae   06/07   030e48ae  d114      push r4, r15
+08b0   06/07   030e48b0  036d      mov r4, r0  ; r4 = r0
+08b2   06/07   030e48b2  c36c      mov r3, r0  ; r3 = r0
+08b4   06/07   030e48b4  80e53d03  addi r12, r0, 830
+08b8   06/07   030e48b8  0dea0000  movi r13, 0  ; r13 = 0x0
+08bc   06/07   030e48bc  a0dd0000  st.b r13, (r0, 0x0)  ; *(u8 *)r0+0x0 = 0x0
+08c0   06/07   030e48c0  0020      addi r0, 1
+08c2   06/07   030e48c2  0267      cmpne r0, r12  ; set condition: r0, r12
+08c4   06/07   030e48c4  fc0b      bt 0x30e48bc  ; branch 0x30e48bc
+08c6   06/07   030e48c6  0511      lrw r0, 0x30e4cf0  ; r0 = agent.head.1
+08c8   06/07   030e48c8  84e50800  addi r12, r4, 9
+08cc   06/07   030e48cc  a0d90000  ld.b r13, (r0, 0x0)  ; r13 = *(u8 *)agent.head.1
+08d0   06/07   030e48d0  a3dd0000  st.b r13, (r3, 0x0)  ; *(u8 *)r3+0x0 = r13
+08d4   06/07   030e48d4  0023      addi r3, 1
+08d6   06/07   030e48d6  0e67      cmpne r3, r12  ; set condition: r3, r12
+08d8   06/07   030e48d8  0020      addi r0, 1  ; r0 = 0x30e4cf1
+08da   06/07   030e48da  f90b      bt 0x30e48cc  ; branch 0x30e48cc
+08dc   06/07   030e48dc  64e41100  addi r3, r4, 18
+08e0   06/07   030e48e0  8460      addu r2, r1
+08e2   06/07   030e48e2  8664      cmpne r1, r2  ; set condition: r1, r2
+08e4   06/07   030e48e4  3108      bt 0x30e4946  ; branch 0x30e4946
+08e6   06/07   030e48e6  01eac463  movi r1, 25540  ; r1 = 0x63c4
+08ea   06/07   030e48ea  04e42903  addi r0, r4, 810
+08ee   06/07   030e48ee  ffe3b3ff  bsr 0x30e4854  ; call 0x30e4854
+08f2   06/07   030e48f2  01ea10f0  movi r1, 61456  ; r1 = 0xf010
+08f6   06/07   030e48f6  41c40149  rotli r1, r1, 2
+08fa   06/07   030e48fa  04e43303  addi r0, r4, 820
+08fe   06/07   030e48fe  ffe3abff  bsr 0x30e4854  ; call 0x30e4854
+0902   06/07   030e4902  136c      mov r0, r4  ; r0 = r4
+0904   06/07   030e4904  ffe3b0ff  bsr 0x30e4864  ; call agent.crc32.constprop.0
+0908   06/07   030e4908  0033      movi r3, 0  ; r3 = 0x0
+090a   06/07   030e490a  5510      lrw r2, 0x30e4cfc  ; r2 = agent.persistent_crc_basis
+090c   06/07   030e490c  4f6c      mov r1, r3  ; r1 = 0x0
+090e   06/07   030e490e  0dea0100  movi r13, 1  ; r13 = 0x1
+0912   06/07   030e4912  6dc42c40  lsl r12, r13, r3
+0916   06/07   030e4916  006b      and r12, r0
+0918   06/07   030e4918  0ce90500  bez r12, 0x30e4922  ; branch r12, 0x30e4922
+091c   06/07   030e491c  82d90020  ld.w r12, (r2, 0x0)  ; r12 = *(u32 *)r2+0x0
+0920   06/07   030e4920  716c      xor r1, r12
+0922   06/07   030e4922  0023      addi r3, 1
+0924   06/07   030e4924  43eb2000  cmpnei r3, 32  ; set condition: r3, 32
+0928   06/07   030e4928  0322      addi r2, 4
+092a   06/07   030e492a  f40b      bt 0x30e4912  ; branch 0x30e4912
+092c   06/07   030e492c  04e4f702  addi r0, r4, 760
+0930   06/07   030e4930  ffe392ff  bsr 0x30e4854  ; call 0x30e4854
+0934   06/07   030e4934  136c      mov r0, r4  ; r0 = r4
+0936   06/07   030e4936  ffe397ff  bsr 0x30e4864  ; call agent.crc32.constprop.0
+093a   06/07   030e493a  0033      movi r3, 0  ; r3 = 0x0
+093c   06/07   030e493c  00e90300  bez r0, 0x30e4942  ; branch r0, 0x30e4942
+0940   06/07   030e4940  012b      subi r3, 2
+0942   06/07   030e4942  0f6c      mov r0, r3  ; r0 = r3
+0944   06/07   030e4944  91140081  .word 0x81001491  ; literal 0x81001491
+0948   06/07   030e4948  00a3      st.b r0, (r3, 0x0)  ; *(u8 *)r3+0x0 = r3
+094a   06/07   030e494a  0021      addi r1, 1
+094c   06/07   030e494c  0023      addi r3, 1
+094e   06/07   030e494e  ca07      br 0x30e48e2  ; branch 0x30e48e2
+0950   06/07   030e4950  0033      movi r3, 0  ; r3 = 0x0
+0952   06/07   030e4952  002b      subi r3, 1  ; r3 = 0xffffffff
+0954   06/07   030e4954  0f6c      mov r0, r3  ; r0 = 0xffffffff
+0956   06/07   030e4956  3c78      rts  ; return to caller
+0958   06/07   030e4958  f04c0e03  .word 0x30e4cf0  ; literal agent.head.1
+095c   06/07   030e495c  fc4c0e03  .word 0x30e4cfc  ; literal agent.persistent_crc_basis
+0960   06/07   030e4960  02eb5300  cmphsi r2, 84  ; set condition: r2, 84
+0964   06/07   030e4964  8708      bt 0x30e4a72  ; branch 0x30e4a72
+0966   06/07   030e4966  0739      cmphsi r1, 8  ; set condition: r1, 8
+0968   06/07   030e4968  8508      bt 0x30e4a72  ; branch 0x30e4a72
+096a   06/07   030e496a  d514      push r4-r8, r15
+096c   06/07   030e496c  22e93700  bnez r2, 0x30e49da  ; branch r2, 0x30e49da
+0970   06/07   030e4970  8cea4200  lrw r12, 0x30e4ce6  ; r12 = agent.h.0
+0974   06/07   030e4974  0f6c      mov r0, r3  ; r0 = r3
+0976   06/07   030e4976  a3e50900  addi r13, r3, 10
+097a   06/07   030e497a  8f6c      mov r2, r3  ; r2 = r3
+097c   06/07   030e497c  ecd90000  ld.b r15, (r12, 0x0)  ; r15 = *(u8 *)agent.h.0
+0980   06/07   030e4980  e2dd0000  st.b r15, (r2, 0x0)  ; *(u8 *)r2+0x0 = r15
+0984   06/07   030e4984  0022      addi r2, 1
+0986   06/07   030e4986  b664      cmpne r13, r2  ; set condition: r13, r2
+0988   06/07   030e4988  8ce50000  addi r12, r12, 1  ; r12 = 0x30e4ce7
+098c   06/07   030e498c  f80b      bt 0x30e497c  ; branch 0x30e497c
+098e   06/07   030e498e  2441      lsli r1, r1, 4
+0990   06/07   030e4990  0032      movi r2, 0  ; r2 = 0x0
+0992   06/07   030e4992  29a3      st.b r1, (r3, 0x9)  ; *(u8 *)r3+0x9 = r1
+0994   06/07   030e4994  0fea2110  movi r15, 4129  ; r15 = 0x1021
+0998   06/07   030e4998  0b6d      mov r4, r2  ; r4 = 0x0
+099a   06/07   030e499a  2080      ld.b r1, (r0, 0x0)  ; r1 = *(u8 *)r0+0x0
+099c   06/07   030e499c  2841      lsli r1, r1, 8
+099e   06/07   030e499e  856c      xor r2, r1
+09a0   06/07   030e49a0  8974      zexth r2, r2
+09a2   06/07   030e49a2  0cea0800  movi r12, 8  ; r12 = 0x8
+09a6   06/07   030e49a6  8b74      sexth r2, r2
+09a8   06/07   030e49a8  285a      addu r1, r2, r2
+09aa   06/07   030e49aa  4774      sexth r1, r1
+09ac   06/07   030e49ac  a2e91500  bhsz r2, 0x30e49d6
+09b0   06/07   030e49b0  bf6c      mov r2, r15  ; r2 = 0x1021
+09b2   06/07   030e49b2  496c      xor r1, r2
+09b4   06/07   030e49b4  8ce50010  subi r12, r12, 1  ; r12 = 0x7
+09b8   06/07   030e49b8  8574      zexth r2, r1
+09ba   06/07   030e49ba  2ce9f6ff  bnez r12, 0x30e49a6  ; branch r12, 0x30e49a6
+09be   06/07   030e49be  0020      addi r0, 1
+09c0   06/07   030e49c0  3664      cmpne r13, r0  ; set condition: r13, r0
+09c2   06/07   030e49c2  ec0b      bt 0x30e499a  ; branch 0x30e499a
+09c4   06/07   030e49c4  02ea3333  movi r2, 13107  ; r2 = 0x3333
+09c8   06/07   030e49c8  856c      xor r2, r1
+09ca   06/07   030e49ca  02c5e155  zext r1, r2, 15, 8
+09ce   06/07   030e49ce  2aa3      st.b r1, (r3, 0xa)  ; *(u8 *)r3+0xa = r1
+09d0   06/07   030e49d0  4ba3      st.b r2, (r3, 0xb)  ; *(u8 *)r3+0xb = r2
+09d2   06/07   030e49d2  0630      movi r0, 6  ; r0 = 0x6
+09d4   06/07   030e49d4  9514      pop r4-r8, r15  ; return to caller
+09d6   06/07   030e49d6  936c      mov r2, r4  ; r2 = r4
+09d8   06/07   030e49d8  ed07      br 0x30e49b2  ; branch 0x30e49b2
+09da   06/07   030e49da  0cea0a00  movi r12, 10  ; r12 = 0xa
+09de   06/07   030e49de  235a      subi r1, r2, 1
+09e0   06/07   030e49e0  b07c      mult r2, r12
+09e2   06/07   030e49e2  092a      subi r2, 10
+09e4   06/07   030e49e4  0860      addu r0, r2
+09e6   06/07   030e49e6  0032      movi r2, 0  ; r2 = 0x0
+09e8   06/07   030e49e8  a3e50100  addi r13, r3, 2
+09ec   06/07   030e49ec  e3e40b00  addi r7, r3, 12
+09f0   06/07   030e49f0  08ea5900  movi r8, 89  ; r8 = 0x59
+09f4   06/07   030e49f4  a35a      subi r5, r2, 1  ; r5 = 0xffffffff
+09f6   06/07   030e49f6  c080      ld.b r6, (r0, 0x0)  ; r6 = *(u8 *)r0+0x0
+09f8   06/07   030e49f8  cddc0000  st.b r6, (r13, 0x0)  ; *(u8 *)r13+0x0 = r6
+09fc   06/07   030e49fc  0734      movi r4, 7  ; r4 = 0x7
+09fe   06/07,08/09 030e49fe  02c54f48  lsri r15, r2, 8
+0a02   08/09   030e4a02  86c48c40  asr r12, r6, r4
+0a06   08/09   030e4a06  3d6f      xor r12, r15
+0a08   08/09   030e4a08  ece50120  andi r15, r12, 1
+0a0c   08/09   030e4a0c  8860      addu r2, r2  ; r2 = 0x0
+0a0e   08/09   030e4a0e  82e5ff21  andi r12, r2, 511
+0a12   08/09   030e4a12  0fe90300  bez r15, 0x30e4a18  ; branch r15, 0x30e4a18
+0a16   08/09   030e4a16  e36f      mov r15, r8  ; r15 = r8
+0a18   08/09   030e4a18  002c      subi r4, 1
+0a1a   08/09   030e4a1a  5265      cmpne r4, r5  ; set condition: r4, r5
+0a1c   08/09   030e4a1c  ecc54224  xor r2, r12, r15
+0a20   08/09   030e4a20  ef0b      bt 0x30e49fe  ; branch 0x30e49fe
+0a22   08/09   030e4a22  ade50000  addi r13, r13, 1
+0a26   08/09   030e4a26  5e67      cmpne r7, r13  ; set condition: r7, r13
+0a28   08/09   030e4a28  0020      addi r0, 1
+0a2a   08/09   030e4a2a  e60b      bt 0x30e49f6  ; branch 0x30e49f6
+0a2c   08/09   030e4a2c  0dea0000  movi r13, 0  ; r13 = 0x0
+0a30   08/09   030e4a30  0cea0600  movi r12, 6  ; r12 = 0x6
+0a34   08/09   030e4a34  5934      movi r4, 89  ; r4 = 0x59
+0a36   08/09   030e4a36  ade50010  subi r13, r13, 1  ; r13 = 0xffffffff
+0a3a   08/09   030e4a3a  02c54f48  lsri r15, r2, 8
+0a3e   08/09   030e4a3e  81c54040  lsr r0, r1, r12
+0a42   08/09   030e4a42  3d6c      xor r0, r15
+0a44   08/09   030e4a44  e0e50120  andi r15, r0, 1
+0a48   08/09   030e4a48  8860      addu r2, r2
+0a4a   08/09   030e4a4a  02e4ff21  andi r0, r2, 511
+0a4e   08/09   030e4a4e  0fe90300  bez r15, 0x30e4a54  ; branch r15, 0x30e4a54
+0a52   08/09   030e4a52  d36f      mov r15, r4  ; r15 = r4
+0a54   08/09   030e4a54  8ce50010  subi r12, r12, 1
+0a58   08/09   030e4a58  7267      cmpne r12, r13  ; set condition: r12, r13
+0a5a   08/09   030e4a5a  e0c54224  xor r2, r0, r15
+0a5e   08/09   030e4a5e  ee0b      bt 0x30e4a3a  ; branch 0x30e4a3a
+0a60   08/09   030e4a60  02e40f41  xori r0, r2, 271
+0a64   08/09   030e4a64  48484460  .word 0x60444848  ; literal 0x60444848
+0a68   08/09   030e4a68  486c      or r1, r2
+0a6a   08/09   030e4a6a  01a3      st.b r0, (r3, 0x1)  ; *(u8 *)r3+0x1 = r0
+0a6c   08/09   030e4a6c  20a3      st.b r1, (r3, 0x0)  ; *(u8 *)r3+0x0 = r1
+0a6e   08/09   030e4a6e  0730      movi r0, 7  ; r0 = 0x7
+0a70   08/09   030e4a70  b207      br 0x30e49d4  ; branch 0x30e49d4
+0a72   08/09   030e4a72  0030      movi r0, 0  ; r0 = 0x0
+0a74   08/09   030e4a74  00283c78  .word 0x783c2800  ; literal 0x783c2800
+0a78   08/09   030e4a78  e64c0e03  .word 0x30e4ce6  ; literal agent.h.0
+
+Image+0xa7c..0xd7c: read-only data, CPS identity bytes, test-mode word, executable activation/commit templates, DMR headers and CRC basis table.
+The activation and commit templates execute from reassembly RAM; their actual patched packet bytes are decoded in installer messages 14–17.

@@ -1,0 +1,48 @@
+{
+  "firmware": "DM32.01.01.049",
+  "identity_evidence": "stock-identity.json",
+  "frequency_hz": 145525000,
+  "channel": 8,
+  "destination": 123,
+  "colour_code": 1,
+  "timeslot": 1,
+  "completed_utc": "2026-12-08T08:56:36.356325+00:00",
+  "transmissions": [
+    {
+      "message": "load-00",
+      "frame_sha256": "e600e35abb7babd5515b2c120916ffb9a8132e127fe32ad88c3285995cb0001e",
+      "replays": 2
+    },
+    {
+      "message": "load-01",
+      "frame_sha256": "80797415b46b65e6f765fc4cfa7816d3b3f7824a1c2552b746b62d12f4738b21",
+      "replays": 2
+    },
+    {
+      "message": "load-02",
+      "frame_sha256": "9a846f4040b52df70da1f78cc35727ef244567142e78d5d870b8454745f59405",
+      "replays": 2
+    },
+    {
+      "message": "load-03",
+      "frame_sha256": "9c901bd987906ef6a34eca3cd61793d913ac4257dc105b7ab47117e6fc35b898",
+      "replays": 2
+    },
+    {
+      "message": "load-04",
+      "frame_sha256": "fe980da5086fe290e16dcefd8830e7b96f97126ce306001f734a799ee89e2d1c",
+      "replays": 2
+    },
+    {
+      "message": "activate",
+      "frame_sha256": "bf1a5d36763fdc719a92e9aeef1bf38111f7a9f2aa593d10b7095578c2c167c8",
+      "replays": 2
+    }
+  ],
+  "operator_screen_observation": "Yes, the image is visible. It worked.",
+  "physical_display_success": true,
+  "confirmed_utc": "2026-12-08T15:25:59.445004+00:00",
+  "cps_status": "No bytes returned; physical success is the operator-visible full-screen artwork.",
+  "payload": "payloads/bitmap-screen-049-status/manifest.json",
+  "debugger_writes": false
+}

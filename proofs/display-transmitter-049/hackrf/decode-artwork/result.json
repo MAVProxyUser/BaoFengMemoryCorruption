@@ -1,0 +1,23 @@
+{
+  "source_capture": "HackRF capture identified by source_sha256",
+  "source_sha256": "de88074950f2a7283267446079fa4cf8e806173cc8cb9ad590a71ed762d3c1dc",
+  "source_interval_seconds": [
+    195.0,
+    335.0
+  ],
+  "channel_hz": 144125000,
+  "intermediate_sample_rate": 64000,
+  "output_sample_rate": 48000,
+  "estimated_carrier_offset_hz": 942.925883472963,
+  "discriminator_scale_pcm_per_hz": 5,
+  "active_deviation_percentiles_hz": [
+    -2749.7835265614904,
+    -2042.2787628205708,
+    -1002.198882116797,
+    275.7795268975635,
+    921.6801002094138,
+    1802.143426943083,
+    2265.926066001419
+  ],
+  "note": "discriminator.wav has no speech de-emphasis; fm-listen.wav is an analog-listening aid, not a DMR voice decode."
+}

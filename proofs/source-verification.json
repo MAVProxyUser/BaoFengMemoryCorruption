@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "with_toolchain": true,
+  "packet_plans": 40,
+  "reassembly_packet_plans": 39,
+  "aprs_packet_plans": 1,
+  "payloads": [
+    {
+      "payload": "qr-screen-049",
+      "source_matches": true
+    },
+    {
+      "payload": "qr-screen-049-steady",
+      "source_matches": true
+    },
+    {
+      "payload": "qr-screen-049-replace-bitmap",
+      "source_matches": true
+    },
+    {
+      "payload": "bitmap-screen-049",
+      "source_matches": true
+    },
+    {
+      "payload": "bitmap-screen-049-status",
+      "source_matches": true
+    },
+    {
+      "payload": "led",
+      "source_matches": true
+    },
+    {
+      "payload": "screen",
+      "source_matches": true
+    },
+    {
+      "payload": "tx",
+      "source_matches": true
+    },
+    {
+      "payload": "hotmic",
+      "source_matches": true
+    },
+    {
+      "payload": "flash",
+      "source_matches": true
+    },
+    {
+      "payload": "flash-probe",
+      "source_matches": true
+    },
+    {
+      "payload": "flash-restore",
+      "source_matches": true
+    },
+    {
+      "payload": "aprs-led",
+      "source_matches": true,
+      "retarget_verified": true
+    },
+    {
+      "payload": "led-049",
+      "source_matches": true,
+      "redirected_copy_verified": true
+    },
+    {
+      "payload": "radio-to-radio-led",
+      "source_matches": true
+    },
+    {
+      "payload": "persistent-installer",
+      "source_matches": true
+    }
+  ],
+  "installer_messages": 18,
+  "negative_crc_check": true,
+  "parameter_checks": true
+}

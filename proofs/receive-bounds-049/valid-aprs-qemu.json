@@ -1,0 +1,412 @@
+{
+  "passed": true,
+  "boundary": "QEMU executes patched stock instructions; direct ABI boundary fixtures plus genuine DMR receive handlers",
+  "application_sha256": "00f95b132e575b034ca3078ceabb67937a2eeec4391fe9307d9e4b9e400d4a74",
+  "boundary_cases": [
+    {
+      "site": "0x30254c6",
+      "offset": 0,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 790,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 799,
+      "length": 1,
+      "accepted": true
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 800,
+      "length": 0,
+      "accepted": true
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 800,
+      "length": 1,
+      "accepted": false
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 791,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 4294967295,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x30254c6",
+      "offset": 0,
+      "length": 4294967295,
+      "accepted": false
+    },
+    {
+      "site": "0x3025510",
+      "offset": 0,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x3025510",
+      "offset": 790,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x3025510",
+      "offset": 799,
+      "length": 1,
+      "accepted": true
+    },
+    {
+      "site": "0x3025510",
+      "offset": 800,
+      "length": 0,
+      "accepted": true
+    },
+    {
+      "site": "0x3025510",
+      "offset": 800,
+      "length": 1,
+      "accepted": false
+    },
+    {
+      "site": "0x3025510",
+      "offset": 791,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x3025510",
+      "offset": 4294967295,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x3025510",
+      "offset": 0,
+      "length": 4294967295,
+      "accepted": false
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 0,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 790,
+      "length": 10,
+      "accepted": true
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 799,
+      "length": 1,
+      "accepted": true
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 800,
+      "length": 0,
+      "accepted": true
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 800,
+      "length": 1,
+      "accepted": false
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 791,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 4294967295,
+      "length": 10,
+      "accepted": false
+    },
+    {
+      "site": "0x30258f4",
+      "offset": 0,
+      "length": 4294967295,
+      "accepted": false
+    },
+    {
+      "site": "0x305d49c",
+      "length": 0,
+      "copied": 0
+    },
+    {
+      "site": "0x305d49c",
+      "length": 67,
+      "copied": 67
+    },
+    {
+      "site": "0x305d49c",
+      "length": 68,
+      "copied": 0
+    },
+    {
+      "site": "0x305d49c",
+      "length": 4294967295,
+      "copied": 0
+    },
+    {
+      "site": "0x3063692",
+      "length": 0,
+      "copied": 0
+    },
+    {
+      "site": "0x3063692",
+      "length": 19,
+      "copied": 19
+    },
+    {
+      "site": "0x3063692",
+      "length": 20,
+      "copied": 0
+    },
+    {
+      "site": "0x3063692",
+      "length": 4294967295,
+      "copied": 0
+    },
+    {
+      "site": "0x306371e",
+      "length": 0,
+      "copied": 0
+    },
+    {
+      "site": "0x306371e",
+      "length": 19,
+      "copied": 19
+    },
+    {
+      "site": "0x306371e",
+      "length": 20,
+      "copied": 0
+    },
+    {
+      "site": "0x306371e",
+      "length": 4294967295,
+      "copied": 0
+    },
+    {
+      "site": "APRS store entry",
+      "length": 70,
+      "accepted": true
+    },
+    {
+      "site": "APRS store entry",
+      "length": 71,
+      "accepted": false
+    },
+    {
+      "site": "APRS store entry",
+      "length": 120,
+      "accepted": false
+    },
+    {
+      "site": "APRS store entry",
+      "length": 65535,
+      "accepted": false
+    },
+    {
+      "site": "real APRS decoder and popup",
+      "record_length": 69,
+      "field_length": 57,
+      "saved_registers_unchanged": true
+    }
+  ],
+  "aprs_natural_scheduler": {
+    "boundary": "genuine decoded-DMR handlers, native scheduler, complete APRS popup and return",
+    "popup_return": "0x3048472",
+    "samples": [
+      {
+        "tick": 548,
+        "idle_hook": 0
+      },
+      {
+        "tick": 588,
+        "idle_hook": 0
+      },
+      {
+        "tick": 629,
+        "idle_hook": 0
+      },
+      {
+        "tick": 669,
+        "idle_hook": 0
+      }
+    ],
+    "passed": true
+  },
+  "led_packet_counter_trace": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180,
+    190,
+    200,
+    210,
+    220,
+    230,
+    240,
+    250,
+    260,
+    270,
+    280,
+    290,
+    300,
+    310,
+    320,
+    330,
+    340,
+    350,
+    360,
+    370,
+    380,
+    390,
+    400,
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500,
+    510,
+    520,
+    530,
+    540,
+    550,
+    560,
+    570,
+    580,
+    590,
+    600,
+    610,
+    620,
+    630,
+    640,
+    650,
+    660,
+    670,
+    680,
+    690,
+    700,
+    710,
+    720,
+    730,
+    740,
+    750,
+    760,
+    770,
+    780,
+    790,
+    800,
+    0,
+    0,
+    0
+  ],
+  "idle_hook": 0,
+  "rf_hardware_test": false
+}

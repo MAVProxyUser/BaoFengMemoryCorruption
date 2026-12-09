@@ -1,0 +1,155 @@
+Plan: payloads/led-049/plan.json
+SHA256 frames12: 0a4d2aaf547ee32e6245ad86d1eb77c7ad9cfd3274b4a4dc4ce0095fc4b322e0
+CC=1 acquisition=64 target=0x000426c4 stage=0x0003c2c8 bytes=158
+Confirmed-data header (12 decoded bytes):
+  +00 GI:7 A:6 reserved:5 PAD[4]:4 DPF:3..0
+  +01 SAP:7..4 PAD[3:0]:3..0
+  +02..04 destination ID (big-endian u24)
+  +05..07 source ID (big-endian u24)
+  +08 F:7 blocks-to-follow:6..0
+  +09 resynchronize:7 send-sequence:6..4 fragment-sequence:3..0
+  +10..11 CRC16 (big-endian, confirmed-data mask 0x3333)
+Confirmed half-rate block: +00 DBSN:7..1 CRC9[8]:0; +01 CRC9[7:0]; +02..11 data[10].
+Message 0: 433000007b12d687d300b327 |C0..{......'|
+  DPF=3 SAP=3 GI=0 A=1 DST=123 SRC=1234567 F=1 NB=83 SEQ=0 PAD=0 RESYNC=0 FRAG=0 CRC16=b327 valid=True
+  complete=True CRC32=True payloadSHA256=6c4d28fb8d2a2f456cd665c39b7ecd9bceb01faf024fd2173be873f4dc91a16b
+  DBSN wire CRC9  twelve-byte record                 |data ASCII| copy address / result
+    0   65 0fd 00 fd 00 00 00 00 12 27 7e 27 7e 00 |.....'~'~.| 0x0003c2b6 next-offset=0x0000000a ; application discriminator / APRS-text prefix
+    1   66 03f 02 3f 00 00 00 00 00 00 00 00 d0 14 |..........| 0x0003c2c0 next-offset=0x00000014 ; staged payload +0x0..+0x2; RX installer
+    2   67 01f 04 1f 22 ea 04 00 42 ec c4 26 23 ea |"...B..&#.| 0x0003c2ca next-offset=0x0000001e ; staged payload +0x2..+0xc; RX installer
+    3   68 065 06 65 00 00 63 ec 00 00 60 b2 20 ea |..c...`. .| 0x0003c2d4 next-offset=0x00000028 ; staged payload +0xc..+0x16; RX installer
+    4   69 0d2 08 d2 05 00 00 ec 00 60 21 ea 03 00 |.....`!...| 0x0003c2de next-offset=0x00000032 ; staged payload +0x16..+0x20; RX installer
+    5   70 068 0a 68 21 ec 24 c3 22 ea 00 00 42 ec |!.$."...B.| 0x0003c2e8 next-offset=0x0000003c ; staged payload +0x20..+0x2a; RX installer
+    6   71 06e 0c 6e 42 00 23 ea 02 00 63 ec 38 b3 |B.#...c.8.| 0x0003c2f2 next-offset=0x00000046 ; staged payload +0x2a..+0x34; RX installer
+    7   72 196 0f 96 cd 7b 22 ea 05 00 42 ec 00 61 |.{"...B..a| 0x0003c2fc next-offset=0x00000050 ; staged payload +0x34..+0x3e; RX installer
+    8   73 026 10 26 23 ea 00 00 63 ec 00 00 60 b2 |#...c...`.| 0x0003c306 next-offset=0x0000005a ; staged payload +0x3e..+0x48; RX installer
+    9   74 065 12 65 22 ea 04 00 42 ec c4 26 23 ea |"...B..&#.| 0x0003c310 next-offset=0x00000064 ; staged payload +0x48..+0x52; RX installer
+   10   75 14e 15 4e 05 00 63 ec 00 60 60 b2 90 14 |..c..``...| 0x0003c31a next-offset=0x0000006e ; staged payload +0x52..+0x5c; RX installer
+   11   76 0cf 16 cf 22 ea 05 00 42 ec 00 61 60 92 |"...B..a`.| 0x0003c324 next-offset=0x00000078 ; staged payload +0x5c..+0x66; relocated resident
+   12   77 0c1 18 c1 00 23 60 b2 22 ea 04 00 42 ec |.#`."...B.| 0x0003c32e next-offset=0x00000082 ; staged payload +0x66..+0x70; relocated resident
+   13   78 044 1a 44 d0 26 60 92 27 4b 21 e4 01 20 |.&`.'K!.. | 0x0003c338 next-offset=0x0000008c ; staged payload +0x70..+0x7a; relocated resident
+   14   79 176 1d 76 20 ea 10 14 80 d9 00 20 0c c4 | ...... ..| 0x0003c342 next-offset=0x00000096 ; staged payload +0x7a..+0x84; relocated resident
+   15   80 0b7 1e b7 2c 28 2c c4 2c 28 40 39 04 08 |,(,.,(@9..| 0x0003c34c next-offset=0x000000a0 ; staged payload +0x84..+0x8e; relocated resident
+   16   81 052 20 52 0c c4 4c 28 03 04 2c c4 4c 28 |..L(..,.L(| 0x0003c356 next-offset=0x000000aa ; staged payload +0x8e..+0x98; relocated resident
+   17   82 1c4 23 c4 80 dd 00 20 3c 78 00 00 00 00 |... <x....| 0x0003c360 next-offset=0x000000b4 ; staged payload +0x98..+0x9e; relocated resident
+   18   83 09f 24 9f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c36a next-offset=0x000000be
+   19   84 0c6 26 c6 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c374 next-offset=0x000000c8
+   20   85 149 29 49 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c37e next-offset=0x000000d2
+   21   86 110 2b 10 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c388 next-offset=0x000000dc
+   22   87 1fb 2d fb 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c392 next-offset=0x000000e6
+   23   88 1a2 2f a2 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c39c next-offset=0x000000f0
+   24   89 0bc 30 bc 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3a6 next-offset=0x000000fa
+   25   90 0e5 32 e5 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3b0 next-offset=0x00000104
+   26   91 00e 34 0e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ba next-offset=0x0000010e
+   27   92 057 36 57 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3c4 next-offset=0x00000118
+   28   93 1d8 39 d8 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ce next-offset=0x00000122
+   29   94 181 3b 81 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3d8 next-offset=0x0000012c
+   30   95 16a 3d 6a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3e2 next-offset=0x00000136
+   31   96 133 3f 33 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ec next-offset=0x00000140
+   32   97 112 41 12 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3f6 next-offset=0x0000014a
+   33   98 14b 43 4b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c400 next-offset=0x00000154
+   34   99 1a0 45 a0 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c40a next-offset=0x0000015e
+   35  100 1f9 47 f9 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c414 next-offset=0x00000168
+   36  101 076 48 76 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c41e next-offset=0x00000172
+   37  102 02f 4a 2f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c428 next-offset=0x0000017c
+   38  103 0c4 4c c4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c432 next-offset=0x00000186
+   39  104 09d 4e 9d 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c43c next-offset=0x00000190
+   40  105 183 51 83 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c446 next-offset=0x0000019a
+   41  106 1da 53 da 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c450 next-offset=0x000001a4
+   42  107 131 55 31 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c45a next-offset=0x000001ae
+   43  108 168 57 68 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c464 next-offset=0x000001b8
+   44  109 0e7 58 e7 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c46e next-offset=0x000001c2
+   45  110 0be 5a be 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c478 next-offset=0x000001cc
+   46  111 055 5c 55 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c482 next-offset=0x000001d6
+   47  112 00c 5e 0c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c48c next-offset=0x000001e0
+   48  113 030 60 30 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c496 next-offset=0x000001ea
+   49  114 069 62 69 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4a0 next-offset=0x000001f4
+   50  115 082 64 82 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4aa next-offset=0x000001fe
+   51  116 0db 66 db 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4b4 next-offset=0x00000208
+   52  117 154 69 54 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4be next-offset=0x00000212
+   53  118 10d 6b 0d 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4c8 next-offset=0x0000021c
+   54  119 1e6 6d e6 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4d2 next-offset=0x00000226
+   55  120 1bf 6f bf 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4dc next-offset=0x00000230
+   56  121 0a1 70 a1 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4e6 next-offset=0x0000023a
+   57  122 0f8 72 f8 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4f0 next-offset=0x00000244
+   58  123 013 74 13 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4fa next-offset=0x0000024e
+   59  124 04a 76 4a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c504 next-offset=0x00000258
+   60  125 1c5 79 c5 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c50e next-offset=0x00000262
+   61  126 19c 7b 9c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c518 next-offset=0x0000026c
+   62  127 177 7d 77 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c522 next-offset=0x00000276
+   63  128 12e 7f 2e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c52c next-offset=0x00000280
+   64  129 135 81 35 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c536 next-offset=0x0000028a
+   65  130 16c 83 6c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c540 next-offset=0x00000294
+   66  131 187 85 87 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c54a next-offset=0x0000029e
+   67  132 1de 87 de 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c554 next-offset=0x000002a8
+   68  133 051 88 51 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c55e next-offset=0x000002b2
+   69  134 008 8a 08 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c568 next-offset=0x000002bc
+   70  135 0e3 8c e3 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c572 next-offset=0x000002c6
+   71  136 0ba 8e ba 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c57c next-offset=0x000002d0
+   72  137 1a4 91 a4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c586 next-offset=0x000002da
+   73  138 1fd 93 fd 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c590 next-offset=0x000002e4
+   74  139 116 95 16 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c59a next-offset=0x000002ee
+   75  140 14f 97 4f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5a4 next-offset=0x000002f8
+   76  141 1d7 99 d7 92 e7 78 1e 00 00 00 00 00 00 |..x.......| 0x0003c5ae next-offset=0x00000302 ; CRC32 fixup
+   77  142 099 9a 99 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5b8 next-offset=0x0000030c
+   78  143 072 9c 72 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5c2 next-offset=0x00000316
+   79  144 02b 9e 2b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5cc next-offset=0x00000320
+   80  145 017 a0 17 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5d6 next-offset=0x0000032a
+   81  146 01f a2 1f 04 64 00 00 00 00 00 00 00 00 |.d........| 0x0003c5e0 counter<-0x00006404 next-offset=0x0000640e ; chosen copy offset; adjacent reassembly bytes
+   82  147 18c a5 8c c8 c2 03 00 00 00 00 00 00 00 |..........| 0x000426c4 next-offset=0x00006418 ; callback pointer; specified neighboring bytes / message CRC32
+CRC checks passed: True
+
+Machine-code interpretation:
+Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source.
+Install the received resident at 0x56000, update its callback/state, and return to the firmware caller.
+
+RX installer: message+0x12, executes at 0x0003c2c8, 92 bytes
+  msg+0012 DBSN 001-001  0003c2c8  d014      push r15
+  msg+0014 DBSN 002-002  0003c2ca  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0018 DBSN 002-002  0003c2ce  42ecc426  ori r2, r2, 9924  ; r2 = os.idle_hook
+  msg+001c DBSN 002-003  0003c2d2  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0020 DBSN 003-003  0003c2d6  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+0024 DBSN 003-003  0003c2da  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = 0x0
+  msg+0026 DBSN 003-004  0003c2dc  20ea0500  movih r0, 5  ; r0 = 0x50000
+  msg+002a DBSN 004-004  0003c2e0  00ec0060  ori r0, r0, 24576  ; r0 = payload.resident
+  msg+002e DBSN 004-004  0003c2e4  21ea0300  movih r1, 3  ; r1 = 0x30000
+  msg+0032 DBSN 005-005  0003c2e8  21ec24c3  ori r1, r1, 49956  ; r1 = 0x3c324
+  msg+0036 DBSN 005-005  0003c2ec  22ea0000  movih r2, 0  ; r2 = 0x0
+  msg+003a DBSN 005-006  0003c2f0  42ec4200  ori r2, r2, 66  ; r2 = 0x42
+  msg+003e DBSN 006-006  0003c2f4  23ea0200  movih r3, 2  ; r3 = 0x20000
+  msg+0042 DBSN 006-006  0003c2f8  63ec38b3  ori r3, r3, 45880  ; r3 = os.memcpy
+  msg+0046 DBSN 007-007  0003c2fc  cd7b      jsr r3  ; call os.memcpy
+  msg+0048 DBSN 007-007  0003c2fe  22ea0500  movih r2, 5  ; r2 = 0x50000
+  msg+004c DBSN 007-007  0003c302  42ec0061  ori r2, r2, 24832  ; r2 = payload.counter
+  msg+0050 DBSN 008-008  0003c306  23ea0000  movih r3, 0  ; r3 = 0x0
+  msg+0054 DBSN 008-008  0003c30a  63ec0000  ori r3, r3, 0  ; r3 = 0x0
+  msg+0058 DBSN 008-008  0003c30e  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.counter = 0x0
+  msg+005a DBSN 009-009  0003c310  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+005e DBSN 009-009  0003c314  42ecc426  ori r2, r2, 9924  ; r2 = os.idle_hook
+  msg+0062 DBSN 009-010  0003c318  23ea0500  movih r3, 5  ; r3 = 0x50000
+  msg+0066 DBSN 010-010  0003c31c  63ec0060  ori r3, r3, 24576  ; r3 = payload.resident
+  msg+006a DBSN 010-010  0003c320  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)os.idle_hook = payload.resident
+  msg+006c DBSN 010-010  0003c322  9014      pop r15  ; return to caller
+
+relocated resident: message+0x6e, executes at 0x00056000, 66 bytes
+  msg+006e DBSN 011-011  00056000  22ea0500  movih r2, 5  ; r2 = 0x50000
+  msg+0072 DBSN 011-011  00056004  42ec0061  ori r2, r2, 24832  ; r2 = payload.counter
+  msg+0076 DBSN 011-011  00056008  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)payload.counter
+  msg+0078 DBSN 012-012  0005600a  0023      addi r3, 1
+  msg+007a DBSN 012-012  0005600c  60b2      st.w r3, (r2, 0x0)  ; *(u32 *)payload.counter = r3
+  msg+007c DBSN 012-012  0005600e  22ea0400  movih r2, 4  ; r2 = 0x40000
+  msg+0080 DBSN 012-013  00056012  42ecd026  ori r2, r2, 9936  ; r2 = os.tick
+  msg+0084 DBSN 013-013  00056016  6092      ld.w r3, (r2, 0x0)  ; r3 = *(u32 *)os.tick
+  msg+0086 DBSN 013-013  00056018  274b      lsri r1, r3, 7
+  msg+0088 DBSN 013-013  0005601a  21e40120  andi r1, r1, 1
+  msg+008c DBSN 014-014  0005601e  20ea1014  movih r0, 5136  ; r0 = GPIOB_DR
+  msg+0090 DBSN 014-014  00056022  80d90020  ld.w r12, (r0, 0x0)  ; r12 = *(u32 *)GPIOB_DR
+  msg+0094 DBSN 014-015  00056026  0cc42c28  bclri r12, r12, 0
+  msg+0098 DBSN 015-015  0005602a  2cc42c28  bclri r12, r12, 1
+  msg+009c DBSN 015-015  0005602e  4039      cmpnei r1, 0  ; set condition: r1, 0
+  msg+009e DBSN 015-015  00056030  0408      bt 0x56038  ; branch 0x56038
+  msg+00a0 DBSN 016-016  00056032  0cc44c28  bseti r12, r12, 0
+  msg+00a4 DBSN 016-016  00056036  0304      br 0x5603c  ; branch 0x5603c
+  msg+00a6 DBSN 016-016  00056038  2cc44c28  bseti r12, r12, 1
+  msg+00aa DBSN 017-017  0005603c  80dd0020  st.w r12, (r0, 0x0)  ; *(u32 *)r0+0x0 = r12
+  msg+00ae DBSN 017-017  00056040  3c78      rts  ; return to caller

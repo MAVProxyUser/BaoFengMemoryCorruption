@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "records": 10,
+  "status_sequence": [
+    "fix",
+    "no fix",
+    "fix"
+  ],
+  "status_changes": 3,
+  "boundary": "actual resident C encoder and sender C decoder compared with independent Python DMR codec",
+  "nmea": "$GPRMC,123519.00,A,4807.0380,N,01131.0020,E,000.0,000.0,081226,,,A*5C"
+}

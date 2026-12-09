@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-07",
+  "firmware": "Pristine stock .032",
+  "initial_state": "Owner confirmed freshly rebooted digital channel 8 ready for the clean trial.",
+  "observation": "I can hear it transmitting now\\... it isn't stopping. you can stop the hotmic capture. i'll kill the radio",
+  "passed": true,
+  "meaning": "Owner independently observed sustained transmission and requested capture stop; no claim of a measured infinite duration."
+}

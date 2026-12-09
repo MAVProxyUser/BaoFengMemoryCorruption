@@ -1,0 +1,76 @@
+{
+  "firmware": "DM32.01.01.049",
+  "application_sha256": "6fb5b9a3089209cbd457ba4c3a239dbcb14a2663e1747410f81e5aabf7c7e6d2",
+  "payload_sha256": "4f533d52daaa26a1db8d72c3bfabf46bf32247d080866ae113767f29fdddc474",
+  "blob_bytes": 6466,
+  "symbols": {
+    "number": 51257408,
+    "append": 51257480,
+    "field.constprop.0": 51257500,
+    "coordinate": 51257608,
+    "screen": 51257884,
+    "ui": 51258224,
+    "source_dispatch": 51258476,
+    "source_header": 51258612,
+    "source_block": 51258940,
+    "source_init": 51259792,
+    "source_poll": 51259840,
+    "CSWTCH.35": 51260596,
+    "tag.0": 51260636,
+    "query_records": 51260644,
+    "__image_end": 51263810,
+    "startup_entry": 51257344,
+    "idle_entry": 51257356,
+    "__bss_start": 536870912,
+    "__ebss__": 536870912,
+    "__sbss__": 536870912,
+    "_edata": 536870912,
+    "_end": 536870912
+  },
+  "splices": [
+    {
+      "offset": "0xc074",
+      "before": "81e27210",
+      "after": "06e0c6af",
+      "symbol": "startup_entry"
+    },
+    {
+      "offset": "0xc026e",
+      "before": "75126093",
+      "after": "86e19f8c",
+      "symbol": "idle_entry"
+    },
+    {
+      "offset": "0x28b70",
+      "before": "ffe35ce1",
+      "after": "05e0c2cc",
+      "symbol": "source_header"
+    },
+    {
+      "offset": "0x28b76",
+      "before": "ffe35be4",
+      "after": "05e063cd",
+      "symbol": "source_block"
+    },
+    {
+      "offset": "0x239be",
+      "before": "00e01926",
+      "after": "05e057f5",
+      "symbol": "source_dispatch"
+    }
+  ],
+  "physical_channels": [
+    7
+  ],
+  "frequency_hz": 144125000,
+  "source_id": 1234567,
+  "receiver_id": 123,
+  "reply_destination": "request source ID",
+  "receiver_display": {
+    "source_id": "latest validated GPS-status sender",
+    "fix_status": "valid, no fix, or waiting",
+    "coordinates": "last valid RMC position, decimal degrees; retained on loss of fix",
+    "packet_count": "complete CRC-validated GPS-status messages"
+  },
+  "receiver_debug_writes": false
+}

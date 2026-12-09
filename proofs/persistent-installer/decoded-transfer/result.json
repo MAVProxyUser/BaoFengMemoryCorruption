@@ -1,0 +1,23 @@
+{
+  "source_capture": "proofs/persistent-installer/rf-capture",
+  "source_sha256": "c9908b70e0c499549edf3ac7dc294b7a5ab476c4a66c1413e2137ed4114a44fc",
+  "source_interval_seconds": [
+    13.0,
+    193.0
+  ],
+  "channel_hz": 144125000,
+  "intermediate_sample_rate": 64000,
+  "output_sample_rate": 48000,
+  "estimated_carrier_offset_hz": 870.304957756967,
+  "discriminator_scale_pcm_per_hz": 5,
+  "active_deviation_percentiles_hz": [
+    -2724.3463633506467,
+    -2097.320817578446,
+    -998.1552863925068,
+    306.4698819577882,
+    893.9053694043255,
+    1800.429238596562,
+    2221.929744958639
+  ],
+  "note": "discriminator.wav has no speech de-emphasis; fm-listen.wav is an analog-listening aid, not a DMR voice decode."
+}

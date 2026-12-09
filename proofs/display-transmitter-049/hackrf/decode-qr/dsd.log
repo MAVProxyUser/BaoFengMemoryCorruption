@@ -1,0 +1,786 @@
+ ██████╗  ██████╗██████╗     ███████╗███╗   ███╗███████╗
+ ██╔══██╗██╔════╝██╔══██╗    ██╔════╝████╗ ████║██╔════╝
+ ██║  ██║╚█████╗ ██║  ██║    █████╗  ██╔████╔██║█████╗  
+ ██║  ██║ ╚═══██╗██║  ██║    ██╔══╝  ██║╚██╔╝██║██╔══╝  
+ ██████╔╝██████╔╝██████╔╝    ██║     ██║ ╚═╝ ██║███████╗
+ ╚═════╝ ╚═════╝ ╚═════╝     ╚═╝     ╚═╝     ╚═╝╚══════╝
+Build Version: AW -128-NOTFOUND 
+MBElib Version: 1.3.2
+CODEC2 Support Enabled
+Decoding DMR BS/MS Simplex
+Logging Frame Payload to console
+Audio In Device: discriminator.wav
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=XX | PI   (FEC ERR)
+ DMR PDU Payload [80][18][08][0E][19][09][42][03][1E][98][79][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=00 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][D0][14]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [22][EA][04][00][42][EC][C4][26][23][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][63][EC][00][00][60][B2][22][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][18][42][EC][88][0A][23][EA][02][03]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][EC][2C][B7][60][B2][20][EA][05][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][EC][00][60][21][EA][03][00][21][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [6C][C3][22][EA][00][00][42][EC][0C][02]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [23][EA][02][00][63][EC][38][B3][CD][7B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [22][EA][05][00][42][EC][00][6F][23][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [FF][FF][63][EC][FF][FF][60][B2][22][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [05][00][42][EC][04][6F][23][EA][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][EC][00][00][60][B2][22][EA][04][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [42][EC][C4][26][23][EA][05][00][63][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [0C][61][60][B2][22][EA][03][00][42][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][C5][23][EA][00][00][63][EC][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B2][22][EA][03][00][42][EC][06][C6]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [23][EA][00][00][63][EC][00][00][60][AA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [90][14][D8][14][21][14][03][EA][E0][AD]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][C4][03][49][21][93][21][E9][0C][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [03][EA][FF][FF][60][B8][A0][33][61][43]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F0][32][07][6C][8C][EA][49][00][F1][7B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [07][EA][FF][FF][87][12][4D][33][DE][32]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [39][31][11][30][E0][B8][D1][7B][83][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][43][DE][32][F2][31][11][30][E0][B8]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [D1][7B][F2][33][25][32][4D][31][11][30]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][B8][D1][7B][00][35][E0][B8][F2][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DE][32][4D][31][CA][30][D1][7B][4D][36]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [57][6E][88][EA][39][00][D7][6E][9B][6E]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A7][6C][04][26][02][04][93][6C][28][5D]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][49][68][D0][23][00][01][E4][07][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CC][74][C2][70][23][E4][01][20][0B][6D]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][24][44][EB][21][00][0D][0C][14][5C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][48][68][D0][23][00][80][E5][07][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CC][74][F2][70][03][E4][01][20][06][64]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F1][0F][02][42][08][60][42][44][90][60]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [24][20][24][22][01][E9][29][00][EF][6C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B8][6B][6C][DB][6C][8C][EA][21][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F1][7B][44][EB][21][00][D3][0B][46][EB]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F2][00][20][25][CB][0B][05][EA][FF][FF]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [9D][10][A0][B8][00][33][5C][10][18][31]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [08][30][D1][7B][91][30][A0][B8][00][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [5A][10][12][31][01][40][D1][7B][02][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][AD][62][C4][02][49][61][92][00][23]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][B2][01][14][98][14][DF][6C][D9][07]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [03][EA][80][26][B2][3B][01][EA][E0][AD]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][C4][01][49][74][93][67][4B][40][91]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CA][64][10][0C][02][EA][E0][F8][42][C4]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [02][49][1E][92][20][E9][0A][00][D0][14]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B1][69][10][04][30][7E][B2][68][10]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CD][7B][90][14][3C][78][68][7B][01][03]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][61][05][00][B0][88][01][03][E9][61]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [05][00][FA][61][05][00][00][60][05][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A0][55][05][03][7F][00][93][FC][83][34]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [6B][08][76][55][81][D1][ED][1A][14][A3]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DB][B5][DD][4B][37][68][4A][A0][E0][5F]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [55][55][7F][80][AC][DA][00][7D][64][01]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [7C][1E][CB][66][D9][9E][A3][4F][4C][93]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [79][8D][BB][EB][0E][BD][AD][03][91][96]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [13][78][F2][79][91][BF][04][55][52][3B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E9][E1][C3][1B][23][57][27][D9][78][79]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [4E][7D][53][E0][E7][D3][1F][DD][C4][B5]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [7B][35][B9][9F][64][77][8E][85][A8][8C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A0][3A][F3][E9][02][C3][DF][00][4A][5E]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A3][FE][11][4B][56][09][5A][B5][8D][DB]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [55][94][F5][A3][EB][D1][7B][7E][57][FF]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [10][83][20][7E][34][39][7F][CB][C3][8B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][54][41][43][54][49][43][41][4C][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [57][49][53][44][55][4D][42][00][53][43]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [41][4E][20][46][4F][52][20][52][45][53]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [45][41][52][43][48][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DF][1D][8B][D8][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [04][64][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ Compressed IP Idx: 0; Opcode: 0; Src Idx: 0 (Radio Network); Dst Idx: 0 (Radio Network); 
+ Src Port Idx: 126 (Reserved); Dst Port Idx: 18 (Reserved); Unknown Decode Format;
+ Slot 1 - Multi Block PDU Message
+  0000000012277E277E000000
+  000000000000D01422EA0400
+  42ECC42623EA000063EC0000
+  60B222EA001842EC880A23EA
+  020363EC2CB760B220EA0500
+  00EC006021EA030021EC6CC3
+  22EA000042EC0C0223EA0200
+  63EC38B3CD7B22EA050042EC
+  006F23EAFFFF63ECFFFF60B2
+  22EA050042EC046F23EA0000
+  63EC000060B222EA040042EC
+  C42623EA050063EC0C6160B2
+  22EA030042ECE0C523EA0000
+  63EC000060B222EA030042EC
+  06C623EA000063EC000060AA
+  9014D814211403EAE0AD63C4
+  0349219321E90C0003EAFFFF
+  60B8A0336143F032076C8CEA
+  4900F17B07EAFFFF87124D33
+  DE3239311130E0B8D17B8333
+  6143DE32F2311130E0B8D17B
+  F23325324D311130E0B8D17B
+  0035E0B8F233DE324D31CA30
+  D17B4D36576E88EA3900D76E
+  9B6EA76C04260204936C285D
+  634968D0230001E40720CC74
+  C27023E401200B6D002444EB
+  21000D0C145C634868D02300
+  80E50720CC74F27003E40120
+  0664F10F0242086042449060
+  2420242201E92900EF6C60B8
+  6B6CDB6C8CEA2100F17B44EB
+  2100D30B46EBF2002025CB0B
+  05EAFFFF9D10A0B800335C10
+  18310830D17B9130A0B80033
+  5A1012310140D17B02EAE0AD
+  62C402496192002361B20114
+  9814DF6CD90703EA8026B23B
+  01EAE0AD61C401497493674B
+  4091CA64100C02EAE0F842C4
+  02491E9220E90A00D01460B1
+  691004307EB26810CD7B9014
+  3C78687B010360610500B088
+  0103E9610500FA6105000060
+  0500A05505037F0093FC8334
+  6B08765581D1ED1A14A3DBB5
+  DD4B37684AA0E05F55557F80
+  ACDA007D64017C1ECB66D99E
+  A34F4C93798DBBEB0EBDAD03
+  91961378F27991BF0455523B
+  E9E1C31B235727D978794E7D
+  53E0E7D31FDDC4B57B35B99F
+  64778E85A88CA03AF3E902C3
+  DF004A5EA3FE114B56095AB5
+  8DDB5594F5A3EBD17B7E57FF
+  1083207E34397FCBC38B0054
+  4143544943414C2057495344
+  554D42005343414E20464F52
+  205245534541524348000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  00000000DF1D8BD800000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000046400000000
+  00000000C8C2030000000000
+  0000 
+ DMR PDU Payload [C8][C2][03][00][00][00][00][00][00][00]
+Sync: no sync
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | CACH/Burst FEC ERR
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12U 
+ DMR PDU Payload [00][FD][00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | DATA 
+ Slot 1 Data Header - Group - Confirmed Delivery - Response Requested - Source: 7355845 Target: 1 
+  SAP 03 [UDP Comp] - FMF 1 - BLOCKS 83 - PAD 00 - S 0 - NS 0 - FSN: [0] - Unconfirmed data single fragment 1; 
+ DMR PDU Payload [C3][30][00][00][01][70][3D][C5][D3][00][20][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][12][27][7E][27][7E][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][D0][14]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [22][EA][04][00][42][EC][C4][26][23][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][63][EC][00][00][60][B2][22][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][18][42][EC][88][0A][23][EA][02][03]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][EC][2C][B7][60][B2][20][EA][05][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][EC][00][60][21][EA][03][00][21][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [6C][C3][22][EA][00][00][42][EC][0C][02]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [23][EA][02][00][63][EC][38][B3][CD][7B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [22][EA][05][00][42][EC][00][6F][23][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [FF][FF][63][EC][FF][FF][60][B2][22][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [05][00][42][EC][04][6F][23][EA][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][EC][00][00][60][B2][22][EA][04][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [42][EC][C4][26][23][EA][05][00][63][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [0C][61][60][B2][22][EA][03][00][42][EC]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][C5][23][EA][00][00][63][EC][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B2][22][EA][03][00][42][EC][06][C6]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [23][EA][00][00][63][EC][00][00][60][AA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [90][14][D8][14][21][14][03][EA][E0][AD]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][C4][03][49][21][93][21][E9][0C][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [03][EA][FF][FF][60][B8][A0][33][61][43]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F0][32][07][6C][8C][EA][49][00][F1][7B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [07][EA][FF][FF][87][12][4D][33][DE][32]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [39][31][11][30][E0][B8][D1][7B][83][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][43][DE][32][F2][31][11][30][E0][B8]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [D1][7B][F2][33][25][32][4D][31][11][30]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][B8][D1][7B][00][35][E0][B8][F2][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DE][32][4D][31][CA][30][D1][7B][4D][36]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [57][6E][88][EA][39][00][D7][6E][9B][6E]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A7][6C][04][26][02][04][93][6C][28][5D]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][49][68][D0][23][00][01][E4][07][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CC][74][C2][70][23][E4][01][20][0B][6D]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][24][44][EB][21][00][0D][0C][14][5C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [63][48][68][D0][23][00][80][E5][07][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CC][74][F2][70][03][E4][01][20][06][64]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F1][0F][02][42][08][60][42][44][90][60]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [24][20][24][22][01][E9][29][00][EF][6C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B8][6B][6C][DB][6C][8C][EA][21][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F1][7B][44][EB][21][00][D3][0B][46][EB]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [F2][00][20][25][CB][0B][05][EA][FF][FF]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [9D][10][A0][B8][00][33][5C][10][18][31]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [08][30][D1][7B][91][30][A0][B8][00][33]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [5A][10][12][31][01][40][D1][7B][02][EA]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E0][AD][62][C4][02][49][61][92][00][23]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][B2][01][14][98][14][DF][6C][D9][07]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [03][EA][80][26][B2][3B][01][EA][E0][AD]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [61][C4][01][49][74][93][67][4B][40][91]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CA][64][10][0C][02][EA][E0][F8][42][C4]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [02][49][1E][92][20][E9][0A][00][D0][14]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][B1][69][10][04][30][7E][B2][68][10]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [CD][7B][90][14][3C][78][68][7B][01][03]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [60][61][05][00][B0][88][01][03][E9][61]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [05][00][FA][61][05][00][00][60][05][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A0][55][05][03][7F][00][93][FC][83][34]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [6B][08][76][55][81][D1][ED][1A][14][A3]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DB][B5][DD][4B][37][68][4A][A0][E0][5F]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [55][55][7F][80][AC][DA][00][7D][64][01]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [7C][1E][CB][66][D9][9E][A3][4F][4C][93]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [79][8D][BB][EB][0E][BD][AD][03][91][96]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [13][78][F2][79][91][BF][04][55][52][3B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [E9][E1][C3][1B][23][57][27][D9][78][79]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [4E][7D][53][E0][E7][D3][1F][DD][C4][B5]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [7B][35][B9][9F][64][77][8E][85][A8][8C]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A0][3A][F3][E9][02][C3][DF][00][4A][5E]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [A3][FE][11][4B][56][09][5A][B5][8D][DB]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [55][94][F5][A3][EB][D1][7B][7E][57][FF]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [10][83][20][7E][34][39][7F][CB][C3][8B]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][54][41][43][54][49][43][41][4C][20]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [57][49][53][44][55][4D][42][00][53][43]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [41][4E][20][46][4F][52][20][52][45][53]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [45][41][52][43][48][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [DF][1D][8B][D8][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [00][00][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ DMR PDU Payload [04][64][00][00][00][00][00][00][00][00]
+18:21:39 Sync: +DMR MS/DM MODE/MONO | Color Code=01 | R12C 
+ Compressed IP Idx: 0; Opcode: 0; Src Idx: 0 (Radio Network); Dst Idx: 0 (Radio Network); 
+ Src Port Idx: 126 (Reserved); Dst Port Idx: 18 (Reserved); Unknown Decode Format;
+ Slot 1 - Multi Block PDU Message
+  0000000012277E277E000000
+  000000000000D01422EA0400
+  42ECC42623EA000063EC0000
+  60B222EA001842EC880A23EA
+  020363EC2CB760B220EA0500
+  00EC006021EA030021EC6CC3
+  22EA000042EC0C0223EA0200
+  63EC38B3CD7B22EA050042EC
+  006F23EAFFFF63ECFFFF60B2
+  22EA050042EC046F23EA0000
+  63EC000060B222EA040042EC
+  C42623EA050063EC0C6160B2
+  22EA030042ECE0C523EA0000
+  63EC000060B222EA030042EC
+  06C623EA000063EC000060AA
+  9014D814211403EAE0AD63C4
+  0349219321E90C0003EAFFFF
+  60B8A0336143F032076C8CEA
+  4900F17B07EAFFFF87124D33
+  DE3239311130E0B8D17B8333
+  6143DE32F2311130E0B8D17B
+  F23325324D311130E0B8D17B
+  0035E0B8F233DE324D31CA30
+  D17B4D36576E88EA3900D76E
+  9B6EA76C04260204936C285D
+  634968D0230001E40720CC74
+  C27023E401200B6D002444EB
+  21000D0C145C634868D02300
+  80E50720CC74F27003E40120
+  0664F10F0242086042449060
+  2420242201E92900EF6C60B8
+  6B6CDB6C8CEA2100F17B44EB
+  2100D30B46EBF2002025CB0B
+  05EAFFFF9D10A0B800335C10
+  18310830D17B9130A0B80033
+  5A1012310140D17B02EAE0AD
+  62C402496192002361B20114
+  9814DF6CD90703EA8026B23B
+  01EAE0AD61C401497493674B
+  4091CA64100C02EAE0F842C4
+  02491E9220E90A00D01460B1
+  691004307EB26810CD7B9014
+  3C78687B010360610500B088
+  0103E9610500FA6105000060
+  0500A05505037F0093FC8334
+  6B08765581D1ED1A14A3DBB5
+  DD4B37684AA0E05F55557F80
+  ACDA007D64017C1ECB66D99E
+  A34F4C93798DBBEB0EBDAD03
+  91961378F27991BF0455523B
+  E9E1C31B235727D978794E7D
+  53E0E7D31FDDC4B57B35B99F
+  64778E85A88CA03AF3E902C3
+  DF004A5EA3FE114B56095AB5
+  8DDB5594F5A3EBD17B7E57FF
+  1083207E34397FCBC38B0054
+  4143544943414C2057495344
+  554D42005343414E20464F52
+  205245534541524348000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  00000000DF1D8BD800000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000000000000000
+  000000000000046400000000
+  00000000C8C2030000000000
+  0000 
+ DMR PDU Payload [C8][C2][03][00][00][00][00][00][00][00]
+Sync: no sync
+
+End of discriminator.wav
+
+Total audio errors: 0
+Total header errors: 0
+Total irrecoverable header errors: 0
+Exiting.

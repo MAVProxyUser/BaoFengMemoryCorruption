@@ -1,0 +1,469 @@
+
+gps-resident.elf:     file format elf32-csky-little
+
+
+Disassembly of section .text:
+
+00056000 <job>:
+   56000:	14d3      	push      	r4-r6, r15
+   56002:	ea032680 	movi      	r3, 9856
+   56006:	3bb2      	bseti      	r3, 18
+   56008:	93b4      	ld.w      	r5, (r3, 0x50)
+   5600a:	026f      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   5600c:	9367      	ld.w      	r3, (r3, 0x1c)
+   5600e:	e9230011 	bnez      	r3, 0x56030	// 56030 <job+0x30>
+   56012:	ea231404 	movih      	r3, 5124
+   56016:	9341      	ld.w      	r2, (r3, 0x4)
+   56018:	e4622005 	andi      	r3, r2, 5
+   5601c:	3b45      	cmpnei      	r3, 5
+   5601e:	0c03      	bf      	0x56024	// 56024 <job+0x24>
+   56020:	0214      	lrw      	r0, 0x301d884	// 562cc <gps_init+0x40>
+   56022:	7bc1      	jsr      	r0
+   56024:	0274      	lrw      	r3, 0x30116cc	// 562d0 <gps_init+0x44>
+   56026:	3001      	movi      	r0, 1
+   56028:	7bcd      	jsr      	r3
+   5602a:	0277      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   5602c:	3201      	movi      	r2, 1
+   5602e:	b347      	st.w      	r2, (r3, 0x1c)
+   56030:	0299      	lrw      	r4, 0x18007000	// 562c8 <gps_init+0x3c>
+   56032:	9468      	ld.w      	r3, (r4, 0x20)
+   56034:	3b44      	cmpnei      	r3, 4
+   56036:	080c      	bt      	0x5604e	// 5604e <job+0x4e>
+   56038:	0278      	lrw      	r3, 0x3023340	// 562d4 <gps_init+0x48>
+   5603a:	7bcd      	jsr      	r3
+   5603c:	3101      	movi      	r1, 1
+   5603e:	3007      	movi      	r0, 7
+   56040:	0279      	lrw      	r3, 0x3058098	// 562d8 <gps_init+0x4c>
+   56042:	7bcd      	jsr      	r3
+   56044:	0279      	lrw      	r3, 0x305b9cc	// 562dc <gps_init+0x50>
+   56046:	7bcd      	jsr      	r3
+   56048:	3300      	movi      	r3, 0
+   5604a:	b468      	st.w      	r3, (r4, 0x20)
+   5604c:	1493      	pop      	r4-r6, r15
+   5604e:	9408      	ld.w      	r0, (r4, 0x20)
+   56050:	3841      	cmpnei      	r0, 1
+   56052:	0bfd      	bt      	0x5604c	// 5604c <job+0x4c>
+   56054:	ea03f1c0 	movi      	r3, 61888
+   56058:	c4434903 	rotli      	r3, r3, 2
+   5605c:	935e      	ld.w      	r2, (r3, 0x78)
+   5605e:	e922fff7 	bnez      	r2, 0x5604c	// 5604c <job+0x4c>
+   56062:	93df      	ld.w      	r6, (r3, 0x7c)
+   56064:	e926fff4 	bnez      	r6, 0x5604c	// 5604c <job+0x4c>
+   56068:	0341      	lrw      	r2, 0x1800702c	// 562e0 <gps_init+0x54>
+   5606a:	6c5b      	mov      	r1, r6
+   5606c:	0361      	lrw      	r3, 0x301df4c	// 562e4 <gps_init+0x58>
+   5606e:	7bcd      	jsr      	r3
+   56070:	e9000007 	bez      	r0, 0x5607e	// 5607e <job+0x7e>
+   56074:	ec600200 	ori      	r3, r0, 512
+   56078:	b46e      	st.w      	r3, (r4, 0x38)
+   5607a:	b4c8      	st.w      	r6, (r4, 0x20)
+   5607c:	07e8      	br      	0x5604c	// 5604c <job+0x4c>
+   5607e:	b40e      	st.w      	r0, (r4, 0x38)
+   56080:	6c83      	mov      	r2, r0
+   56082:	6cc3      	mov      	r3, r0
+   56084:	5c28      	addu      	r1, r4, r2
+   56086:	2200      	addi      	r2, 1
+   56088:	eb4200a0 	cmpnei      	r2, 160
+   5608c:	dc61003c 	st.b      	r3, (r1, 0x3c)
+   56090:	0bfa      	bt      	0x56084	// 56084 <job+0x84>
+   56092:	dc64003c 	st.b      	r3, (r4, 0x3c)
+   56096:	dc64003d 	st.b      	r3, (r4, 0x3d)
+   5609a:	dc64003e 	st.b      	r3, (r4, 0x3e)
+   5609e:	dc64003f 	st.b      	r3, (r4, 0x3f)
+   560a2:	3312      	movi      	r3, 18
+   560a4:	dc640040 	st.b      	r3, (r4, 0x40)
+   560a8:	3227      	movi      	r2, 39
+   560aa:	337e      	movi      	r3, 126
+   560ac:	dc440041 	st.b      	r2, (r4, 0x41)
+   560b0:	dc640042 	st.b      	r3, (r4, 0x42)
+   560b4:	dc440043 	st.b      	r2, (r4, 0x43)
+   560b8:	dc640044 	st.b      	r3, (r4, 0x44)
+   560bc:	ea03e318 	movi      	r3, 58136
+   560c0:	c4434903 	rotli      	r3, r3, 2
+   560c4:	836c      	ld.b      	r3, (r3, 0xc)
+   560c6:	74cc      	zextb      	r3, r3
+   560c8:	b466      	st.w      	r3, (r4, 0x18)
+   560ca:	9446      	ld.w      	r2, (r4, 0x18)
+   560cc:	e4622040 	andi      	r3, r2, 64
+   560d0:	e92300d2 	bnez      	r3, 0x56274	// 56274 <job+0x274>
+   560d4:	ea8c0085 	lrw      	r12, 0x564cc	// 562e8 <gps_init+0x5c>
+   560d8:	ea8d007c 	lrw      	r13, 0x18007000	// 562c8 <gps_init+0x3c>
+   560dc:	c40c0021 	addu      	r1, r12, r0
+   560e0:	e4400008 	addi      	r2, r0, 9
+   560e4:	8160      	ld.b      	r3, (r1, 0x0)
+   560e6:	74cc      	zextb      	r3, r3
+   560e8:	e903000b 	bez      	r3, 0x560fe	// 560fe <job+0xfe>
+   560ec:	2000      	addi      	r0, 1
+   560ee:	8160      	ld.b      	r3, (r1, 0x0)
+   560f0:	60b4      	addu      	r2, r13
+   560f2:	eb400078 	cmpnei      	r0, 120
+   560f6:	74cc      	zextb      	r3, r3
+   560f8:	dc62003c 	st.b      	r3, (r2, 0x3c)
+   560fc:	0bf0      	bt      	0x560dc	// 560dc <job+0xdc>
+   560fe:	1373      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   56100:	9326      	ld.w      	r1, (r3, 0x18)
+   56102:	e4412040 	andi      	r2, r1, 64
+   56106:	e9020005 	bez      	r2, 0x56110	// 56110 <job+0x110>
+   5610a:	9344      	ld.w      	r2, (r3, 0x10)
+   5610c:	2200      	addi      	r2, 1
+   5610e:	b344      	st.w      	r2, (r3, 0x10)
+   56110:	2008      	addi      	r0, 9
+   56112:	320a      	movi      	r2, 10
+   56114:	3100      	movi      	r1, 0
+   56116:	ea8d006d 	lrw      	r13, 0x18007000	// 562c8 <gps_init+0x3c>
+   5611a:	e5800003 	addi      	r12, r0, 4
+   5611e:	c44c8023 	divu      	r3, r12, r2
+   56122:	7cc8      	mult      	r3, r2
+   56124:	c46c0083 	subu      	r3, r12, r3
+   56128:	e92300a9 	bnez      	r3, 0x5627a	// 5627a <job+0x27a>
+   5612c:	6c8f      	mov      	r2, r3
+   5612e:	6f4f      	mov      	r13, r3
+   56130:	138f      	lrw      	r4, 0x4c11db7	// 562ec <gps_init+0x60>
+   56132:	e42d4001 	xori      	r1, r13, 1
+   56136:	ea8f006f 	lrw      	r15, 0x1800703c	// 562f0 <gps_init+0x64>
+   5613a:	607c      	addu      	r1, r15
+   5613c:	8120      	ld.b      	r1, (r1, 0x0)
+   5613e:	4138      	lsli      	r1, r1, 24
+   56140:	6c85      	xor      	r2, r1
+   56142:	3108      	movi      	r1, 8
+   56144:	5ac8      	addu      	r6, r2, r2
+   56146:	e9a200a0 	bhsz      	r2, 0x56286	// 56286 <job+0x286>
+   5614a:	6c93      	mov      	r2, r4
+   5614c:	2900      	subi      	r1, 1
+   5614e:	6c99      	xor      	r2, r6
+   56150:	e921fffa 	bnez      	r1, 0x56144	// 56144 <job+0x144>
+   56154:	e5ad0000 	addi      	r13, r13, 1
+   56158:	6742      	cmpne      	r0, r13
+   5615a:	0bec      	bt      	0x56132	// 56132 <job+0x132>
+   5615c:	127b      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   5615e:	c403002d 	addu      	r13, r3, r0
+   56162:	7508      	zextb      	r4, r2
+   56164:	dc8d003c 	st.b      	r4, (r13, 0x3c)
+   56168:	e5a00000 	addi      	r13, r0, 1
+   5616c:	634c      	addu      	r13, r3
+   5616e:	c50255e4 	zext      	r4, r2, 15, 8
+   56172:	dc8d003c 	st.b      	r4, (r13, 0x3c)
+   56176:	e5a00001 	addi      	r13, r0, 2
+   5617a:	2002      	addi      	r0, 3
+   5617c:	634c      	addu      	r13, r3
+   5617e:	600c      	addu      	r0, r3
+   56180:	c60256e4 	zext      	r4, r2, 23, 16
+   56184:	4a58      	lsri      	r2, r2, 24
+   56186:	dc8d003c 	st.b      	r4, (r13, 0x3c)
+   5618a:	dc40003c 	st.b      	r2, (r0, 0x3c)
+   5618e:	320a      	movi      	r2, 10
+   56190:	c44c802c 	divu      	r12, r12, r2
+   56194:	dd83200a 	st.w      	r12, (r3, 0x28)
+   56198:	6c87      	mov      	r2, r1
+   5619a:	6f07      	mov      	r12, r1
+   5619c:	5b08      	addu      	r0, r3, r2
+   5619e:	2200      	addi      	r2, 1
+   561a0:	3a4c      	cmpnei      	r2, 12
+   561a2:	dd8000dc 	st.b      	r12, (r0, 0xdc)
+   561a6:	0bfb      	bt      	0x5619c	// 5619c <job+0x19c>
+   561a8:	3243      	movi      	r2, 67
+   561aa:	dc4300dc 	st.b      	r2, (r3, 0xdc)
+   561ae:	3230      	movi      	r2, 48
+   561b0:	dc4300dd 	st.b      	r2, (r3, 0xdd)
+   561b4:	9342      	ld.w      	r2, (r3, 0x8)
+   561b6:	c60256e2 	zext      	r2, r2, 23, 16
+   561ba:	dc4300de 	st.b      	r2, (r3, 0xde)
+   561be:	934c      	ld.w      	r2, (r3, 0x30)
+   561c0:	c60256e2 	zext      	r2, r2, 23, 16
+   561c4:	dc4300e1 	st.b      	r2, (r3, 0xe1)
+   561c8:	9342      	ld.w      	r2, (r3, 0x8)
+   561ca:	c50255e2 	zext      	r2, r2, 15, 8
+   561ce:	dc4300df 	st.b      	r2, (r3, 0xdf)
+   561d2:	934c      	ld.w      	r2, (r3, 0x30)
+   561d4:	c50255e2 	zext      	r2, r2, 15, 8
+   561d8:	dc4300e2 	st.b      	r2, (r3, 0xe2)
+   561dc:	9342      	ld.w      	r2, (r3, 0x8)
+   561de:	7488      	zextb      	r2, r2
+   561e0:	dc4300e0 	st.b      	r2, (r3, 0xe0)
+   561e4:	934c      	ld.w      	r2, (r3, 0x30)
+   561e6:	7488      	zextb      	r2, r2
+   561e8:	dc4300e3 	st.b      	r2, (r3, 0xe3)
+   561ec:	3000      	movi      	r0, 0
+   561ee:	934a      	ld.w      	r2, (r3, 0x28)
+   561f0:	287f      	subi      	r0, 128
+   561f2:	6c80      	or      	r2, r0
+   561f4:	7488      	zextb      	r2, r2
+   561f6:	dc4300e4 	st.b      	r2, (r3, 0xe4)
+   561fa:	9343      	ld.w      	r2, (r3, 0xc)
+   561fc:	4244      	lsli      	r2, r2, 4
+   561fe:	e4022070 	andi      	r0, r2, 112
+   56202:	dc0300e5 	st.b      	r0, (r3, 0xe5)
+   56206:	115c      	lrw      	r2, 0x180070dc	// 562f4 <gps_init+0x68>
+   56208:	ea0d1021 	movi      	r13, 4129
+   5620c:	ea8c003b 	lrw      	r12, 0x180070e6	// 562f8 <gps_init+0x6c>
+   56210:	8260      	ld.b      	r3, (r2, 0x0)
+   56212:	74cc      	zextb      	r3, r3
+   56214:	4368      	lsli      	r3, r3, 8
+   56216:	2200      	addi      	r2, 1
+   56218:	6c4d      	xor      	r1, r3
+   5621a:	3608      	movi      	r6, 8
+   5621c:	3380      	movi      	r3, 128
+   5621e:	4368      	lsli      	r3, r3, 8
+   56220:	68c4      	and      	r3, r1
+   56222:	5904      	addu      	r0, r1, r1
+   56224:	e9030003 	bez      	r3, 0x5622a	// 5622a <job+0x22a>
+   56228:	6cf7      	mov      	r3, r13
+   5622a:	6cc1      	xor      	r3, r0
+   5622c:	2e00      	subi      	r6, 1
+   5622e:	c40355e1 	zexth      	r1, r3
+   56232:	e926fff5 	bnez      	r6, 0x5621c	// 5621c <job+0x21c>
+   56236:	670a      	cmpne      	r2, r12
+   56238:	0bec      	bt      	0x56210	// 56210 <job+0x210>
+   5623a:	ea033333 	movi      	r3, 13107
+   5623e:	1183      	lrw      	r4, 0x18007000	// 562c8 <gps_init+0x3c>
+   56240:	6cc5      	xor      	r3, r1
+   56242:	4b48      	lsri      	r2, r3, 8
+   56244:	74cc      	zextb      	r3, r3
+   56246:	dc4400e6 	st.b      	r2, (r4, 0xe6)
+   5624a:	dc6400e7 	st.b      	r3, (r4, 0xe7)
+   5624e:	9463      	ld.w      	r3, (r4, 0xc)
+   56250:	2300      	addi      	r3, 1
+   56252:	b463      	st.w      	r3, (r4, 0xc)
+   56254:	ea03b50c 	movi      	r3, 46348
+   56258:	3bb1      	bseti      	r3, 17
+   5625a:	7bcd      	jsr      	r3
+   5625c:	1168      	lrw      	r3, 0x3023a0c	// 562fc <gps_init+0x70>
+   5625e:	7bcd      	jsr      	r3
+   56260:	1168      	lrw      	r3, 0x300d0a4	// 56300 <gps_init+0x74>
+   56262:	3008      	movi      	r0, 8
+   56264:	7bcd      	jsr      	r3
+   56266:	e4a507cf 	addi      	r5, r5, 2000
+   5626a:	3302      	movi      	r3, 2
+   5626c:	b4c9      	st.w      	r6, (r4, 0x24)
+   5626e:	b468      	st.w      	r3, (r4, 0x20)
+   56270:	b4ad      	st.w      	r5, (r4, 0x34)
+   56272:	06ed      	br      	0x5604c	// 5604c <job+0x4c>
+   56274:	ea8c0024 	lrw      	r12, 0x38c79	// 56304 <gps_init+0x78>
+   56278:	0730      	br      	0x560d8	// 560d8 <job+0xd8>
+   5627a:	c40d0023 	addu      	r3, r13, r0
+   5627e:	2000      	addi      	r0, 1
+   56280:	dc23003c 	st.b      	r1, (r3, 0x3c)
+   56284:	074b      	br      	0x5611a	// 5611a <job+0x11a>
+   56286:	6c8f      	mov      	r2, r3
+   56288:	0762      	br      	0x5614c	// 5614c <job+0x14c>
+	...
+
+0005628c <gps_init>:
+   5628c:	106f      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   5628e:	3100      	movi      	r1, 0
+   56290:	105e      	lrw      	r2, 0x180070e8	// 56308 <gps_init+0x7c>
+   56292:	b320      	st.w      	r1, (r3, 0x0)
+   56294:	2303      	addi      	r3, 4
+   56296:	648e      	cmpne      	r3, r2
+   56298:	0bfd      	bt      	0x56292	// 56292 <gps_init+0x6>
+   5629a:	106c      	lrw      	r3, 0x18007000	// 562c8 <gps_init+0x3c>
+   5629c:	105c      	lrw      	r2, 0x31535047	// 5630c <gps_init+0x80>
+   5629e:	b340      	st.w      	r2, (r3, 0x0)
+   562a0:	ea02f0a0 	movi      	r2, 61600
+   562a4:	c4424902 	rotli      	r2, r2, 2
+   562a8:	9243      	ld.w      	r2, (r2, 0xc)
+   562aa:	b342      	st.w      	r2, (r3, 0x8)
+   562ac:	ea02cf20 	movi      	r2, 53024
+   562b0:	c4424902 	rotli      	r2, r2, 2
+   562b4:	9254      	ld.w      	r2, (r2, 0x50)
+   562b6:	b34c      	st.w      	r2, (r3, 0x30)
+   562b8:	ea022680 	movi      	r2, 9856
+   562bc:	3ab2      	bseti      	r2, 18
+   562be:	9254      	ld.w      	r2, (r2, 0x50)
+   562c0:	e442012b 	addi      	r2, r2, 300
+   562c4:	b341      	st.w      	r2, (r3, 0x4)
+   562c6:	783c      	rts
+   562c8:	18007000 	.long	0x18007000
+   562cc:	0301d884 	.long	0x0301d884
+   562d0:	030116cc 	.long	0x030116cc
+   562d4:	03023340 	.long	0x03023340
+   562d8:	03058098 	.long	0x03058098
+   562dc:	0305b9cc 	.long	0x0305b9cc
+   562e0:	1800702c 	.long	0x1800702c
+   562e4:	0301df4c 	.long	0x0301df4c
+   562e8:	000564cc 	.long	0x000564cc
+   562ec:	04c11db7 	.long	0x04c11db7
+   562f0:	1800703c 	.long	0x1800703c
+   562f4:	180070dc 	.long	0x180070dc
+   562f8:	180070e6 	.long	0x180070e6
+   562fc:	03023a0c 	.long	0x03023a0c
+   56300:	0300d0a4 	.long	0x0300d0a4
+   56304:	00038c79 	.long	0x00038c79
+   56308:	180070e8 	.long	0x180070e8
+   5630c:	31535047 	.long	0x31535047
+
+00056310 <gps_poll>:
+   56310:	ea032680 	movi      	r3, 9856
+   56314:	3bb2      	bseti      	r3, 18
+   56316:	1347      	lrw      	r2, 0x18007000	// 564b0 <gps_poll+0x1a0>
+   56318:	9374      	ld.w      	r3, (r3, 0x50)
+   5631a:	ea00f860 	movi      	r0, 63584
+   5631e:	c4404900 	rotli      	r0, r0, 2
+   56322:	b265      	st.w      	r3, (r2, 0x14)
+   56324:	9037      	ld.w      	r1, (r0, 0x5c)
+   56326:	ea8c0064 	lrw      	r12, 0xdbead4	// 564b4 <gps_poll+0x1a4>
+   5632a:	6706      	cmpne      	r1, r12
+   5632c:	08c1      	bt      	0x564ae	// 564ae <gps_poll+0x19e>
+   5632e:	9018      	ld.w      	r0, (r0, 0x60)
+   56330:	6442      	cmpne      	r0, r1
+   56332:	08be      	bt      	0x564ae	// 564ae <gps_poll+0x19e>
+   56334:	14d3      	push      	r4-r6, r15
+   56336:	9228      	ld.w      	r1, (r2, 0x20)
+   56338:	e9210015 	bnez      	r1, 0x56362	// 56362 <gps_poll+0x52>
+   5633c:	9221      	ld.w      	r1, (r2, 0x4)
+   5633e:	5b25      	subu      	r1, r3, r1
+   56340:	e9810011 	blz      	r1, 0x56362	// 56362 <gps_poll+0x52>
+   56344:	ea01f1c0 	movi      	r1, 61888
+   56348:	c4414901 	rotli      	r1, r1, 2
+   5634c:	911e      	ld.w      	r0, (r1, 0x78)
+   5634e:	e920000a 	bnez      	r0, 0x56362	// 56362 <gps_poll+0x52>
+   56352:	913f      	ld.w      	r1, (r1, 0x7c)
+   56354:	e9210007 	bnez      	r1, 0x56362	// 56362 <gps_poll+0x52>
+   56358:	e42305db 	addi      	r1, r3, 1500
+   5635c:	b221      	st.w      	r1, (r2, 0x4)
+   5635e:	3101      	movi      	r1, 1
+   56360:	b228      	st.w      	r1, (r2, 0x20)
+   56362:	1294      	lrw      	r4, 0x18007000	// 564b0 <gps_poll+0x1a0>
+   56364:	9448      	ld.w      	r2, (r4, 0x20)
+   56366:	3a42      	cmpnei      	r2, 2
+   56368:	087a      	bt      	0x5645c	// 5645c <gps_poll+0x14c>
+   5636a:	9449      	ld.w      	r2, (r4, 0x24)
+   5636c:	946a      	ld.w      	r3, (r4, 0x28)
+   5636e:	2343      	addi      	r3, 68
+   56370:	64c8      	cmphs      	r2, r3
+   56372:	0c04      	bf      	0x5637a	// 5637a <gps_poll+0x6a>
+   56374:	3303      	movi      	r3, 3
+   56376:	b468      	st.w      	r3, (r4, 0x20)
+   56378:	1493      	pop      	r4-r6, r15
+   5637a:	ea200001 	movih      	r0, 1
+   5637e:	e400018b 	addi      	r0, r0, 396
+   56382:	7bc1      	jsr      	r0
+   56384:	6d43      	mov      	r5, r0
+   56386:	120d      	lrw      	r0, 0x3029410	// 564b8 <gps_poll+0x1a8>
+   56388:	7bc1      	jsr      	r0
+   5638a:	e9000062 	bez      	r0, 0x5644e	// 5644e <gps_poll+0x13e>
+   5638e:	9469      	ld.w      	r3, (r4, 0x24)
+   56390:	323f      	movi      	r2, 63
+   56392:	64c8      	cmphs      	r2, r3
+   56394:	e423103f 	subi      	r1, r3, 64
+   56398:	083f      	bt      	0x56416	// 56416 <gps_poll+0x106>
+   5639a:	2b43      	subi      	r3, 68
+   5639c:	3203      	movi      	r2, 3
+   5639e:	6448      	cmphs      	r2, r1
+   563a0:	0842      	bt      	0x56424	// 56424 <gps_poll+0x114>
+   563a2:	3207      	movi      	r2, 7
+   563a4:	ea0c000a 	movi      	r12, 10
+   563a8:	a043      	st.b      	r2, (r0, 0x3)
+   563aa:	7f0c      	mult      	r12, r3
+   563ac:	1244      	lrw      	r2, 0x1800703c	// 564bc <gps_poll+0x1ac>
+   563ae:	6308      	addu      	r12, r2
+   563b0:	3200      	movi      	r2, 0
+   563b2:	6c4b      	mov      	r1, r2
+   563b4:	ea0f0056 	movi      	r15, 86
+   563b8:	eb01004f 	cmphsi      	r1, 80
+   563bc:	082f      	bt      	0x5641a	// 5641a <gps_poll+0x10a>
+   563be:	c461484d 	lsri      	r13, r1, 3
+   563c2:	6370      	addu      	r13, r12
+   563c4:	c4212486 	nor      	r6, r1, r1
+   563c8:	d9ad0000 	ld.b      	r13, (r13, 0x0)
+   563cc:	7774      	zextb      	r13, r13
+   563ce:	e4862007 	andi      	r4, r6, 7
+   563d2:	7352      	asr      	r13, r4
+   563d4:	e48d2001 	andi      	r4, r13, 1
+   563d8:	c502484d 	lsri      	r13, r2, 8
+   563dc:	6536      	cmpne      	r13, r4
+   563de:	5ac8      	addu      	r6, r2, r2
+   563e0:	e44621ff 	andi      	r2, r6, 511
+   563e4:	0c03      	bf      	0x563ea	// 563ea <gps_poll+0xda>
+   563e6:	e4424059 	xori      	r2, r2, 89
+   563ea:	2100      	addi      	r1, 1
+   563ec:	eb410057 	cmpnei      	r1, 87
+   563f0:	0be4      	bt      	0x563b8	// 563b8 <gps_poll+0xa8>
+   563f2:	e422410f 	xori      	r1, r2, 271
+   563f6:	4948      	lsri      	r2, r1, 8
+   563f8:	60cc      	addu      	r3, r3
+   563fa:	6cc8      	or      	r3, r2
+   563fc:	a065      	st.b      	r3, (r0, 0x5)
+   563fe:	a026      	st.b      	r1, (r0, 0x6)
+   56400:	585a      	addi      	r2, r0, 7
+   56402:	3300      	movi      	r3, 0
+   56404:	c46c0021 	addu      	r1, r12, r3
+   56408:	2300      	addi      	r3, 1
+   5640a:	3b4a      	cmpnei      	r3, 10
+   5640c:	8120      	ld.b      	r1, (r1, 0x0)
+   5640e:	a220      	st.b      	r1, (r2, 0x0)
+   56410:	2200      	addi      	r2, 1
+   56412:	0bf9      	bt      	0x56404	// 56404 <gps_poll+0xf4>
+   56414:	0417      	br      	0x56442	// 56442 <gps_poll+0x132>
+   56416:	3300      	movi      	r3, 0
+   56418:	07c2      	br      	0x5639c	// 5639c <gps_poll+0x8c>
+   5641a:	c42f008d 	subu      	r13, r15, r1
+   5641e:	c5a3404d 	lsr      	r13, r3, r13
+   56422:	07d9      	br      	0x563d4	// 563d4 <gps_poll+0xc4>
+   56424:	3306      	movi      	r3, 6
+   56426:	a063      	st.b      	r3, (r0, 0x3)
+   56428:	5852      	addi      	r2, r0, 5
+   5642a:	3300      	movi      	r3, 0
+   5642c:	ea8c0021 	lrw      	r12, 0x18007000	// 564b0 <gps_poll+0x1a0>
+   56430:	c46c0021 	addu      	r1, r12, r3
+   56434:	2300      	addi      	r3, 1
+   56436:	3b4c      	cmpnei      	r3, 12
+   56438:	d82100dc 	ld.b      	r1, (r1, 0xdc)
+   5643c:	a220      	st.b      	r1, (r2, 0x0)
+   5643e:	2200      	addi      	r2, 1
+   56440:	0bf8      	bt      	0x56430	// 56430 <gps_poll+0x120>
+   56442:	1160      	lrw      	r3, 0x3029474	// 564c0 <gps_poll+0x1b0>
+   56444:	7bcd      	jsr      	r3
+   56446:	105b      	lrw      	r2, 0x18007000	// 564b0 <gps_poll+0x1a0>
+   56448:	9269      	ld.w      	r3, (r2, 0x24)
+   5644a:	2300      	addi      	r3, 1
+   5644c:	b269      	st.w      	r3, (r2, 0x24)
+   5644e:	6c17      	mov      	r0, r5
+   56450:	ea230001 	movih      	r3, 1
+   56454:	e463019b 	addi      	r3, r3, 412
+   56458:	7bcd      	jsr      	r3
+   5645a:	078f      	br      	0x56378	// 56378 <gps_poll+0x68>
+   5645c:	9448      	ld.w      	r2, (r4, 0x20)
+   5645e:	3a43      	cmpnei      	r2, 3
+   56460:	0810      	bt      	0x56480	// 56480 <gps_poll+0x170>
+   56462:	ea02f1c0 	movi      	r2, 61888
+   56466:	c4424902 	rotli      	r2, r2, 2
+   5646a:	923e      	ld.w      	r1, (r2, 0x78)
+   5646c:	e921000a 	bnez      	r1, 0x56480	// 56480 <gps_poll+0x170>
+   56470:	925f      	ld.w      	r2, (r2, 0x7c)
+   56472:	e9220007 	bnez      	r2, 0x56480	// 56480 <gps_poll+0x170>
+   56476:	3204      	movi      	r2, 4
+   56478:	b448      	st.w      	r2, (r4, 0x20)
+   5647a:	e4430031 	addi      	r2, r3, 50
+   5647e:	b44d      	st.w      	r2, (r4, 0x34)
+   56480:	104c      	lrw      	r2, 0x18007000	// 564b0 <gps_poll+0x1a0>
+   56482:	9228      	ld.w      	r1, (r2, 0x20)
+   56484:	3941      	cmpnei      	r1, 1
+   56486:	0c08      	bf      	0x56496	// 56496 <gps_poll+0x186>
+   56488:	9228      	ld.w      	r1, (r2, 0x20)
+   5648a:	3944      	cmpnei      	r1, 4
+   5648c:	0b76      	bt      	0x56378	// 56378 <gps_poll+0x68>
+   5648e:	924d      	ld.w      	r2, (r2, 0x34)
+   56490:	60ca      	subu      	r3, r2
+   56492:	e983ff73 	blz      	r3, 0x56378	// 56378 <gps_poll+0x68>
+   56496:	ea03f8e0 	movi      	r3, 63712
+   5649a:	c4434903 	rotli      	r3, r3, 2
+   5649e:	935e      	ld.w      	r2, (r3, 0x78)
+   564a0:	e922ff6c 	bnez      	r2, 0x56378	// 56378 <gps_poll+0x68>
+   564a4:	1048      	lrw      	r2, 0x56000	// 564c4 <gps_poll+0x1b4>
+   564a6:	3004      	movi      	r0, 4
+   564a8:	b35e      	st.w      	r2, (r3, 0x78)
+   564aa:	1068      	lrw      	r3, 0x30555a0	// 564c8 <gps_poll+0x1b8>
+   564ac:	07d6      	br      	0x56458	// 56458 <gps_poll+0x148>
+   564ae:	783c      	rts
+   564b0:	18007000 	.long	0x18007000
+   564b4:	00dbead4 	.long	0x00dbead4
+   564b8:	03029410 	.long	0x03029410
+   564bc:	1800703c 	.long	0x1800703c
+   564c0:	03029474 	.long	0x03029474
+   564c4:	00056000 	.long	0x00056000
+   564c8:	030555a0 	.long	0x030555a0
+
+000564cc <nofix.0>:
+   564cc:	54504724 302c5458 31302c31 2c32302c     $GPTXT,01,01,02,
+   564dc:	46204f4e 332a5849 000a0d42              NO FIX*3B...

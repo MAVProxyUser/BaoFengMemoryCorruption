@@ -1,0 +1,14 @@
+{
+  "firmware": "Pristine stock .032 (owner-provided current target)",
+  "initial_state": "Owner reported radio ready for RX-to-LED test",
+  "delivery": "One RF replay of previously stock-verified common idle/CPS resident",
+  "iq_sha256": "831aa64dc979e5ae0b965e89297a8d61de7d175430b9d751b37151f8c6008db2",
+  "transmitter_returncode": 0,
+  "serial_commands_sent": false,
+  "debugger_writes": false,
+  "expected_led_half_period_ticks": 128,
+  "owner_visual_confirmation": "Yes, red and green keep alternating",
+  "passed": true,
+  "evidence_limit": "Owner-confirmed physical LEDs; no camera recording or measured infinite duration.",
+  "confirmed_date": "2026-12-07"
+}

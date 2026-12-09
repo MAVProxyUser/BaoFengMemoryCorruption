@@ -1,0 +1,28 @@
+{
+  "resident": 352256,
+  "resident_bytes": 1256,
+  "resident_fnv": 3762627776,
+  "resident_sha256": "01ce10265200829d0553431863496e8a14b2d481a409976e587ea4744d99cdc4",
+  "state": 402681856,
+  "staging": 402677760,
+  "period_ticks": 1500,
+  "period_seconds": 15,
+  "gps_state": 232556,
+  "validated_rmc": 232569,
+  "source_id_location": 246412,
+  "reply_destination": "request source ID",
+  "channel": 7,
+  "frequency_hz": 144125000,
+  "symbols": {
+    "job": 352256,
+    "gps_init": 352908,
+    "gps_poll": 353040,
+    "nofix.0": 353484,
+    "__image_end": 353512
+  },
+  "messages": [
+    "load-00",
+    "load-01",
+    "activate"
+  ]
+}

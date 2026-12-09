@@ -1,0 +1,30 @@
+{
+  "boundary": "read-only physical DBG2 and independent HackRF/DSD-FME decode",
+  "requester_application_sha256": "281810a5404083c12e1c948856f21e0c050f6655503dc68e32a67c0ed68a8594",
+  "target_application_sha256": "350258f00528def94c599299af6f02f8511cef8a5ce7821aef132e25c4d969f7",
+  "requester_observations": [
+    {
+      "queued": 2718,
+      "headers": 3,
+      "blocks": 1,
+      "status_messages": 0,
+      "replies": 0,
+      "no_fix_messages": 0,
+      "error": 0,
+      "rx_restores": 3
+    },
+    {
+      "queued": 1812,
+      "headers": 1,
+      "blocks": 0,
+      "status_messages": 0,
+      "replies": 0,
+      "no_fix_messages": 0,
+      "error": 0,
+      "rx_restores": 2
+    }
+  ],
+  "independent_valid_no_fix_messages": 2,
+  "physical_end_to_end_verified": false,
+  "debugger_payload_writes": false
+}

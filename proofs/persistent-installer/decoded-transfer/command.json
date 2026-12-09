@@ -1,0 +1,16 @@
+[
+  "docker",
+  "run",
+  "--rm",
+  "-v",
+  "proofs/persistent-installer/decoded-transfer:/work",
+  "-w",
+  "/work",
+  "baofeng-dsd-fme:cb579258",
+  "-fs",
+  "-Z",
+  "-i",
+  "discriminator.wav",
+  "-o",
+  "null"
+]

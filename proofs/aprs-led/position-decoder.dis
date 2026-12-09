@@ -1,0 +1,42 @@
+
+local_evidence/aprs-revisit/stock.elf:     file format elf32-csky-little
+
+
+Disassembly of section .text:
+
+0305ca5c <__bss_start-0x1cfa35a4>:
+ 305ca5c:	14d4      	push      	r4-r7, r15
+ 305ca5e:	6d07      	mov      	r4, r1
+ 305ca60:	a300      	st.b      	r0, (r3, 0x0)
+ 305ca62:	4848      	lsri      	r2, r0, 8
+ 305ca64:	a341      	st.b      	r2, (r3, 0x1)
+ 305ca66:	4810      	lsri      	r0, r0, 16
+ 305ca68:	a302      	st.b      	r0, (r3, 0x2)
+ 305ca6a:	5baa      	addi      	r5, r3, 3
+ 305ca6c:	3200      	movi      	r2, 0
+ 305ca6e:	a540      	st.b      	r2, (r5, 0x0)
+ 305ca70:	a344      	st.b      	r2, (r3, 0x4)
+ 305ca72:	8160      	ld.b      	r3, (r1, 0x0)
+ 305ca74:	eb430027 	cmpnei      	r3, 39
+ 305ca78:	0816      	bt      	0x305caa4	// 305caa4 <__bss_start-0x1cfa355c>
+ 305ca7a:	8161      	ld.b      	r3, (r1, 0x1)
+ 305ca7c:	eb43007e 	cmpnei      	r3, 126
+ 305ca80:	0812      	bt      	0x305caa4	// 305caa4 <__bss_start-0x1cfa355c>
+ 305ca82:	59ee      	addi      	r7, r1, 4
+ 305ca84:	6c1f      	mov      	r0, r7
+ 305ca86:	3101      	movi      	r1, 1
+ 305ca88:	e3fda496 	bsr      	0x30113b4	// 30113b4 <__bss_start-0x1cfeec4c>
+ 305ca8c:	7581      	zexth      	r6, r0
+ 305ca8e:	6c1f      	mov      	r0, r7
+ 305ca90:	310a      	movi      	r1, 10
+ 305ca92:	e3fda491 	bsr      	0x30113b4	// 30113b4 <__bss_start-0x1cfeec4c>
+ 305ca96:	75c1      	zexth      	r7, r0
+ 305ca98:	5e2e      	addi      	r1, r6, 4
+ 305ca9a:	6c17      	mov      	r0, r5
+ 305ca9c:	5c24      	addu      	r1, r4, r1
+ 305ca9e:	5f59      	subu      	r2, r7, r6
+ 305caa0:	e27e744c 	bsr      	0x2b338	// 2b338 <__bss_start-0x1ffd4cc8>
+ 305caa4:	2703      	addi      	r7, 4
+ 305caa6:	5fd9      	subu      	r6, r7, r6
+ 305caa8:	7419      	zexth      	r0, r6
+ 305caaa:	1494      	pop      	r4-r7, r15

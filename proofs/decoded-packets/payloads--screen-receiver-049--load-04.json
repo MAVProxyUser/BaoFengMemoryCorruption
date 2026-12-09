@@ -1,0 +1,1427 @@
+{
+  "schema": "dm32-packet-inspect/1",
+  "plan": "payloads/screen-receiver-049/load-04/plan.json",
+  "frame_bytes_sha256": "19d97fdb65106f6cc2d9b5c94a1146f37591e58de2c66e156d8fd0316232dfc2",
+  "color_code": 1,
+  "warmup_records": 64,
+  "warmup_crc9_ok": true,
+  "target": "0x000426c4",
+  "staged_address": "0x0003c2c8",
+  "staged_length": 604,
+  "machine_code": {
+    "regions": [
+      {
+        "name": "bitmap chunk loader",
+        "run_address": 246472,
+        "message_offset": 18,
+        "length": 92,
+        "sha256": "81e773787645e3c3ab7c0e12aa1c384f891d4251427300a74c36f3b3e61d097d",
+        "instructions": [
+          {
+            "address": 246472,
+            "message_offset": 18,
+            "blocks": [
+              1,
+              1
+            ],
+            "bytes": "d014",
+            "assembly": "push r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 246474,
+            "message_offset": 20,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 246478,
+            "message_offset": 24,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "42ecc426",
+            "assembly": "ori r2, r2, 9924",
+            "pseudocode": "r2 = os.idle_hook"
+          },
+          {
+            "address": 246482,
+            "message_offset": 28,
+            "blocks": [
+              2,
+              3
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246486,
+            "message_offset": 32,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246490,
+            "message_offset": 36,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)os.idle_hook = 0x0"
+          },
+          {
+            "address": 246492,
+            "message_offset": 38,
+            "blocks": [
+              3,
+              4
+            ],
+            "bytes": "20ea0018",
+            "assembly": "movih r0, 6144",
+            "pseudocode": "r0 = 0x18000000"
+          },
+          {
+            "address": 246496,
+            "message_offset": 42,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "00ec006a",
+            "assembly": "ori r0, r0, 27136",
+            "pseudocode": "r0 = 0x18006a00"
+          },
+          {
+            "address": 246500,
+            "message_offset": 46,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "21ea0300",
+            "assembly": "movih r1, 3",
+            "pseudocode": "r1 = 0x30000"
+          },
+          {
+            "address": 246504,
+            "message_offset": 50,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "21ec24c3",
+            "assembly": "ori r1, r1, 49956",
+            "pseudocode": "r1 = 0x3c324"
+          },
+          {
+            "address": 246508,
+            "message_offset": 54,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "22ea0000",
+            "assembly": "movih r2, 0",
+            "pseudocode": "r2 = 0x0"
+          },
+          {
+            "address": 246512,
+            "message_offset": 58,
+            "blocks": [
+              5,
+              6
+            ],
+            "bytes": "42ec0002",
+            "assembly": "ori r2, r2, 512",
+            "pseudocode": "r2 = 0x200"
+          },
+          {
+            "address": 246516,
+            "message_offset": 62,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "23ea0200",
+            "assembly": "movih r3, 2",
+            "pseudocode": "r3 = 0x20000"
+          },
+          {
+            "address": 246520,
+            "message_offset": 66,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "63ec38b3",
+            "assembly": "ori r3, r3, 45880",
+            "pseudocode": "r3 = os.memcpy"
+          },
+          {
+            "address": 246524,
+            "message_offset": 70,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call os.memcpy"
+          },
+          {
+            "address": 246526,
+            "message_offset": 72,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246530,
+            "message_offset": 76,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "42ece0c5",
+            "assembly": "ori r2, r2, 50656",
+            "pseudocode": "r2 = dmr.counter"
+          },
+          {
+            "address": 246534,
+            "message_offset": 80,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246538,
+            "message_offset": 84,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246542,
+            "message_offset": 88,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)dmr.counter = 0x0"
+          },
+          {
+            "address": 246544,
+            "message_offset": 90,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246548,
+            "message_offset": 94,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "42ec06c6",
+            "assembly": "ori r2, r2, 50694",
+            "pseudocode": "r2 = 0x3c606"
+          },
+          {
+            "address": 246552,
+            "message_offset": 98,
+            "blocks": [
+              9,
+              10
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246556,
+            "message_offset": 102,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246560,
+            "message_offset": 106,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "60aa",
+            "assembly": "st.h r3, (r2, 0x0)",
+            "pseudocode": "*(u16 *)0x3c606 = 0x0"
+          },
+          {
+            "address": 246562,
+            "message_offset": 108,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "9014",
+            "assembly": "pop r15",
+            "pseudocode": "return to caller"
+          }
+        ]
+      }
+    ],
+    "data_regions": [
+      {
+        "message_offset": 110,
+        "length": 512,
+        "meaning": "grey2 image +0xa00, copied to 0x18006a00"
+      }
+    ],
+    "behavior": [],
+    "note": "Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source."
+  },
+  "messages": [
+    {
+      "wire_index": 64,
+      "hex": "433000007b12d687d340fbe3",
+      "ascii": "C0..{....@..",
+      "group": false,
+      "response_requested": true,
+      "dpf": 3,
+      "sap": 3,
+      "destination": 123,
+      "source": 1234567,
+      "first_try": true,
+      "declared_blocks": 83,
+      "send_seq": 4,
+      "pad_octets": 0,
+      "resynchronize": false,
+      "fragment_seq": 0,
+      "header_crc16": "fbe3",
+      "header_crc_ok": true,
+      "blocks": [
+        {
+          "wire_index": 65,
+          "dbsn": 0,
+          "crc9": "0fd",
+          "crc9_ok": true,
+          "hex": "00fd0000000012277e277e00",
+          "data_hex": "0000000012277e277e00",
+          "ascii": ".....'~'~.",
+          "copy_address": "0x0003c2b6",
+          "copy_length": 10,
+          "counter_after": "0x0000000a",
+          "meaning": "application discriminator / APRS-text prefix"
+        },
+        {
+          "wire_index": 66,
+          "dbsn": 1,
+          "crc9": "03f",
+          "crc9_ok": true,
+          "hex": "023f0000000000000000d014",
+          "data_hex": "0000000000000000d014",
+          "ascii": "..........",
+          "copy_address": "0x0003c2c0",
+          "copy_length": 10,
+          "counter_after": "0x00000014",
+          "meaning": "staged payload +0x0..+0x2; bitmap chunk loader"
+        },
+        {
+          "wire_index": 67,
+          "dbsn": 2,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "041f22ea040042ecc42623ea",
+          "data_hex": "22ea040042ecc42623ea",
+          "ascii": "\"...B..&#.",
+          "copy_address": "0x0003c2ca",
+          "copy_length": 10,
+          "counter_after": "0x0000001e",
+          "meaning": "staged payload +0x2..+0xc; bitmap chunk loader"
+        },
+        {
+          "wire_index": 68,
+          "dbsn": 3,
+          "crc9": "065",
+          "crc9_ok": true,
+          "hex": "0665000063ec000060b220ea",
+          "data_hex": "000063ec000060b220ea",
+          "ascii": "..c...`. .",
+          "copy_address": "0x0003c2d4",
+          "copy_length": 10,
+          "counter_after": "0x00000028",
+          "meaning": "staged payload +0xc..+0x16; bitmap chunk loader"
+        },
+        {
+          "wire_index": 69,
+          "dbsn": 4,
+          "crc9": "178",
+          "crc9_ok": true,
+          "hex": "0978001800ec006a21ea0300",
+          "data_hex": "001800ec006a21ea0300",
+          "ascii": ".....j!...",
+          "copy_address": "0x0003c2de",
+          "copy_length": 10,
+          "counter_after": "0x00000032",
+          "meaning": "staged payload +0x16..+0x20; bitmap chunk loader"
+        },
+        {
+          "wire_index": 70,
+          "dbsn": 5,
+          "crc9": "068",
+          "crc9_ok": true,
+          "hex": "0a6821ec24c322ea000042ec",
+          "data_hex": "21ec24c322ea000042ec",
+          "ascii": "!.$.\"...B.",
+          "copy_address": "0x0003c2e8",
+          "copy_length": 10,
+          "counter_after": "0x0000003c",
+          "meaning": "staged payload +0x20..+0x2a; bitmap chunk loader"
+        },
+        {
+          "wire_index": 71,
+          "dbsn": 6,
+          "crc9": "1a6",
+          "crc9_ok": true,
+          "hex": "0da6000223ea020063ec38b3",
+          "data_hex": "000223ea020063ec38b3",
+          "ascii": "..#...c.8.",
+          "copy_address": "0x0003c2f2",
+          "copy_length": 10,
+          "counter_after": "0x00000046",
+          "meaning": "staged payload +0x2a..+0x34; bitmap chunk loader"
+        },
+        {
+          "wire_index": 72,
+          "dbsn": 7,
+          "crc9": "195",
+          "crc9_ok": true,
+          "hex": "0f95cd7b22ea030042ece0c5",
+          "data_hex": "cd7b22ea030042ece0c5",
+          "ascii": ".{\"...B...",
+          "copy_address": "0x0003c2fc",
+          "copy_length": 10,
+          "counter_after": "0x00000050",
+          "meaning": "staged payload +0x34..+0x3e; bitmap chunk loader"
+        },
+        {
+          "wire_index": 73,
+          "dbsn": 8,
+          "crc9": "026",
+          "crc9_ok": true,
+          "hex": "102623ea000063ec000060b2",
+          "data_hex": "23ea000063ec000060b2",
+          "ascii": "#...c...`.",
+          "copy_address": "0x0003c306",
+          "copy_length": 10,
+          "counter_after": "0x0000005a",
+          "meaning": "staged payload +0x3e..+0x48; bitmap chunk loader"
+        },
+        {
+          "wire_index": 74,
+          "dbsn": 9,
+          "crc9": "0b2",
+          "crc9_ok": true,
+          "hex": "12b222ea030042ec06c623ea",
+          "data_hex": "22ea030042ec06c623ea",
+          "ascii": "\"...B...#.",
+          "copy_address": "0x0003c310",
+          "copy_length": 10,
+          "counter_after": "0x00000064",
+          "meaning": "staged payload +0x48..+0x52; bitmap chunk loader"
+        },
+        {
+          "wire_index": 75,
+          "dbsn": 10,
+          "crc9": "11a",
+          "crc9_ok": true,
+          "hex": "151a000063ec000060aa9014",
+          "data_hex": "000063ec000060aa9014",
+          "ascii": "..c...`...",
+          "copy_address": "0x0003c31a",
+          "copy_length": 10,
+          "counter_after": "0x0000006e",
+          "meaning": "staged payload +0x52..+0x5c; bitmap chunk loader"
+        },
+        {
+          "wire_index": 76,
+          "dbsn": 11,
+          "crc9": "1e0",
+          "crc9_ok": true,
+          "hex": "17e00609a82a00a8eaffffab",
+          "data_hex": "0609a82a00a8eaffffab",
+          "ascii": "...*......",
+          "copy_address": "0x0003c324",
+          "copy_length": 10,
+          "counter_after": "0x00000078",
+          "meaning": "staged payload +0x5c..+0x66; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 77,
+          "dbsn": 12,
+          "crc9": "0bc",
+          "crc9_ok": true,
+          "hex": "18bc1a001814649080aa6a00",
+          "data_hex": "1a001814649080aa6a00",
+          "ascii": "....d...j.",
+          "copy_address": "0x0003c32e",
+          "copy_length": 10,
+          "counter_after": "0x00000082",
+          "meaning": "staged payload +0x66..+0x70; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 78,
+          "dbsn": 13,
+          "crc9": "116",
+          "crc9_ok": true,
+          "hex": "1b16a08181020609a82a00a8",
+          "data_hex": "a08181020609a82a00a8",
+          "ascii": ".......*..",
+          "copy_address": "0x0003c338",
+          "copy_length": 10,
+          "counter_after": "0x0000008c",
+          "meaning": "staged payload +0x70..+0x7a; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 79,
+          "dbsn": 14,
+          "crc9": "08b",
+          "crc9_ok": true,
+          "hex": "1c8beaffffab1a5019186490",
+          "data_hex": "eaffffab1a5019186490",
+          "ascii": ".....P..d.",
+          "copy_address": "0x0003c342",
+          "copy_length": 10,
+          "counter_after": "0x00000096",
+          "meaning": "staged payload +0x7a..+0x84; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 80,
+          "dbsn": 15,
+          "crc9": "17b",
+          "crc9_ok": true,
+          "hex": "1f7b80aaaa06908181020609",
+          "data_hex": "80aaaa06908181020609",
+          "ascii": "..........",
+          "copy_address": "0x0003c34c",
+          "copy_length": 10,
+          "counter_after": "0x000000a0",
+          "meaning": "staged payload +0x84..+0x8e; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 81,
+          "dbsn": 16,
+          "crc9": "1ec",
+          "crc9_ok": true,
+          "hex": "21eca82a50a9eaffffab1aa0",
+          "data_hex": "a82a50a9eaffffab1aa0",
+          "ascii": ".*P.......",
+          "copy_address": "0x0003c356",
+          "copy_length": 10,
+          "counter_after": "0x000000aa",
+          "meaning": "staged payload +0x8e..+0x98; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 82,
+          "dbsn": 17,
+          "crc9": "1b6",
+          "crc9_ok": true,
+          "hex": "23b61a14649080aa6a699040",
+          "data_hex": "1a14649080aa6a699040",
+          "ascii": "..d...ji.@",
+          "copy_address": "0x0003c360",
+          "copy_length": 10,
+          "counter_after": "0x000000b4",
+          "meaning": "staged payload +0x98..+0xa2; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 83,
+          "dbsn": 18,
+          "crc9": "1ba",
+          "crc9_ok": true,
+          "hex": "25ba410206092824a0aae5ff",
+          "data_hex": "410206092824a0aae5ff",
+          "ascii": "A...($....",
+          "copy_address": "0x0003c36a",
+          "copy_length": 10,
+          "counter_after": "0x000000be",
+          "meaning": "staged payload +0xa2..+0xac; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 84,
+          "dbsn": 19,
+          "crc9": "0b4",
+          "crc9_ok": true,
+          "hex": "26b4ff971aa00a00649080aa",
+          "data_hex": "ff971aa00a00649080aa",
+          "ascii": "......d...",
+          "copy_address": "0x0003c374",
+          "copy_length": 10,
+          "counter_after": "0x000000c8",
+          "meaning": "staged payload +0xac..+0xb6; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 85,
+          "dbsn": 20,
+          "crc9": "0a2",
+          "crc9_ok": true,
+          "hex": "28a21a609000400206091824",
+          "data_hex": "1a609000400206091824",
+          "ascii": ".`..@....$",
+          "copy_address": "0x0003c37e",
+          "copy_length": 10,
+          "counter_after": "0x000000d2",
+          "meaning": "staged payload +0xb6..+0xc0; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 86,
+          "dbsn": 21,
+          "crc9": "0d0",
+          "crc9_ok": true,
+          "hex": "2ad0a06ae9ffffa71aa00a00",
+          "data_hex": "a06ae9ffffa71aa00a00",
+          "ascii": ".j........",
+          "copy_address": "0x0003c388",
+          "copy_length": 10,
+          "counter_after": "0x000000dc",
+          "meaning": "staged payload +0xc0..+0xca; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 87,
+          "dbsn": 22,
+          "crc9": "064",
+          "crc9_ok": true,
+          "hex": "2c64609040aa1a6090004002",
+          "data_hex": "609040aa1a6090004002",
+          "ascii": "`.@..`..@.",
+          "copy_address": "0x0003c392",
+          "copy_length": 10,
+          "counter_after": "0x000000e6",
+          "meaning": "staged payload +0xca..+0xd4; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 88,
+          "dbsn": 23,
+          "crc9": "145",
+          "crc9_ok": true,
+          "hex": "2f450609182490aad5ffff6b",
+          "data_hex": "0609182490aad5ffff6b",
+          "ascii": "...$.....k",
+          "copy_address": "0x0003c39c",
+          "copy_length": 10,
+          "counter_after": "0x000000f0",
+          "meaning": "staged payload +0xd4..+0xde; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 89,
+          "dbsn": 24,
+          "crc9": "19a",
+          "crc9_ok": true,
+          "hex": "319a1aa00629609000902a00",
+          "data_hex": "1aa00629609000902a00",
+          "ascii": "...)`...*.",
+          "copy_address": "0x0003c3a6",
+          "copy_length": 10,
+          "counter_after": "0x000000fa",
+          "meaning": "staged payload +0xde..+0xe8; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 90,
+          "dbsn": 25,
+          "crc9": "1c1",
+          "crc9_ok": true,
+          "hex": "33c1509002020009002400a4",
+          "data_hex": "509002020009002400a4",
+          "ascii": "P......$..",
+          "copy_address": "0x0003c3b0",
+          "copy_length": 10,
+          "counter_after": "0x00000104",
+          "meaning": "staged payload +0xe8..+0xf2; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 91,
+          "dbsn": 26,
+          "crc9": "17a",
+          "crc9_ok": true,
+          "hex": "357aeaffff6b1aa006295090",
+          "data_hex": "eaffff6b1aa006295090",
+          "ascii": "...k...)P.",
+          "copy_address": "0x0003c3ba",
+          "copy_length": 10,
+          "counter_after": "0x0000010e",
+          "meaning": "staged payload +0xf2..+0xfc; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 92,
+          "dbsn": 27,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "361f00906a00609002060019",
+          "data_hex": "00906a00609002060019",
+          "ascii": "..j.`.....",
+          "copy_address": "0x0003c3c4",
+          "copy_length": 10,
+          "counter_after": "0x00000118",
+          "meaning": "staged payload +0xfc..+0x106; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 93,
+          "dbsn": 28,
+          "crc9": "0b5",
+          "crc9_ok": true,
+          "hex": "38b5002800a4d6ffff5b6aa5",
+          "data_hex": "002800a4d6ffff5b6aa5",
+          "ascii": ".(.....[j.",
+          "copy_address": "0x0003c3ce",
+          "copy_length": 10,
+          "counter_after": "0x00000122",
+          "meaning": "staged payload +0x106..+0x110; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 94,
+          "dbsn": 29,
+          "crc9": "096",
+          "crc9_ok": true,
+          "hex": "3a96566a65a55595aa5569a5",
+          "data_hex": "566a65a55595aa5569a5",
+          "ascii": "Vje.U..Ui.",
+          "copy_address": "0x0003c3d8",
+          "copy_length": 10,
+          "counter_after": "0x0000012c",
+          "meaning": "staged payload +0x110..+0x11a; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 95,
+          "dbsn": 30,
+          "crc9": "157",
+          "crc9_ok": true,
+          "hex": "3d57565a956a556a55a5d5ff",
+          "data_hex": "565a956a556a55a5d5ff",
+          "ascii": "VZ.jUjU...",
+          "copy_address": "0x0003c3e2",
+          "copy_length": 10,
+          "counter_after": "0x00000136",
+          "meaning": "staged payload +0x11a..+0x124; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 96,
+          "dbsn": 31,
+          "crc9": "190",
+          "crc9_ok": true,
+          "hex": "3f90ffa7aaaaaaaaaaaaaaaa",
+          "data_hex": "ffa7aaaaaaaaaaaaaaaa",
+          "ascii": "..........",
+          "copy_address": "0x0003c3ec",
+          "copy_length": 10,
+          "counter_after": "0x00000140",
+          "meaning": "staged payload +0x124..+0x12e; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 97,
+          "dbsn": 32,
+          "crc9": "1eb",
+          "crc9_ok": true,
+          "hex": "41ebaaaaaaaaaaaaaaaaaaaa",
+          "data_hex": "aaaaaaaaaaaaaaaaaaaa",
+          "ascii": "..........",
+          "copy_address": "0x0003c3f6",
+          "copy_length": 10,
+          "counter_after": "0x0000014a",
+          "meaning": "staged payload +0x12e..+0x138; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 98,
+          "dbsn": 33,
+          "crc9": "064",
+          "crc9_ok": true,
+          "hex": "4264aaaaeaffffabaaaaaaaa",
+          "data_hex": "aaaaeaffffabaaaaaaaa",
+          "ascii": "..........",
+          "copy_address": "0x0003c400",
+          "copy_length": 10,
+          "counter_after": "0x00000154",
+          "meaning": "staged payload +0x138..+0x142; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 99,
+          "dbsn": 34,
+          "crc9": "08a",
+          "crc9_ok": true,
+          "hex": "448aaaa9aaaaaaaaaa9aaaaa",
+          "data_hex": "aaa9aaaaaaaaaa9aaaaa",
+          "ascii": "..........",
+          "copy_address": "0x0003c40a",
+          "copy_length": 10,
+          "counter_after": "0x0000015e",
+          "meaning": "staged payload +0x142..+0x14c; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 100,
+          "dbsn": 35,
+          "crc9": "1f1",
+          "crc9_ok": true,
+          "hex": "47f1aaaaa6aa6aaae9ffffab",
+          "data_hex": "aaaaa6aa6aaae9ffffab",
+          "ascii": "....j.....",
+          "copy_address": "0x0003c414",
+          "copy_length": 10,
+          "counter_after": "0x00000168",
+          "meaning": "staged payload +0x14c..+0x156; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 101,
+          "dbsn": 36,
+          "crc9": "141",
+          "crc9_ok": true,
+          "hex": "4941aa5aaa1455a5a85aaaa6",
+          "data_hex": "aa5aaa1455a5a85aaaa6",
+          "ascii": ".Z..U..Z..",
+          "copy_address": "0x0003c41e",
+          "copy_length": 10,
+          "counter_after": "0x00000172",
+          "meaning": "staged payload +0x156..+0x160; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 102,
+          "dbsn": 37,
+          "crc9": "0b4",
+          "crc9_ok": true,
+          "hex": "4ab4aa56aa9aaaaa514855a9",
+          "data_hex": "aa56aa9aaaaa514855a9",
+          "ascii": ".V....QHU.",
+          "copy_address": "0x0003c428",
+          "copy_length": 10,
+          "counter_after": "0x0000017c",
+          "meaning": "staged payload +0x160..+0x16a; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 103,
+          "dbsn": 38,
+          "crc9": "176",
+          "crc9_ok": true,
+          "hex": "4d76e5ffffa7aa55a5595565",
+          "data_hex": "e5ffffa7aa55a5595565",
+          "ascii": ".....U.YUe",
+          "copy_address": "0x0003c432",
+          "copy_length": 10,
+          "counter_after": "0x00000186",
+          "meaning": "staged payload +0x16a..+0x174; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 104,
+          "dbsn": 39,
+          "crc9": "031",
+          "crc9_ok": true,
+          "hex": "4e3155555555555655555595",
+          "data_hex": "55555555555655555595",
+          "ascii": "UUUUUVUUU.",
+          "copy_address": "0x0003c43c",
+          "copy_length": 10,
+          "counter_after": "0x00000190",
+          "meaning": "staged payload +0x174..+0x17e; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 105,
+          "dbsn": 40,
+          "crc9": "16c",
+          "crc9_ok": true,
+          "hex": "516c5545a669d5ffffabaa55",
+          "data_hex": "5545a669d5ffffabaa55",
+          "ascii": "UE.i.....U",
+          "copy_address": "0x0003c446",
+          "copy_length": 10,
+          "counter_after": "0x0000019a",
+          "meaning": "staged payload +0x17e..+0x188; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 106,
+          "dbsn": 41,
+          "crc9": "133",
+          "crc9_ok": true,
+          "hex": "5333a55555a5555555565556",
+          "data_hex": "a55555a5555555565556",
+          "ascii": ".UU.UUUVUV",
+          "copy_address": "0x0003c450",
+          "copy_length": 10,
+          "counter_after": "0x000001a4",
+          "meaning": "staged payload +0x188..+0x192; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 107,
+          "dbsn": 42,
+          "crc9": "0a1",
+          "crc9_ok": true,
+          "hex": "54a155555595555556a9daff",
+          "data_hex": "55555595555556a9daff",
+          "ascii": "UUU.UUV...",
+          "copy_address": "0x0003c45a",
+          "copy_length": 10,
+          "counter_after": "0x000001ae",
+          "meaning": "staged payload +0x192..+0x19c; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 108,
+          "dbsn": 43,
+          "crc9": "1c0",
+          "crc9_ok": true,
+          "hex": "57c0ff67aa55a55555a55555",
+          "data_hex": "ff67aa55a55555a55555",
+          "ascii": ".g.U.UU.UU",
+          "copy_address": "0x0003c464",
+          "copy_length": 10,
+          "counter_after": "0x000001b8",
+          "meaning": "staged payload +0x19c..+0x1a6; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 109,
+          "dbsn": 44,
+          "crc9": "16d",
+          "crc9_ok": true,
+          "hex": "596d55565556555555955555",
+          "data_hex": "55565556555555955555",
+          "ascii": "UVUVUUU.UU",
+          "copy_address": "0x0003c46e",
+          "copy_length": 10,
+          "counter_after": "0x000001c2",
+          "meaning": "staged payload +0x1a6..+0x1b0; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 110,
+          "dbsn": 45,
+          "crc9": "11d",
+          "crc9_ok": true,
+          "hex": "5b1d55a9e9ffffabaaaaaaaa",
+          "data_hex": "55a9e9ffffabaaaaaaaa",
+          "ascii": "U.........",
+          "copy_address": "0x0003c478",
+          "copy_length": 10,
+          "counter_after": "0x000001cc",
+          "meaning": "staged payload +0x1b0..+0x1ba; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 111,
+          "dbsn": 46,
+          "crc9": "198",
+          "crc9_ok": true,
+          "hex": "5d98aaaaaaaaaaaa56aaaaaa",
+          "data_hex": "aaaaaaaaaaaa56aaaaaa",
+          "ascii": "......V...",
+          "copy_address": "0x0003c482",
+          "copy_length": 10,
+          "counter_after": "0x000001d6",
+          "meaning": "staged payload +0x1ba..+0x1c4; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 112,
+          "dbsn": 47,
+          "crc9": "0d6",
+          "crc9_ok": true,
+          "hex": "5ed6aa96aaaaaaaad6ffffab",
+          "data_hex": "aa96aaaaaaaad6ffffab",
+          "ascii": "..........",
+          "copy_address": "0x0003c48c",
+          "copy_length": 10,
+          "counter_after": "0x000001e0",
+          "meaning": "staged payload +0x1c4..+0x1ce; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 113,
+          "dbsn": 48,
+          "crc9": "0c9",
+          "crc9_ok": true,
+          "hex": "60c9aaaaaaaaaaaaaaaaaaaa",
+          "data_hex": "aaaaaaaaaaaaaaaaaaaa",
+          "ascii": "..........",
+          "copy_address": "0x0003c496",
+          "copy_length": 10,
+          "counter_after": "0x000001ea",
+          "meaning": "staged payload +0x1ce..+0x1d8; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 114,
+          "dbsn": 49,
+          "crc9": "059",
+          "crc9_ok": true,
+          "hex": "6259aaaaaaaaaaaaaaaaaa6a",
+          "data_hex": "aaaaaaaaaaaaaaaaaa6a",
+          "ascii": ".........j",
+          "copy_address": "0x0003c4a0",
+          "copy_length": 10,
+          "counter_after": "0x000001f4",
+          "meaning": "staged payload +0x1d8..+0x1e2; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 115,
+          "dbsn": 50,
+          "crc9": "1a7",
+          "crc9_ok": true,
+          "hex": "65a7eaffff5796566a6aaa56",
+          "data_hex": "eaffff5796566a6aaa56",
+          "ascii": "...W.Vjj.V",
+          "copy_address": "0x0003c4aa",
+          "copy_length": 10,
+          "counter_after": "0x000001fe",
+          "meaning": "staged payload +0x1e2..+0x1ec; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 116,
+          "dbsn": 51,
+          "crc9": "1a2",
+          "crc9_ok": true,
+          "hex": "67a2aa5aa66aaa6a5a596aa6",
+          "data_hex": "aa5aa66aaa6a5a596aa6",
+          "ascii": ".Z.j.jZYj.",
+          "copy_address": "0x0003c4b4",
+          "copy_length": 10,
+          "counter_after": "0x00000208",
+          "meaning": "staged payload +0x1ec..+0x1f6; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 117,
+          "dbsn": 52,
+          "crc9": "162",
+          "crc9_ok": true,
+          "hex": "6962aaa59a55eaffff97655a",
+          "data_hex": "aaa59a55eaffff97655a",
+          "ascii": "...U....eZ",
+          "copy_address": "0x0003c4be",
+          "copy_length": 10,
+          "counter_after": "0x00000212",
+          "meaning": "staged payload +0x1f6..+0x200; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 118,
+          "dbsn": 53,
+          "crc9": "110",
+          "crc9_ok": true,
+          "hex": "6b10a59aa6956a96666aa9aa",
+          "data_hex": "a59aa6956a96666aa9aa",
+          "ascii": "....j.fj..",
+          "copy_address": "0x0003c4c8",
+          "copy_length": 10,
+          "counter_after": "0x0000021c",
+          "meaning": "staged payload +0x200..+0x20a; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 119,
+          "dbsn": 54,
+          "crc9": "058",
+          "crc9_ok": true,
+          "hex": "6c585a956aa9a695aaaaeaff",
+          "data_hex": "5a956aa9a695aaaaeaff",
+          "ascii": "Z.j.......",
+          "copy_address": "0x0003c4d2",
+          "copy_length": 10,
+          "counter_after": "0x00000226",
+          "meaning": "staged payload +0x20a..+0x214; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 120,
+          "dbsn": 55,
+          "crc9": "03b",
+          "crc9_ok": true,
+          "hex": "6e3bff6b9a65a5a6aa569a69",
+          "data_hex": "ff6b9a65a5a6aa569a69",
+          "ascii": ".k.e...V.i",
+          "copy_address": "0x0003c4dc",
+          "copy_length": 10,
+          "counter_after": "0x00000230",
+          "meaning": "staged payload +0x214..+0x21e; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 121,
+          "dbsn": 56,
+          "crc9": "01a",
+          "crc9_ok": true,
+          "hex": "701aa95aaa9696a656aa6a59",
+          "data_hex": "a95aaa9696a656aa6a59",
+          "ascii": ".Z....V.jY",
+          "copy_address": "0x0003c4e6",
+          "copy_length": 10,
+          "counter_after": "0x0000023a",
+          "meaning": "staged payload +0x21e..+0x228; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 122,
+          "dbsn": 57,
+          "crc9": "023",
+          "crc9_ok": true,
+          "hex": "7223a99adaffffa7959595aa",
+          "data_hex": "a99adaffffa7959595aa",
+          "ascii": "..........",
+          "copy_address": "0x0003c4f0",
+          "copy_length": 10,
+          "counter_after": "0x00000244",
+          "meaning": "staged payload +0x228..+0x232; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 123,
+          "dbsn": 58,
+          "crc9": "132",
+          "crc9_ok": true,
+          "hex": "7532966a696a6555aaaa5a9a",
+          "data_hex": "966a696a6555aaaa5a9a",
+          "ascii": ".jijeU..Z.",
+          "copy_address": "0x0003c4fa",
+          "copy_length": 10,
+          "counter_after": "0x0000024e",
+          "meaning": "staged payload +0x232..+0x23c; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 124,
+          "dbsn": 59,
+          "crc9": "009",
+          "crc9_ok": true,
+          "hex": "76099a9a9a9aa556e9ffffab",
+          "data_hex": "9a9a9a9aa556e9ffffab",
+          "ascii": ".....V....",
+          "copy_address": "0x0003c504",
+          "copy_length": 10,
+          "counter_after": "0x00000258",
+          "meaning": "staged payload +0x23c..+0x246; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 125,
+          "dbsn": 60,
+          "crc9": "06e",
+          "crc9_ok": true,
+          "hex": "786e96a6569a6aaaa5aaa595",
+          "data_hex": "96a6569a6aaaa5aaa595",
+          "ascii": "..V.j.....",
+          "copy_address": "0x0003c50e",
+          "copy_length": 10,
+          "counter_after": "0x00000262",
+          "meaning": "staged payload +0x246..+0x250; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 126,
+          "dbsn": 61,
+          "crc9": "058",
+          "crc9_ok": true,
+          "hex": "7a58a6a56aa956599aa9a655",
+          "data_hex": "a6a56aa956599aa9a655",
+          "ascii": "..j.VY...U",
+          "copy_address": "0x0003c518",
+          "copy_length": 10,
+          "counter_after": "0x0000026c",
+          "meaning": "staged payload +0x250..+0x25a; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 127,
+          "dbsn": 62,
+          "crc9": "1f0",
+          "crc9_ok": true,
+          "hex": "7df0d6ff0000000000000000",
+          "data_hex": "d6ff0000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c522",
+          "copy_length": 10,
+          "counter_after": "0x00000276",
+          "meaning": "staged payload +0x25a..+0x25c; grey2 image +0xa00, copied to 0x18006a00"
+        },
+        {
+          "wire_index": 128,
+          "dbsn": 63,
+          "crc9": "12e",
+          "crc9_ok": true,
+          "hex": "7f2e00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c52c",
+          "copy_length": 10,
+          "counter_after": "0x00000280",
+          "meaning": ""
+        },
+        {
+          "wire_index": 129,
+          "dbsn": 64,
+          "crc9": "135",
+          "crc9_ok": true,
+          "hex": "813500000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c536",
+          "copy_length": 10,
+          "counter_after": "0x0000028a",
+          "meaning": ""
+        },
+        {
+          "wire_index": 130,
+          "dbsn": 65,
+          "crc9": "16c",
+          "crc9_ok": true,
+          "hex": "836c00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c540",
+          "copy_length": 10,
+          "counter_after": "0x00000294",
+          "meaning": ""
+        },
+        {
+          "wire_index": 131,
+          "dbsn": 66,
+          "crc9": "187",
+          "crc9_ok": true,
+          "hex": "858700000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c54a",
+          "copy_length": 10,
+          "counter_after": "0x0000029e",
+          "meaning": ""
+        },
+        {
+          "wire_index": 132,
+          "dbsn": 67,
+          "crc9": "1de",
+          "crc9_ok": true,
+          "hex": "87de00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c554",
+          "copy_length": 10,
+          "counter_after": "0x000002a8",
+          "meaning": ""
+        },
+        {
+          "wire_index": 133,
+          "dbsn": 68,
+          "crc9": "051",
+          "crc9_ok": true,
+          "hex": "885100000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c55e",
+          "copy_length": 10,
+          "counter_after": "0x000002b2",
+          "meaning": ""
+        },
+        {
+          "wire_index": 134,
+          "dbsn": 69,
+          "crc9": "008",
+          "crc9_ok": true,
+          "hex": "8a0800000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c568",
+          "copy_length": 10,
+          "counter_after": "0x000002bc",
+          "meaning": ""
+        },
+        {
+          "wire_index": 135,
+          "dbsn": 70,
+          "crc9": "0e3",
+          "crc9_ok": true,
+          "hex": "8ce300000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c572",
+          "copy_length": 10,
+          "counter_after": "0x000002c6",
+          "meaning": ""
+        },
+        {
+          "wire_index": 136,
+          "dbsn": 71,
+          "crc9": "0ba",
+          "crc9_ok": true,
+          "hex": "8eba00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c57c",
+          "copy_length": 10,
+          "counter_after": "0x000002d0",
+          "meaning": ""
+        },
+        {
+          "wire_index": 137,
+          "dbsn": 72,
+          "crc9": "1a4",
+          "crc9_ok": true,
+          "hex": "91a400000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c586",
+          "copy_length": 10,
+          "counter_after": "0x000002da",
+          "meaning": ""
+        },
+        {
+          "wire_index": 138,
+          "dbsn": 73,
+          "crc9": "1fd",
+          "crc9_ok": true,
+          "hex": "93fd00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c590",
+          "copy_length": 10,
+          "counter_after": "0x000002e4",
+          "meaning": ""
+        },
+        {
+          "wire_index": 139,
+          "dbsn": 74,
+          "crc9": "116",
+          "crc9_ok": true,
+          "hex": "951600000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c59a",
+          "copy_length": 10,
+          "counter_after": "0x000002ee",
+          "meaning": ""
+        },
+        {
+          "wire_index": 140,
+          "dbsn": 75,
+          "crc9": "14f",
+          "crc9_ok": true,
+          "hex": "974f00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5a4",
+          "copy_length": 10,
+          "counter_after": "0x000002f8",
+          "meaning": ""
+        },
+        {
+          "wire_index": 141,
+          "dbsn": 76,
+          "crc9": "1c6",
+          "crc9_ok": true,
+          "hex": "99c6731437c6000000000000",
+          "data_hex": "731437c6000000000000",
+          "ascii": "s.7.......",
+          "copy_address": "0x0003c5ae",
+          "copy_length": 10,
+          "counter_after": "0x00000302",
+          "meaning": "CRC32 fixup"
+        },
+        {
+          "wire_index": 142,
+          "dbsn": 77,
+          "crc9": "099",
+          "crc9_ok": true,
+          "hex": "9a9900000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5b8",
+          "copy_length": 10,
+          "counter_after": "0x0000030c",
+          "meaning": ""
+        },
+        {
+          "wire_index": 143,
+          "dbsn": 78,
+          "crc9": "072",
+          "crc9_ok": true,
+          "hex": "9c7200000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5c2",
+          "copy_length": 10,
+          "counter_after": "0x00000316",
+          "meaning": ""
+        },
+        {
+          "wire_index": 144,
+          "dbsn": 79,
+          "crc9": "02b",
+          "crc9_ok": true,
+          "hex": "9e2b00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5cc",
+          "copy_length": 10,
+          "counter_after": "0x00000320",
+          "meaning": ""
+        },
+        {
+          "wire_index": 145,
+          "dbsn": 80,
+          "crc9": "017",
+          "crc9_ok": true,
+          "hex": "a01700000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5d6",
+          "copy_length": 10,
+          "counter_after": "0x0000032a",
+          "meaning": ""
+        },
+        {
+          "wire_index": 146,
+          "dbsn": 81,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "a21f04640000000000000000",
+          "data_hex": "04640000000000000000",
+          "ascii": ".d........",
+          "copy_address": "0x0003c5e0",
+          "copy_length": 10,
+          "overwritten_counter": "0x00006404",
+          "counter_after": "0x0000640e",
+          "meaning": "chosen copy offset; adjacent reassembly bytes"
+        },
+        {
+          "wire_index": 147,
+          "dbsn": 82,
+          "crc9": "18c",
+          "crc9_ok": true,
+          "hex": "a58cc8c20300000000000000",
+          "data_hex": "c8c20300000000000000",
+          "ascii": "..........",
+          "copy_address": "0x000426c4",
+          "copy_length": 10,
+          "counter_after": "0x00006418",
+          "meaning": "callback pointer; specified neighboring bytes / message CRC32"
+        }
+      ],
+      "sequential": true,
+      "payload_sha256": "3875e2b2cd26c0bc64e23ae82fec6187ad84e7974b8453dfd1c4ba8e9b2df834",
+      "complete": true,
+      "payload_crc32_ok": true
+    }
+  ],
+  "passed": true
+}

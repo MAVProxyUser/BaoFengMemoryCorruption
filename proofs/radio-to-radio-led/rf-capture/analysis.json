@@ -1,0 +1,26 @@
+{
+  "sample_rate": 8000000,
+  "center_hz": 144825000,
+  "target_hz": 144125000,
+  "fft_length": 32768,
+  "time_resolution_seconds": 0.004096,
+  "channel_bandwidth_hz": 15000,
+  "noise_floor_dbfs": -82.36676063829555,
+  "detection_threshold_dbfs": -70.36676063829555,
+  "bladeRF_command_start_sample_seconds": 2.015232,
+  "bladeRF_command_end_sample_seconds": 14.516224,
+  "clipped_fraction": 0.06379396956256209,
+  "post_replay_segments_seconds": [
+    [
+      14.616576,
+      23.263232
+    ],
+    [
+      23.472128,
+      23.56224
+    ]
+  ],
+  "post_replay_peak_dbfs": 1.9385792970314772,
+  "capture_sha256": "668f6a026b6797413688db89079e9b53a479f13861b2df0ec27a04fd8af9d566",
+  "note": "RF levels are relative dBFS, not calibrated dBm. Command markers use contemporaneous capture-file byte counts; USB/file buffering limits timing precision."
+}

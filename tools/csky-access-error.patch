@@ -1,0 +1,65 @@
+diff --git a/target/csky/cpu.c b/target/csky/cpu.c
+index 607b43e..9212347 100644
+--- a/target/csky/cpu.c
++++ b/target/csky/cpu.c
+@@ -1092,6 +1092,7 @@ static const TCGCPUOps csky_tcg_ops = {
+     .pointer_wrap = cpu_pointer_wrap_uint32,
+     .tlb_fill = csky_cpu_tlb_fill,
+     .do_unaligned_access = csky_cpu_do_unaligned_access,
++    .do_transaction_failed = csky_cpu_do_transaction_failed,
+ 
+     /* Only CK860 (CPU_C860) sets in_reset; dormant for CK803S. */
+     .cpu_exec_enter = csky_cpu_exec_enter,
+diff --git a/target/csky/cpu.h b/target/csky/cpu.h
+index 73e7a8b..650e268 100644
+--- a/target/csky/cpu.h
++++ b/target/csky/cpu.h
+@@ -383,6 +383,13 @@ int cpu_csky_signal_handler(int host_signum, void *pinfo, void *puc);
+ G_NORETURN void csky_cpu_do_unaligned_access(CPUState *cs, vaddr vaddr,
+                                              MMUAccessType access_type,
+                                              int mmu_idx, uintptr_t retaddr);
++G_NORETURN void csky_cpu_do_transaction_failed(CPUState *cs,
++                                              hwaddr physaddr, vaddr addr,
++                                              unsigned size,
++                                              MMUAccessType access_type,
++                                              int mmu_idx, MemTxAttrs attrs,
++                                              MemTxResult response,
++                                              uintptr_t retaddr);
+ int csky_cpu_gdb_read_register(CPUState *cs, GByteArray *mem_buf, int n);
+ int csky_cpu_gdb_write_register(CPUState *cs, uint8_t *mem_buf, int n);
+ void csky_cpu_do_interrupt(CPUState *cs);
+diff --git a/target/csky/helper.c b/target/csky/helper.c
+index 1c4212f..7e6e565 100644
+--- a/target/csky/helper.c
++++ b/target/csky/helper.c
+@@ -103,6 +103,30 @@ G_NORETURN void csky_cpu_do_unaligned_access(CPUState *cs, vaddr vaddr,
+ }
+ 
+ 
++/*
++ * Port note: the DM-32 background region reports MEMTX_DECODE_ERROR for
++ * unmapped accesses. Deliver the CK803 access-error exception instead of
++ * silently discarding the failed bus transaction. An instruction-fetch
++ * fault records the failed fetch address in EPC.
++ */
++G_NORETURN void csky_cpu_do_transaction_failed(CPUState *cs,
++                                              hwaddr physaddr, vaddr addr,
++                                              unsigned size,
++                                              MMUAccessType access_type,
++                                              int mmu_idx, MemTxAttrs attrs,
++                                              MemTxResult response,
++                                              uintptr_t retaddr)
++{
++    CPUCSKYState *env = cpu_env(cs);
++
++    cpu_restore_state(cs, retaddr);
++    if (access_type == MMU_INST_FETCH) {
++        env->pc = addr;
++    }
++    helper_exception(env, EXCP_CSKY_DATA_ABORT);
++    g_assert_not_reached();
++}
++
+ static inline int cskycpu_need_respond_interrupts(CPUCSKYState *env)
+ {
+     if (env->idly4_counter != 0) {

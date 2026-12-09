@@ -1,0 +1,356 @@
+--- a/hw/csky/dm32.c
++++ b/hw/csky/dm32.c
+@@ -891,7 +891,8 @@
+      * ISR-table index is vec - 32 = 30, which is where the firmware installed
+      * ISR 0x2c42c.
+      */
+-    sysbus_create_varargs("dm32_sysreg", 0x11000000, intc[30], NULL);
++    sysbus_create_varargs("dm32_sysreg", 0x11000000, intc[30], intc[29],
++                         intc[31], intc[32], intc[33], NULL);
+ 
+     /*
+      * The DesignWare APB timer at 0x14000000 drives PIC hardware line 1,
+--- a/hw/misc/dm32_sysreg.c
++++ b/hw/misc/dm32_sysreg.c
+@@ -84,6 +84,11 @@
+ #include "qemu/error-report.h"
+ #include "system/runstate.h"
+ #include "hw/csky/dm32.h"
++#include "system/address-spaces.h"
++#include "system/system.h"
++#include "qemu/main-loop.h"
++#include "qemu/sockets.h"
++#include <netinet/in.h>
+ 
+ #define TYPE_DM32_SYSREG "dm32_sysreg"
+ OBJECT_DECLARE_SIMPLE_TYPE(DM32SysregState, DM32_SYSREG)
+@@ -130,10 +135,21 @@
+ 
+     QEMUTimer *slot_timer;
+     qemu_irq   txslot_irq;      /* to PIC source 30 */
++    qemu_irq   system_irq, rxslot_irq, rftx_irq, rfrx_irq;
++    int link_fd;
++    struct sockaddr_in link_peer;
++    uint8_t link_pending[36];
++    uint8_t link_rx_fifo[512][36];
++    unsigned link_rx_head, link_rx_count;
++    QEMUTimer *link_rx_timer;
++    bool link_tx_pending;
++    uint32_t link_slot;
+     bool       counting;        /* slot counter running */
+     /* TX-slot interrupt asserted, awaiting INTERP_CLEAR. */
+     bool       irq_pending;
+     uint32_t   slot_cnt;        /* current 0..287 */
++    int64_t    slot_epoch_ns;
++    int64_t    slot_next_ns;
+ 
+     FILE      *log;             /* DM32_MODEM_LOG, or NULL */
+     /* DM32_MODEM_LEADER: force active establish once. */
+@@ -163,10 +179,115 @@
+ {
+     if (s->counting) {
+         timer_mod(s->slot_timer,
++                  s->link_fd >= 0 ? s->slot_next_ns :
+                   qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) + SLOT_PERIOD_NS);
+     }
+ }
+ 
++/* Local, decoded-burst transport. No guest addresses or CPU registers are
++ * part of this protocol. Frequency comes from the emulated RF synthesizer. */
++static void dm32_link_irq(DM32SysregState *s, uint32_t cause)
++{
++    s->reg[0x398 / 4] |= cause;
++    qemu_set_irq(s->system_irq,
++                 (s->reg[0x398 / 4] & s->reg[0x39c / 4]) != 0);
++}
++
++static void dm32_link_deliver(void *opaque)
++{
++    DM32SysregState *s = opaque;
++    if (s->link_rx_count) {
++        uint8_t *b = s->link_rx_fifo[s->link_rx_head];
++        uint32_t hz;
++        s->link_rx_head = (s->link_rx_head + 1) % 512;
++        s->link_rx_count--;
++        hz = ldl_be_p(b + 4);
++        /* .049 stock 0x0301e490 gates the receive ADC with bits 8:7.
++         * The channel-change caller at 0x0305819a restores these bits.
++         * Assumption: decoded bursts require both ADC channels enabled. */
++        if (hz != dm32_fd6818_frequency_hz() ||
++            (s->reg[0x74 / 4] & 0x180) != 0x180 ||
++            !(s->reg[0x400 / 4] & 0x40) ||
++            (!(s->reg[0x384 / 4] & 0x100) &&
++             (s->reg[0x384 / 4] & 15) != b[8])) {
++            goto next;
++        }
++        address_space_write(&address_space_memory, 0x160004b0,
++                            MEMTXATTRS_UNSPECIFIED, b + 12, b[11]);
++        s->reg[0x390 / 4] = 2u | ((uint32_t)b[8] << 4) |
++                            ((uint32_t)b[10] << 8) |
++                            ((uint32_t)(b[9] & 1) << 19);
++        s->reg[0x41c / 4] = (s->reg[0x41c / 4] & ~(1u << 30)) |
++                           ((uint32_t)(b[9] & 1) << 30);
++        qemu_set_irq(s->rxslot_irq, 1);
++        dm32_link_irq(s, 8);
++        mlog(s, "[link] RX hz=%u cc=%u slot=%u type=%u bytes=%u\n",
++             hz, b[8], b[9] + 1, b[10], b[11]);
++    }
++next:
++    if (s->link_rx_count) {
++        timer_mod(s->link_rx_timer,
++                  qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) + 60000000);
++    }
++}
++
++static void dm32_link_receive(void *opaque)
++{
++    DM32SysregState *s = opaque;
++    uint8_t b[37];
++    ssize_t n;
++    while ((n = recv(s->link_fd, b, sizeof(b), 0)) > 0) {
++        if (n != 36 || memcmp(b, "DMR2", 4) || b[11] > 24 ||
++            s->link_rx_count == 512) {
++            continue;
++        }
++        memcpy(s->link_rx_fifo[(s->link_rx_head + s->link_rx_count) % 512],
++               b, 36);
++        if (!s->link_rx_count++) {
++            timer_mod(s->link_rx_timer,
++                      qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) + 1);
++        }
++    }
++}
++
++static void dm32_link_init(DM32SysregState *s)
++{
++    const char *bind_s = getenv("DM32_DMR_LINK_BIND");
++    const char *peer_s = getenv("DM32_DMR_LINK_PEER");
++    struct sockaddr_in local = { .sin_family = AF_INET };
++    unsigned long port, peer;
++    char *end;
++    s->link_fd = -1;
++    if (!bind_s && !peer_s) {
++        return;
++    }
++    if (!bind_s || !peer_s) {
++        error_report("DM32 DMR link needs both loopback UDP ports");
++        exit(1);
++    }
++    port = strtoul(bind_s, &end, 10);
++    if (*end || port < 1024 || port > 65535) {
++        error_report("invalid DM32_DMR_LINK_BIND"); exit(1);
++    }
++    peer = strtoul(peer_s, &end, 10);
++    if (*end || peer < 1024 || peer > 65535 || peer == port) {
++        error_report("invalid DM32_DMR_LINK_PEER"); exit(1);
++    }
++    local.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
++    local.sin_port = htons(port);
++    s->link_peer = local;
++    s->link_peer.sin_port = htons(peer);
++    s->link_fd = qemu_socket(AF_INET, SOCK_DGRAM, 0);
++    if (s->link_fd < 0 || bind(s->link_fd, (void *)&local, sizeof(local))) {
++        error_report("cannot bind DM32 DMR link: %s", strerror(errno)); exit(1);
++    }
++    qemu_set_blocking(s->link_fd, false, NULL);
++    s->link_rx_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL,
++                                   dm32_link_deliver, s);
++    qemu_set_fd_handler(s->link_fd, dm32_link_receive, NULL, s);
++    mlog(s, "[link] loopback UDP %lu -> %lu, decoded DMR2 bursts\n", port, peer);
++}
++
+ static void dm32_slot_start(DM32SysregState *s)
+ {
+     if (s->counting) {
+@@ -174,6 +295,8 @@
+     }
+     s->counting = true;
+     s->slot_cnt = 0;
++    s->slot_epoch_ns = qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL);
++    s->slot_next_ns = s->slot_epoch_ns + SLOT_PERIOD_NS;
+     mlog(s, "[modem] slot counter START (CONTROL=0x%x SLOTON=0x%x)\n",
+          s->reg[OFF_L2_CONTROL / 4], s->reg[OFF_L2_SLOTON / 4]);
+     dm32_slot_rearm(s);
+@@ -192,10 +315,34 @@
+ static void dm32_slot_tick(void *opaque)
+ {
+     DM32SysregState *s = opaque;
++    if (s->link_fd >= 0) {
++        s->slot_next_ns += SLOT_PERIOD_NS;
++        s->link_slot ^= 1;
++        if (s->link_tx_pending) {
++            stl_be_p(s->link_pending + 4, dm32_fd6818_frequency_hz());
++            sendto(s->link_fd, s->link_pending, sizeof(s->link_pending), 0,
++                   (void *)&s->link_peer, sizeof(s->link_peer));
++            mlog(s, "[link] TX hz=%u cc=%u slot=%u type=%u bytes=%u\n",
++                 ldl_be_p(s->link_pending + 4), s->link_pending[8],
++                 s->link_pending[9] + 1, s->link_pending[10],
++                 s->link_pending[11]);
++            s->link_tx_pending = false;
++            s->reg[0x408 / 4] &= ~0x80000000u;
++            qemu_set_irq(s->rfrx_irq, 1);
++        }
++        s->reg[0x41c / 4] = (s->reg[0x41c / 4] & ~(1u << 31)) |
++                           (s->link_slot << 31);
++    }
+ 
+-    s->slot_cnt++;
+-    if (s->slot_cnt > SLOT_MAX) {
++    /* A slot interrupt is due every 30 ms. The 0..287 status field is
++     * intra-slot timing, not 288 successive 30-ms slots. */
++    if (s->link_fd >= 0) {
+         s->slot_cnt = 0;
++    } else {
++        s->slot_cnt++;
++    }
++    if (s->link_fd >= 0 || s->slot_cnt > SLOT_MAX) {
++        s->slot_cnt = 0;
+         /*
+          * A full DMR frame has elapsed: raise the held-level TX-slot
+          * interrupt.
+@@ -225,12 +372,21 @@
+          * (v2.7 EN 4.6.5.5), from dm32_codec.
+          */
+         v = (v & 0x3) | (dm32_codec_standby_lo() ? 0x80000000u : 0);
++    } else if (off == OFF_L2_SLOTON && s->link_fd >= 0) {
++        /* The low bits are strobes; the high bits report established slots.
++         * Stock TX-slot service waits for dll_tx_slot_on (bit 31). */
++        v = (v & ~0xa0000000u) |
++            (s->counting ? 0x80000000u : 0) |
++            ((s->reg[OFF_L2_CONTROL / 4] & 0x40) ? 0x20000000u : 0);
+     } else if (off == OFF_L2_STATUS) {
+         /*
+          * Live slot counter in the low bits. Keep any status bits set by
+          * the firmware.
+          */
+-        v = (v & ~0x1ffu) | (s->slot_cnt & 0x1ff);
++        uint32_t phase = s->link_fd >= 0 && s->counting ?
++            ((qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL) - s->slot_epoch_ns) %
++             SLOT_PERIOD_NS) * (SLOT_MAX + 1) / SLOT_PERIOD_NS : s->slot_cnt;
++        v = (v & ~0x1ffu) | (phase & 0x1ff);
+     }
+     return v;
+ }
+@@ -303,6 +459,11 @@
+         dm32_soft_rstn_write(s, val);
+         return;
+     }
++    if (s->link_fd >= 0 && off == 0x3a0) {
++        s->reg[0x398 / 4] &= ~val;
++        dm32_link_irq(s, 0);
++        return;
++    }
+     s->reg[off / 4] = val;
+     if (off >= OFF_IO_DIPLEX0 && off < OFF_IOMGR_IE2 + 4) {
+         notifier_list_notify(&dm32_pad_notifiers, NULL);
+@@ -333,6 +494,11 @@
+     }
+ 
+     switch (off) {
++    case 0x39c:
++        if (s->link_fd >= 0) {
++            dm32_link_irq(s, 0);
++        }
++        break;
+     case OFF_L2_SLOTON: {
+         /*
+          * Start the counter when TX slot-on is set and the mode is active
+@@ -360,6 +526,11 @@
+         break;
+     }
+     case OFF_INTERP_CLEAR:
++        if (s->link_fd >= 0) {
++            if (val & 2) { qemu_set_irq(s->rxslot_irq, 0); }
++            if (val & 4) { qemu_set_irq(s->rftx_irq, 0); }
++            if (val & 8) { qemu_set_irq(s->rfrx_irq, 0); }
++        }
+         if (val & INTERP_TXSLOT) {
+             if (s->irq_pending) {
+                 s->irq_pending = false;
+@@ -376,6 +547,30 @@
+          */
+         uint32_t cmd = val & 0xff;
+ 
++        if (s->link_fd >= 0 && (cmd & 0x80)) {
++            unsigned type = (s->reg[0x418 / 4] >> 4) & 15;
++            uint8_t *b = s->link_pending;
++            memcpy(b, "DMR2", 4);
++            b[8] = s->reg[0x384 / 4] & 15;
++            b[9] = s->link_slot ^ 1;
++            b[10] = type;
++            b[11] = type == 8 ? 18 : type == 10 ? 24 : 12;
++            address_space_read(&address_space_memory, 0x16000000,
++                               MEMTXATTRS_UNSPECIFIED, b + 12, 24);
++            if (type == 6 && !(s->reg[0x418 / 4] & 0x100)) {
++                uint16_t crc = 0;
++                for (unsigned i = 0; i < 10; i++) {
++                    crc ^= (uint16_t)b[12 + i] << 8;
++                    for (unsigned j = 0; j < 8; j++) {
++                        crc = (crc << 1) ^ ((crc & 0x8000) ? 0x1021 : 0);
++                    }
++                }
++                stw_be_p(b + 22, crc ^ 0x3333);
++            }
++            s->link_tx_pending = true;
++            qemu_set_irq(s->rftx_irq, 1);
++        }
++
+         if ((cmd == 0x40 || cmd == 0x41) && s->counting) {
+             mlog(s, "[modem] *** TX-ORIGINATE: COMMAND=0x%02x at slot=%u ***\n",
+                  cmd, s->slot_cnt);
+@@ -1109,6 +1304,10 @@
+                           TYPE_DM32_SYSREG, WIN);
+     sysbus_init_mmio(SYS_BUS_DEVICE(obj), &s->iomem);
+     sysbus_init_irq(SYS_BUS_DEVICE(obj), &s->txslot_irq);
++    sysbus_init_irq(SYS_BUS_DEVICE(obj), &s->system_irq);
++    sysbus_init_irq(SYS_BUS_DEVICE(obj), &s->rxslot_irq);
++    sysbus_init_irq(SYS_BUS_DEVICE(obj), &s->rftx_irq);
++    sysbus_init_irq(SYS_BUS_DEVICE(obj), &s->rfrx_irq);
+ 
+     s->slot_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL, dm32_slot_tick, s);
+     if (logpath && *logpath) {
+@@ -1123,7 +1322,9 @@
+         mlog(s, "[modem] DM32_MODEM_LOG active; slot=30ms cycle 0..%d, "
+              "TX-slot IRQ->PIC src30\n", SLOT_MAX);
+     }
++    s->link_fd = -1;
+     dm32_sysreg_reset(DEVICE(obj));
++    dm32_link_init(s);
+ }
+ 
+ /*
+--- a/hw/misc/dm32_fd6818.c
++++ b/hw/misc/dm32_fd6818.c
+@@ -384,6 +384,11 @@
+     return ((uint64_t) s->reg[0x39] << 16 | s->reg[0x38]) * 10u;
+ }
+ 
++uint64_t dm32_fd6818_frequency_hz(void)
++{
++    return fd6818_freq_hz(&fd6818);
++}
++
+ /* ---- RF environment ------------------------------------------------------ */
+ 
+ /* The DCS Golay (23,12) word of octal @code: data [11:0], parity [22:12] */
+--- a/include/hw/csky/dm32.h
++++ b/include/hw/csky/dm32.h
+@@ -166,6 +166,7 @@
+ 
+ /* hw/misc/dm32_fd6818.c: the FD6818B transceiver on GPIOA 7, 8 and 24 */
+ void dm32_fd6818_init(void);
++uint64_t dm32_fd6818_frequency_hz(void);
+ 
+ /*
+  * The APB clock: 84 MHz, the value stock's clock variable (IRAM 0x3a60c)
+--- a/hw/char/csky_uart.c
++++ b/hw/char/csky_uart.c
+@@ -119,7 +119,7 @@
+                 s->lsr &= ~lsr_DR;
+                 s->usr &= ~usr_RFNE;    /* receive fifo empty */
+             }
+-            if (s->rx_count == s->rx_trigger - 1) {
++            if (s->rx_count == 0 || s->rx_count == s->rx_trigger - 1) {
+                 s->iir = (s->iir & ~0xf) | INT_NONE;
+             }
+             csky_uart_update(s);

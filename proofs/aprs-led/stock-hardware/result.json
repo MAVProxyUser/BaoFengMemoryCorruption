@@ -1,0 +1,19 @@
+{
+  "firmware": "DM32.01.01.032",
+  "firmware_identification": "stock CPS V-frame 1",
+  "model": "DP570UV",
+  "owner_identification": "stock radio",
+  "delivery": "one APRS-only OTA replay",
+  "frequency_hz": 145525000,
+  "destination_id": 123,
+  "aprs_count_before": 0,
+  "aprs_sector_before": 618496,
+  "aprs_sector_sha256": "4d4325fcec542401bbc3b1ded213f5eb585e327f1ba7e275d1987823b0a81504",
+  "iq_sha256": "68dadeaa6ccb1591055f56a3133090f77564f71e7c584a188d5aecbd1a6d53ef",
+  "sdr_returncode": 0,
+  "transmission_time": "2026-12-08T07:50:55.488651+00:00",
+  "debugger_memory_writes": false,
+  "operator_observation": "Yes, red and green keep alternating",
+  "physical_stock_receive_to_led_confirmed": true,
+  "observation_source": "bench operator response after the single recorded APRS replay"
+}

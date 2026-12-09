@@ -1,0 +1,1429 @@
+{
+  "schema": "dm32-packet-inspect/1",
+  "plan": "payloads/gps-return-049/load-01/plan.json",
+  "frame_bytes_sha256": "435733b08990a16286aab32fa7bbea78264faefab1117051304a8b4c29c3d0b3",
+  "color_code": 1,
+  "warmup_records": 64,
+  "warmup_crc9_ok": true,
+  "target": "0x000426c4",
+  "staged_address": "0x0003c2c8",
+  "staged_length": 708,
+  "machine_code": {
+    "regions": [
+      {
+        "name": "GPS resident chunk loader",
+        "run_address": 246472,
+        "message_offset": 18,
+        "length": 92,
+        "sha256": "5babcb1224c300810c4056136e6b3dcb8aea62199e606dd34fac7fbafa055f95",
+        "instructions": [
+          {
+            "address": 246472,
+            "message_offset": 18,
+            "blocks": [
+              1,
+              1
+            ],
+            "bytes": "d014",
+            "assembly": "push r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 246474,
+            "message_offset": 20,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 246478,
+            "message_offset": 24,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "42ecc426",
+            "assembly": "ori r2, r2, 9924",
+            "pseudocode": "r2 = os.idle_hook"
+          },
+          {
+            "address": 246482,
+            "message_offset": 28,
+            "blocks": [
+              2,
+              3
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246486,
+            "message_offset": 32,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246490,
+            "message_offset": 36,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)os.idle_hook = 0x0"
+          },
+          {
+            "address": 246492,
+            "message_offset": 38,
+            "blocks": [
+              3,
+              4
+            ],
+            "bytes": "20ea0018",
+            "assembly": "movih r0, 6144",
+            "pseudocode": "r0 = 0x18000000"
+          },
+          {
+            "address": 246496,
+            "message_offset": 42,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "00ec8062",
+            "assembly": "ori r0, r0, 25216",
+            "pseudocode": "r0 = 0x18006280"
+          },
+          {
+            "address": 246500,
+            "message_offset": 46,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "21ea0300",
+            "assembly": "movih r1, 3",
+            "pseudocode": "r1 = 0x30000"
+          },
+          {
+            "address": 246504,
+            "message_offset": 50,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "21ec24c3",
+            "assembly": "ori r1, r1, 49956",
+            "pseudocode": "r1 = 0x3c324"
+          },
+          {
+            "address": 246508,
+            "message_offset": 54,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "22ea0000",
+            "assembly": "movih r2, 0",
+            "pseudocode": "r2 = 0x0"
+          },
+          {
+            "address": 246512,
+            "message_offset": 58,
+            "blocks": [
+              5,
+              6
+            ],
+            "bytes": "42ec6802",
+            "assembly": "ori r2, r2, 616",
+            "pseudocode": "r2 = 0x268"
+          },
+          {
+            "address": 246516,
+            "message_offset": 62,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "23ea0200",
+            "assembly": "movih r3, 2",
+            "pseudocode": "r3 = 0x20000"
+          },
+          {
+            "address": 246520,
+            "message_offset": 66,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "63ec38b3",
+            "assembly": "ori r3, r3, 45880",
+            "pseudocode": "r3 = os.memcpy"
+          },
+          {
+            "address": 246524,
+            "message_offset": 70,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call os.memcpy"
+          },
+          {
+            "address": 246526,
+            "message_offset": 72,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246530,
+            "message_offset": 76,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "42ece0c5",
+            "assembly": "ori r2, r2, 50656",
+            "pseudocode": "r2 = dmr.counter"
+          },
+          {
+            "address": 246534,
+            "message_offset": 80,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246538,
+            "message_offset": 84,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246542,
+            "message_offset": 88,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)dmr.counter = 0x0"
+          },
+          {
+            "address": 246544,
+            "message_offset": 90,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246548,
+            "message_offset": 94,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "42ec06c6",
+            "assembly": "ori r2, r2, 50694",
+            "pseudocode": "r2 = 0x3c606"
+          },
+          {
+            "address": 246552,
+            "message_offset": 98,
+            "blocks": [
+              9,
+              10
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246556,
+            "message_offset": 102,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246560,
+            "message_offset": 106,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "60aa",
+            "assembly": "st.h r3, (r2, 0x0)",
+            "pseudocode": "*(u16 *)0x3c606 = 0x0"
+          },
+          {
+            "address": 246562,
+            "message_offset": 108,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "9014",
+            "assembly": "pop r15",
+            "pseudocode": "return to caller"
+          }
+        ]
+      }
+    ],
+    "data_regions": [
+      {
+        "message_offset": 110,
+        "length": 616,
+        "meaning": "GPS resident bytes copied to 0x18006280"
+      }
+    ],
+    "behavior": [
+      "Stage the received code chunk, reset reassembly state, and return."
+    ],
+    "note": "Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source."
+  },
+  "messages": [
+    {
+      "wire_index": 64,
+      "hex": "433000007b12d687d310a116",
+      "ascii": "C0..{.......",
+      "group": false,
+      "response_requested": true,
+      "dpf": 3,
+      "sap": 3,
+      "destination": 123,
+      "source": 1234567,
+      "first_try": true,
+      "declared_blocks": 83,
+      "send_seq": 1,
+      "pad_octets": 0,
+      "resynchronize": false,
+      "fragment_seq": 0,
+      "header_crc16": "a116",
+      "header_crc_ok": true,
+      "blocks": [
+        {
+          "wire_index": 65,
+          "dbsn": 0,
+          "crc9": "0fd",
+          "crc9_ok": true,
+          "hex": "00fd0000000012277e277e00",
+          "data_hex": "0000000012277e277e00",
+          "ascii": ".....'~'~.",
+          "copy_address": "0x0003c2b6",
+          "copy_length": 10,
+          "counter_after": "0x0000000a",
+          "meaning": "application discriminator / APRS-text prefix"
+        },
+        {
+          "wire_index": 66,
+          "dbsn": 1,
+          "crc9": "03f",
+          "crc9_ok": true,
+          "hex": "023f0000000000000000d014",
+          "data_hex": "0000000000000000d014",
+          "ascii": "..........",
+          "copy_address": "0x0003c2c0",
+          "copy_length": 10,
+          "counter_after": "0x00000014",
+          "meaning": "staged payload +0x0..+0x2; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 67,
+          "dbsn": 2,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "041f22ea040042ecc42623ea",
+          "data_hex": "22ea040042ecc42623ea",
+          "ascii": "\"...B..&#.",
+          "copy_address": "0x0003c2ca",
+          "copy_length": 10,
+          "counter_after": "0x0000001e",
+          "meaning": "staged payload +0x2..+0xc; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 68,
+          "dbsn": 3,
+          "crc9": "065",
+          "crc9_ok": true,
+          "hex": "0665000063ec000060b220ea",
+          "data_hex": "000063ec000060b220ea",
+          "ascii": "..c...`. .",
+          "copy_address": "0x0003c2d4",
+          "copy_length": 10,
+          "counter_after": "0x00000028",
+          "meaning": "staged payload +0xc..+0x16; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 69,
+          "dbsn": 4,
+          "crc9": "0f1",
+          "crc9_ok": true,
+          "hex": "08f1001800ec806221ea0300",
+          "data_hex": "001800ec806221ea0300",
+          "ascii": ".....b!...",
+          "copy_address": "0x0003c2de",
+          "copy_length": 10,
+          "counter_after": "0x00000032",
+          "meaning": "staged payload +0x16..+0x20; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 70,
+          "dbsn": 5,
+          "crc9": "068",
+          "crc9_ok": true,
+          "hex": "0a6821ec24c322ea000042ec",
+          "data_hex": "21ec24c322ea000042ec",
+          "ascii": "!.$.\"...B.",
+          "copy_address": "0x0003c2e8",
+          "copy_length": 10,
+          "counter_after": "0x0000003c",
+          "meaning": "staged payload +0x20..+0x2a; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 71,
+          "dbsn": 6,
+          "crc9": "177",
+          "crc9_ok": true,
+          "hex": "0d77680223ea020063ec38b3",
+          "data_hex": "680223ea020063ec38b3",
+          "ascii": "h.#...c.8.",
+          "copy_address": "0x0003c2f2",
+          "copy_length": 10,
+          "counter_after": "0x00000046",
+          "meaning": "staged payload +0x2a..+0x34; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 72,
+          "dbsn": 7,
+          "crc9": "195",
+          "crc9_ok": true,
+          "hex": "0f95cd7b22ea030042ece0c5",
+          "data_hex": "cd7b22ea030042ece0c5",
+          "ascii": ".{\"...B...",
+          "copy_address": "0x0003c2fc",
+          "copy_length": 10,
+          "counter_after": "0x00000050",
+          "meaning": "staged payload +0x34..+0x3e; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 73,
+          "dbsn": 8,
+          "crc9": "026",
+          "crc9_ok": true,
+          "hex": "102623ea000063ec000060b2",
+          "data_hex": "23ea000063ec000060b2",
+          "ascii": "#...c...`.",
+          "copy_address": "0x0003c306",
+          "copy_length": 10,
+          "counter_after": "0x0000005a",
+          "meaning": "staged payload +0x3e..+0x48; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 74,
+          "dbsn": 9,
+          "crc9": "0b2",
+          "crc9_ok": true,
+          "hex": "12b222ea030042ec06c623ea",
+          "data_hex": "22ea030042ec06c623ea",
+          "ascii": "\"...B...#.",
+          "copy_address": "0x0003c310",
+          "copy_length": 10,
+          "counter_after": "0x00000064",
+          "meaning": "staged payload +0x48..+0x52; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 75,
+          "dbsn": 10,
+          "crc9": "11a",
+          "crc9_ok": true,
+          "hex": "151a000063ec000060aa9014",
+          "data_hex": "000063ec000060aa9014",
+          "ascii": "..c...`...",
+          "copy_address": "0x0003c31a",
+          "copy_length": 10,
+          "counter_after": "0x0000006e",
+          "meaning": "staged payload +0x52..+0x5c; GPS resident chunk loader"
+        },
+        {
+          "wire_index": 76,
+          "dbsn": 11,
+          "crc9": "184",
+          "crc9_ok": true,
+          "hex": "178423dc3c004b078f6c6207",
+          "data_hex": "23dc3c004b078f6c6207",
+          "ascii": "#.<.K..lb.",
+          "copy_address": "0x0003c324",
+          "copy_length": 10,
+          "counter_after": "0x00000078",
+          "meaning": "staged payload +0x5c..+0x66; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 77,
+          "dbsn": 12,
+          "crc9": "159",
+          "crc9_ok": true,
+          "hex": "195900006f1000315e1020b3",
+          "data_hex": "00006f1000315e1020b3",
+          "ascii": "..o..1^. .",
+          "copy_address": "0x0003c32e",
+          "copy_length": 10,
+          "counter_after": "0x00000082",
+          "meaning": "staged payload +0x66..+0x70; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 78,
+          "dbsn": 13,
+          "crc9": "068",
+          "crc9_ok": true,
+          "hex": "1a6803238e64fd0b6c105c10",
+          "data_hex": "03238e64fd0b6c105c10",
+          "ascii": ".#.d..l.\\.",
+          "copy_address": "0x0003c338",
+          "copy_length": 10,
+          "counter_after": "0x0000008c",
+          "meaning": "staged payload +0x70..+0x7a; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 79,
+          "dbsn": 14,
+          "crc9": "0aa",
+          "crc9_ok": true,
+          "hex": "1caa40b302eaa0f042c40249",
+          "data_hex": "40b302eaa0f042c40249",
+          "ascii": "@.....B..I",
+          "copy_address": "0x0003c342",
+          "copy_length": 10,
+          "counter_after": "0x00000096",
+          "meaning": "staged payload +0x7a..+0x84; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 80,
+          "dbsn": 15,
+          "crc9": "08e",
+          "crc9_ok": true,
+          "hex": "1e8e439242b302ea20cf42c4",
+          "data_hex": "439242b302ea20cf42c4",
+          "ascii": "C.B... .B.",
+          "copy_address": "0x0003c34c",
+          "copy_length": 10,
+          "counter_after": "0x000000a0",
+          "meaning": "staged payload +0x84..+0x8e; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 81,
+          "dbsn": 16,
+          "crc9": "00d",
+          "crc9_ok": true,
+          "hex": "200d024954924cb302ea8026",
+          "data_hex": "024954924cb302ea8026",
+          "ascii": ".IT.L....&",
+          "copy_address": "0x0003c356",
+          "copy_length": 10,
+          "counter_after": "0x000000aa",
+          "meaning": "staged payload +0x8e..+0x98; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 82,
+          "dbsn": 17,
+          "crc9": "139",
+          "crc9_ok": true,
+          "hex": "2339b23a549242e42b0141b3",
+          "data_hex": "b23a549242e42b0141b3",
+          "ascii": ".:T.B.+.A.",
+          "copy_address": "0x0003c360",
+          "copy_length": 10,
+          "counter_after": "0x000000b4",
+          "meaning": "staged payload +0x98..+0xa2; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 83,
+          "dbsn": 18,
+          "crc9": "097",
+          "crc9_ok": true,
+          "hex": "24973c780070001884d80103",
+          "data_hex": "3c780070001884d80103",
+          "ascii": "<x.p......",
+          "copy_address": "0x0003c36a",
+          "copy_length": 10,
+          "counter_after": "0x000000be",
+          "meaning": "staged payload +0xa2..+0xac; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 84,
+          "dbsn": 19,
+          "crc9": "1a9",
+          "crc9_ok": true,
+          "hex": "27a9cc160103403302039880",
+          "data_hex": "cc160103403302039880",
+          "ascii": "....@3....",
+          "copy_address": "0x0003c374",
+          "copy_length": 10,
+          "counter_after": "0x000000c8",
+          "meaning": "staged payload +0xac..+0xb6; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 85,
+          "dbsn": 20,
+          "crc9": "0c8",
+          "crc9_ok": true,
+          "hex": "28c80503ccb905032c700018",
+          "data_hex": "0503ccb905032c700018",
+          "ascii": "......,p..",
+          "copy_address": "0x0003c37e",
+          "copy_length": 10,
+          "counter_after": "0x000000d2",
+          "meaning": "staged payload +0xb6..+0xc0; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 86,
+          "dbsn": 21,
+          "crc9": "15f",
+          "crc9_ok": true,
+          "hex": "2b5f4cdf0103cc640500b71d",
+          "data_hex": "4cdf0103cc640500b71d",
+          "ascii": "L....d....",
+          "copy_address": "0x0003c388",
+          "copy_length": 10,
+          "counter_after": "0x000000dc",
+          "meaning": "staged payload +0xc0..+0xca; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 87,
+          "dbsn": 22,
+          "crc9": "1b9",
+          "crc9_ok": true,
+          "hex": "2db9c1043c700018dc700018",
+          "data_hex": "c1043c700018dc700018",
+          "ascii": "..<p...p..",
+          "copy_address": "0x0003c392",
+          "copy_length": 10,
+          "counter_after": "0x000000e6",
+          "meaning": "staged payload +0xca..+0xd4; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 88,
+          "dbsn": 23,
+          "crc9": "039",
+          "crc9_ok": true,
+          "hex": "2e39e67000180c3a0203a4d0",
+          "data_hex": "e67000180c3a0203a4d0",
+          "ascii": ".p...:....",
+          "copy_address": "0x0003c39c",
+          "copy_length": 10,
+          "counter_after": "0x000000f0",
+          "meaning": "staged payload +0xd4..+0xde; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 89,
+          "dbsn": 24,
+          "crc9": "18e",
+          "crc9_ok": true,
+          "hex": "318e0003798c0300e8700018",
+          "data_hex": "0003798c0300e8700018",
+          "ascii": "..y....p..",
+          "copy_address": "0x0003c3a6",
+          "copy_length": 10,
+          "counter_after": "0x000000fa",
+          "meaning": "staged payload +0xde..+0xe8; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 90,
+          "dbsn": 25,
+          "crc9": "136",
+          "crc9_ok": true,
+          "hex": "33364750533103ea8026b23b",
+          "data_hex": "4750533103ea8026b23b",
+          "ascii": "GPS1...&.;",
+          "copy_address": "0x0003c3b0",
+          "copy_length": 10,
+          "counter_after": "0x00000104",
+          "meaning": "staged payload +0xe8..+0xf2; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 91,
+          "dbsn": 26,
+          "crc9": "06f",
+          "crc9_ok": true,
+          "hex": "346f4713749300ea60f840c4",
+          "data_hex": "4713749300ea60f840c4",
+          "ascii": "G.t...`.@.",
+          "copy_address": "0x0003c3ba",
+          "copy_length": 10,
+          "counter_after": "0x0000010e",
+          "meaning": "staged payload +0xf2..+0xfc; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 92,
+          "dbsn": 27,
+          "crc9": "08d",
+          "crc9_ok": true,
+          "hex": "368d004965b237908cea6400",
+          "data_hex": "004965b237908cea6400",
+          "ascii": ".Ie.7...d.",
+          "copy_address": "0x0003c3c4",
+          "copy_length": 10,
+          "counter_after": "0x00000118",
+          "meaning": "staged payload +0xfc..+0x106; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 93,
+          "dbsn": 28,
+          "crc9": "123",
+          "crc9_ok": true,
+          "hex": "39230667c10818904264be08",
+          "data_hex": "0667c10818904264be08",
+          "ascii": ".g....Bd..",
+          "copy_address": "0x0003c3ce",
+          "copy_length": 10,
+          "counter_after": "0x00000122",
+          "meaning": "staged payload +0x106..+0x110; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 94,
+          "dbsn": 29,
+          "crc9": "181",
+          "crc9_ok": true,
+          "hex": "3b81d314289221e915002192",
+          "data_hex": "d314289221e915002192",
+          "ascii": "..(.!...!.",
+          "copy_address": "0x0003c3d8",
+          "copy_length": 10,
+          "counter_after": "0x0000012c",
+          "meaning": "staged payload +0x110..+0x11a; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 95,
+          "dbsn": 30,
+          "crc9": "1f8",
+          "crc9_ok": true,
+          "hex": "3df8255b81e9110001eac0f1",
+          "data_hex": "255b81e9110001eac0f1",
+          "ascii": "%[........",
+          "copy_address": "0x0003c3e2",
+          "copy_length": 10,
+          "counter_after": "0x00000136",
+          "meaning": "staged payload +0x11a..+0x124; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 96,
+          "dbsn": 31,
+          "crc9": "1b4",
+          "crc9_ok": true,
+          "hex": "3fb441c401491e9120e90a00",
+          "data_hex": "41c401491e9120e90a00",
+          "ascii": "A..I.. ...",
+          "copy_address": "0x0003c3ec",
+          "copy_length": 10,
+          "counter_after": "0x00000140",
+          "meaning": "staged payload +0x124..+0x12e; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 97,
+          "dbsn": 32,
+          "crc9": "1e1",
+          "crc9_ok": true,
+          "hex": "41e13f9121e9070023e4db05",
+          "data_hex": "3f9121e9070023e4db05",
+          "ascii": "?.!...#...",
+          "copy_address": "0x0003c3f6",
+          "copy_length": 10,
+          "counter_after": "0x0000014a",
+          "meaning": "staged payload +0x12e..+0x138; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 98,
+          "dbsn": 33,
+          "crc9": "19d",
+          "crc9_ok": true,
+          "hex": "439d21b2013128b294124894",
+          "data_hex": "21b2013128b294124894",
+          "ascii": "!..1(...H.",
+          "copy_address": "0x0003c400",
+          "copy_length": 10,
+          "counter_after": "0x00000154",
+          "meaning": "staged payload +0x138..+0x142; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 99,
+          "dbsn": 34,
+          "crc9": "086",
+          "crc9_ok": true,
+          "hex": "4486423a7a0849946a944323",
+          "data_hex": "423a7a0849946a944323",
+          "ascii": "B:z.I.j.C#",
+          "copy_address": "0x0003c40a",
+          "copy_length": 10,
+          "counter_after": "0x0000015e",
+          "meaning": "staged payload +0x142..+0x14c; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 100,
+          "dbsn": 35,
+          "crc9": "035",
+          "crc9_ok": true,
+          "hex": "4635c864040c033368b49314",
+          "data_hex": "c864040c033368b49314",
+          "ascii": ".d...3h...",
+          "copy_address": "0x0003c414",
+          "copy_length": 10,
+          "counter_after": "0x00000168",
+          "meaning": "staged payload +0x14c..+0x156; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 101,
+          "dbsn": 36,
+          "crc9": "09a",
+          "crc9_ok": true,
+          "hex": "489a20ea010000e48b01c17b",
+          "data_hex": "20ea010000e48b01c17b",
+          "ascii": " ........{",
+          "copy_address": "0x0003c41e",
+          "copy_length": 10,
+          "counter_after": "0x00000172",
+          "meaning": "staged payload +0x156..+0x160; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 102,
+          "dbsn": 37,
+          "crc9": "049",
+          "crc9_ok": true,
+          "hex": "4a49436d0d12c17b00e96200",
+          "data_hex": "436d0d12c17b00e96200",
+          "ascii": "Cm...{..b.",
+          "copy_address": "0x0003c428",
+          "copy_length": 10,
+          "counter_after": "0x0000017c",
+          "meaning": "staged payload +0x160..+0x16a; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 103,
+          "dbsn": 38,
+          "crc9": "152",
+          "crc9_ok": true,
+          "hex": "4d5269943f32c86423e43f10",
+          "data_hex": "69943f32c86423e43f10",
+          "ascii": "i.?2.d#.?.",
+          "copy_address": "0x0003c432",
+          "copy_length": 10,
+          "counter_after": "0x00000186",
+          "meaning": "staged payload +0x16a..+0x174; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 104,
+          "dbsn": 39,
+          "crc9": "129",
+          "crc9_ok": true,
+          "hex": "4f293f08432b033248644208",
+          "data_hex": "3f08432b033248644208",
+          "ascii": "?.C+.2HdB.",
+          "copy_address": "0x0003c43c",
+          "copy_length": 10,
+          "counter_after": "0x00000190",
+          "meaning": "staged payload +0x174..+0x17e; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 105,
+          "dbsn": 40,
+          "crc9": "027",
+          "crc9_ok": true,
+          "hex": "502707320cea0a0043a00c7f",
+          "data_hex": "07320cea0a0043a00c7f",
+          "ascii": ".2....C...",
+          "copy_address": "0x0003c446",
+          "copy_length": 10,
+          "counter_after": "0x0000019a",
+          "meaning": "staged payload +0x17e..+0x188; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 106,
+          "dbsn": 41,
+          "crc9": "092",
+          "crc9_ok": true,
+          "hex": "52924412086300324b6c0fea",
+          "data_hex": "4412086300324b6c0fea",
+          "ascii": "D..c.2Kl..",
+          "copy_address": "0x0003c450",
+          "copy_length": 10,
+          "counter_after": "0x000001a4",
+          "meaning": "staged payload +0x188..+0x192; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 107,
+          "dbsn": 42,
+          "crc9": "05d",
+          "crc9_ok": true,
+          "hex": "545d560001eb4f002f0861c4",
+          "data_hex": "560001eb4f002f0861c4",
+          "ascii": "V...O./.a.",
+          "copy_address": "0x0003c45a",
+          "copy_length": 10,
+          "counter_after": "0x000001ae",
+          "meaning": "staged payload +0x192..+0x19c; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 108,
+          "dbsn": 43,
+          "crc9": "099",
+          "crc9_ok": true,
+          "hex": "56994d48706321c48624add9",
+          "data_hex": "4d48706321c48624add9",
+          "ascii": "MHpc!..$..",
+          "copy_address": "0x0003c464",
+          "copy_length": 10,
+          "counter_after": "0x000001b8",
+          "meaning": "staged payload +0x19c..+0x1a6; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 109,
+          "dbsn": 44,
+          "crc9": "1b2",
+          "crc9_ok": true,
+          "hex": "59b20000747786e407205273",
+          "data_hex": "0000747786e407205273",
+          "ascii": "..tw... Rs",
+          "copy_address": "0x0003c46e",
+          "copy_length": 10,
+          "counter_after": "0x000001c2",
+          "meaning": "staged payload +0x1a6..+0x1b0; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 110,
+          "dbsn": 45,
+          "crc9": "0cc",
+          "crc9_ok": true,
+          "hex": "5acc8de4012002c54d483665",
+          "data_hex": "8de4012002c54d483665",
+          "ascii": "... ..MH6e",
+          "copy_address": "0x0003c478",
+          "copy_length": 10,
+          "counter_after": "0x000001cc",
+          "meaning": "staged payload +0x1b0..+0x1ba; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 111,
+          "dbsn": 46,
+          "crc9": "0f7",
+          "crc9_ok": true,
+          "hex": "5cf7c85a46e4ff21030c42e4",
+          "data_hex": "c85a46e4ff21030c42e4",
+          "ascii": ".ZF..!..B.",
+          "copy_address": "0x0003c482",
+          "copy_length": 10,
+          "counter_after": "0x000001d6",
+          "meaning": "staged payload +0x1ba..+0x1c4; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 112,
+          "dbsn": 47,
+          "crc9": "0d4",
+          "crc9_ok": true,
+          "hex": "5ed45940002141eb5700e40b",
+          "data_hex": "5940002141eb5700e40b",
+          "ascii": "Y@.!A.W...",
+          "copy_address": "0x0003c48c",
+          "copy_length": 10,
+          "counter_after": "0x000001e0",
+          "meaning": "staged payload +0x1c4..+0x1ce; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 113,
+          "dbsn": 48,
+          "crc9": "041",
+          "crc9_ok": true,
+          "hex": "604122e40f414849cc60c86c",
+          "data_hex": "22e40f414849cc60c86c",
+          "ascii": "\"..AHI.`.l",
+          "copy_address": "0x0003c496",
+          "copy_length": 10,
+          "counter_after": "0x000001ea",
+          "meaning": "staged payload +0x1ce..+0x1d8; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 114,
+          "dbsn": 49,
+          "crc9": "132",
+          "crc9_ok": true,
+          "hex": "633265a026a05a5800336cc4",
+          "data_hex": "65a026a05a5800336cc4",
+          "ascii": "e.&.ZX.3l.",
+          "copy_address": "0x0003c4a0",
+          "copy_length": 10,
+          "counter_after": "0x000001f4",
+          "meaning": "staged payload +0x1d8..+0x1e2; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 115,
+          "dbsn": 50,
+          "crc9": "07f",
+          "crc9_ok": true,
+          "hex": "647f210000234a3b208120a2",
+          "data_hex": "210000234a3b208120a2",
+          "ascii": "!..#J; . .",
+          "copy_address": "0x0003c4aa",
+          "copy_length": 10,
+          "counter_after": "0x000001fe",
+          "meaning": "staged payload +0x1e2..+0x1ec; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 116,
+          "dbsn": 51,
+          "crc9": "19d",
+          "crc9_ok": true,
+          "hex": "679d0022f90b17040033c207",
+          "data_hex": "0022f90b17040033c207",
+          "ascii": ".\".....3..",
+          "copy_address": "0x0003c4b4",
+          "copy_length": 10,
+          "counter_after": "0x00000208",
+          "meaning": "staged payload +0x1ec..+0x1f6; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 117,
+          "dbsn": 52,
+          "crc9": "013",
+          "crc9_ok": true,
+          "hex": "68132fc48d00a3c54d40d907",
+          "data_hex": "2fc48d00a3c54d40d907",
+          "ascii": "/.....M@..",
+          "copy_address": "0x0003c4be",
+          "copy_length": 10,
+          "counter_after": "0x00000212",
+          "meaning": "staged payload +0x1f6..+0x200; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 118,
+          "dbsn": 53,
+          "crc9": "06e",
+          "crc9_ok": true,
+          "hex": "6a6e063363a0525800338cea",
+          "data_hex": "063363a0525800338cea",
+          "ascii": ".3c.RX.3..",
+          "copy_address": "0x0003c4c8",
+          "copy_length": 10,
+          "counter_after": "0x0000021c",
+          "meaning": "staged payload +0x200..+0x20a; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 119,
+          "dbsn": 54,
+          "crc9": "19a",
+          "crc9_ok": true,
+          "hex": "6d9a21006cc4210000234c3b",
+          "data_hex": "21006cc4210000234c3b",
+          "ascii": "!.l.!..#L;",
+          "copy_address": "0x0003c4d2",
+          "copy_length": 10,
+          "counter_after": "0x00000226",
+          "meaning": "staged payload +0x20a..+0x214; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 120,
+          "dbsn": 55,
+          "crc9": "130",
+          "crc9_ok": true,
+          "hex": "6f3021d8dc0020a20022f80b",
+          "data_hex": "21d8dc0020a20022f80b",
+          "ascii": "!... ..\"..",
+          "copy_address": "0x0003c4dc",
+          "copy_length": 10,
+          "counter_after": "0x00000230",
+          "meaning": "staged payload +0x214..+0x21e; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 121,
+          "dbsn": 56,
+          "crc9": "06f",
+          "crc9_ok": true,
+          "hex": "706f6011cd7b5b1069920023",
+          "data_hex": "6011cd7b5b1069920023",
+          "ascii": "`..{[.i..#",
+          "copy_address": "0x0003c4e6",
+          "copy_length": 10,
+          "counter_after": "0x0000023a",
+          "meaning": "staged payload +0x21e..+0x228; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 122,
+          "dbsn": 57,
+          "crc9": "1f3",
+          "crc9_ok": true,
+          "hex": "73f369b2176c23ea010063e4",
+          "data_hex": "69b2176c23ea010063e4",
+          "ascii": "i..l#...c.",
+          "copy_address": "0x0003c4f0",
+          "copy_length": 10,
+          "counter_after": "0x00000244",
+          "meaning": "staged payload +0x228..+0x232; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 123,
+          "dbsn": 58,
+          "crc9": "0d4",
+          "crc9_ok": true,
+          "hex": "74d49b01cd7b8f074894433a",
+          "data_hex": "9b01cd7b8f074894433a",
+          "ascii": "...{..H.C:",
+          "copy_address": "0x0003c4fa",
+          "copy_length": 10,
+          "counter_after": "0x0000024e",
+          "meaning": "staged payload +0x232..+0x23c; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 124,
+          "dbsn": 59,
+          "crc9": "162",
+          "crc9_ok": true,
+          "hex": "7762100802eac0f142c40249",
+          "data_hex": "100802eac0f142c40249",
+          "ascii": "......B..I",
+          "copy_address": "0x0003c504",
+          "copy_length": 10,
+          "counter_after": "0x00000258",
+          "meaning": "staged payload +0x23c..+0x246; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 125,
+          "dbsn": 60,
+          "crc9": "0aa",
+          "crc9_ok": true,
+          "hex": "78aa3e9221e90a005f9222e9",
+          "data_hex": "3e9221e90a005f9222e9",
+          "ascii": ">.!..._.\".",
+          "copy_address": "0x0003c50e",
+          "copy_length": 10,
+          "counter_after": "0x00000262",
+          "meaning": "staged payload +0x246..+0x250; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 126,
+          "dbsn": 61,
+          "crc9": "0d9",
+          "crc9_ok": true,
+          "hex": "7ad90700043248b443e43100",
+          "data_hex": "0700043248b443e43100",
+          "ascii": "...2H.C.1.",
+          "copy_address": "0x0003c518",
+          "copy_length": 10,
+          "counter_after": "0x0000026c",
+          "meaning": "staged payload +0x250..+0x25a; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 127,
+          "dbsn": 62,
+          "crc9": "18e",
+          "crc9_ok": true,
+          "hex": "7d8e4db44c1028924139080c",
+          "data_hex": "4db44c1028924139080c",
+          "ascii": "M.L.(.A9..",
+          "copy_address": "0x0003c522",
+          "copy_length": 10,
+          "counter_after": "0x00000276",
+          "meaning": "staged payload +0x25a..+0x264; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 128,
+          "dbsn": 63,
+          "crc9": "046",
+          "crc9_ok": true,
+          "hex": "7e4628924439760b4d92ca60",
+          "data_hex": "28924439760b4d92ca60",
+          "ascii": "(.D9v.M..`",
+          "copy_address": "0x0003c52c",
+          "copy_length": 10,
+          "counter_after": "0x00000280",
+          "meaning": "staged payload +0x264..+0x26e; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 129,
+          "dbsn": 64,
+          "crc9": "028",
+          "crc9_ok": true,
+          "hex": "802883e973ff03eae0f843c4",
+          "data_hex": "83e973ff03eae0f843c4",
+          "ascii": "..s.....C.",
+          "copy_address": "0x0003c536",
+          "copy_length": 10,
+          "counter_after": "0x0000028a",
+          "meaning": "staged payload +0x26e..+0x278; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 130,
+          "dbsn": 65,
+          "crc9": "0c5",
+          "crc9_ok": true,
+          "hex": "82c503495e9322e96cff4810",
+          "data_hex": "03495e9322e96cff4810",
+          "ascii": ".I^.\".l.H.",
+          "copy_address": "0x0003c540",
+          "copy_length": 10,
+          "counter_after": "0x00000294",
+          "meaning": "staged payload +0x278..+0x282; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 131,
+          "dbsn": 66,
+          "crc9": "0e7",
+          "crc9_ok": true,
+          "hex": "84e704305eb36810d6073c78",
+          "data_hex": "04305eb36810d6073c78",
+          "ascii": ".0^.h...<x",
+          "copy_address": "0x0003c54a",
+          "copy_length": 10,
+          "counter_after": "0x0000029e",
+          "meaning": "staged payload +0x282..+0x28c; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 132,
+          "dbsn": 67,
+          "crc9": "189",
+          "crc9_ok": true,
+          "hex": "878900700018d4eadb001094",
+          "data_hex": "00700018d4eadb001094",
+          "ascii": ".p........",
+          "copy_address": "0x0003c554",
+          "copy_length": 10,
+          "counter_after": "0x000002a8",
+          "meaning": "staged payload +0x28c..+0x296; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 133,
+          "dbsn": 68,
+          "crc9": "086",
+          "crc9_ok": true,
+          "hex": "888602033c70001874940203",
+          "data_hex": "02033c70001874940203",
+          "ascii": "..<p..t...",
+          "copy_address": "0x0003c55e",
+          "copy_length": 10,
+          "counter_after": "0x000002b2",
+          "meaning": "staged payload +0x296..+0x2a0; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 134,
+          "dbsn": 69,
+          "crc9": "035",
+          "crc9_ok": true,
+          "hex": "8a3500600500a05505032447",
+          "data_hex": "00600500a05505032447",
+          "ascii": ".`...U..$G",
+          "copy_address": "0x0003c568",
+          "copy_length": 10,
+          "counter_after": "0x000002bc",
+          "meaning": "staged payload +0x2a0..+0x2aa; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 135,
+          "dbsn": 70,
+          "crc9": "14f",
+          "crc9_ok": true,
+          "hex": "8d4f505458542c30312c3031",
+          "data_hex": "505458542c30312c3031",
+          "ascii": "PTXT,01,01",
+          "copy_address": "0x0003c572",
+          "copy_length": 10,
+          "counter_after": "0x000002c6",
+          "meaning": "staged payload +0x2aa..+0x2b4; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 136,
+          "dbsn": 71,
+          "crc9": "1d6",
+          "crc9_ok": true,
+          "hex": "8fd62c30322c4e4f20464958",
+          "data_hex": "2c30322c4e4f20464958",
+          "ascii": ",02,NO FIX",
+          "copy_address": "0x0003c57c",
+          "copy_length": 10,
+          "counter_after": "0x000002d0",
+          "meaning": "staged payload +0x2b4..+0x2be; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 137,
+          "dbsn": 72,
+          "crc9": "025",
+          "crc9_ok": true,
+          "hex": "90252a33420d0a0000000000",
+          "data_hex": "2a33420d0a0000000000",
+          "ascii": "*3B.......",
+          "copy_address": "0x0003c586",
+          "copy_length": 10,
+          "counter_after": "0x000002da",
+          "meaning": "staged payload +0x2be..+0x2c4; GPS resident bytes copied to 0x18006280"
+        },
+        {
+          "wire_index": 138,
+          "dbsn": 73,
+          "crc9": "1fd",
+          "crc9_ok": true,
+          "hex": "93fd00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c590",
+          "copy_length": 10,
+          "counter_after": "0x000002e4",
+          "meaning": ""
+        },
+        {
+          "wire_index": 139,
+          "dbsn": 74,
+          "crc9": "116",
+          "crc9_ok": true,
+          "hex": "951600000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c59a",
+          "copy_length": 10,
+          "counter_after": "0x000002ee",
+          "meaning": ""
+        },
+        {
+          "wire_index": 140,
+          "dbsn": 75,
+          "crc9": "14f",
+          "crc9_ok": true,
+          "hex": "974f00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5a4",
+          "copy_length": 10,
+          "counter_after": "0x000002f8",
+          "meaning": ""
+        },
+        {
+          "wire_index": 141,
+          "dbsn": 76,
+          "crc9": "04d",
+          "crc9_ok": true,
+          "hex": "984db766cfb7000000000000",
+          "data_hex": "b766cfb7000000000000",
+          "ascii": ".f........",
+          "copy_address": "0x0003c5ae",
+          "copy_length": 10,
+          "counter_after": "0x00000302",
+          "meaning": "CRC32 fixup"
+        },
+        {
+          "wire_index": 142,
+          "dbsn": 77,
+          "crc9": "099",
+          "crc9_ok": true,
+          "hex": "9a9900000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5b8",
+          "copy_length": 10,
+          "counter_after": "0x0000030c",
+          "meaning": ""
+        },
+        {
+          "wire_index": 143,
+          "dbsn": 78,
+          "crc9": "072",
+          "crc9_ok": true,
+          "hex": "9c7200000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5c2",
+          "copy_length": 10,
+          "counter_after": "0x00000316",
+          "meaning": ""
+        },
+        {
+          "wire_index": 144,
+          "dbsn": 79,
+          "crc9": "02b",
+          "crc9_ok": true,
+          "hex": "9e2b00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5cc",
+          "copy_length": 10,
+          "counter_after": "0x00000320",
+          "meaning": ""
+        },
+        {
+          "wire_index": 145,
+          "dbsn": 80,
+          "crc9": "017",
+          "crc9_ok": true,
+          "hex": "a01700000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5d6",
+          "copy_length": 10,
+          "counter_after": "0x0000032a",
+          "meaning": ""
+        },
+        {
+          "wire_index": 146,
+          "dbsn": 81,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "a21f04640000000000000000",
+          "data_hex": "04640000000000000000",
+          "ascii": ".d........",
+          "copy_address": "0x0003c5e0",
+          "copy_length": 10,
+          "overwritten_counter": "0x00006404",
+          "counter_after": "0x0000640e",
+          "meaning": "chosen copy offset; adjacent reassembly bytes"
+        },
+        {
+          "wire_index": 147,
+          "dbsn": 82,
+          "crc9": "18c",
+          "crc9_ok": true,
+          "hex": "a58cc8c20300000000000000",
+          "data_hex": "c8c20300000000000000",
+          "ascii": "..........",
+          "copy_address": "0x000426c4",
+          "copy_length": 10,
+          "counter_after": "0x00006418",
+          "meaning": "callback pointer; specified neighboring bytes / message CRC32"
+        }
+      ],
+      "sequential": true,
+      "payload_sha256": "357ef68e4b404b4bc7170218a656626327e86feb8ddcbe359725a0447ee01d77",
+      "complete": true,
+      "payload_crc32_ok": true
+    }
+  ],
+  "passed": true
+}

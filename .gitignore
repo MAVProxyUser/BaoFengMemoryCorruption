@@ -1,0 +1,6 @@
+.venv/
+dependencies/
+runs/
+__pycache__/
+*.pyc
+*.sc16q11

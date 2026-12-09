@@ -1,0 +1,7 @@
+{
+  "boundary": "native stock .049 RFIC register writes under QEMU",
+  "cue_sets_tx_mute": true,
+  "unmute_after_cue": true,
+  "channel7_modem_output": true,
+  "passed": true
+}

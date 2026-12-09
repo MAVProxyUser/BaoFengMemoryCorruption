@@ -1,0 +1,23 @@
+{
+  "source_capture": "proofs/hotmic/rf-capture",
+  "source_sha256": "5608cc7742e30fc97e426657e5e276ec79e0ef8e0dbfadac6c1d80efa0c431e5",
+  "source_interval_seconds": [
+    14.2,
+    60.0
+  ],
+  "channel_hz": 145525000,
+  "intermediate_sample_rate": 64000,
+  "output_sample_rate": 48000,
+  "estimated_carrier_offset_hz": 851.3575699481083,
+  "discriminator_scale_pcm_per_hz": 5,
+  "active_deviation_percentiles_hz": [
+    -2677.535512293382,
+    -2059.8918239846084,
+    -1014.3890697352379,
+    303.6475562101365,
+    937.0920751704981,
+    1785.3292980286574,
+    2150.5774839464316
+  ],
+  "note": "discriminator.wav has no speech de-emphasis; fm-listen.wav is an analog-listening aid, not a DMR voice decode."
+}

@@ -1,0 +1,157 @@
+Plan: payloads/gps-return-049/activate/plan.json
+SHA256 frames12: cdfd28ab59980ff5b3415d6d32044f6bdebbb09d2c869f8e3476b219451c4656
+CC=1 acquisition=64 target=0x000426c4 stage=0x0003c2c8 bytes=144
+Confirmed-data header (12 decoded bytes):
+  +00 GI:7 A:6 reserved:5 PAD[4]:4 DPF:3..0
+  +01 SAP:7..4 PAD[3:0]:3..0
+  +02..04 destination ID (big-endian u24)
+  +05..07 source ID (big-endian u24)
+  +08 F:7 blocks-to-follow:6..0
+  +09 resynchronize:7 send-sequence:6..4 fragment-sequence:3..0
+  +10..11 CRC16 (big-endian, confirmed-data mask 0x3333)
+Confirmed half-rate block: +00 DBSN:7..1 CRC9[8]:0; +01 CRC9[7:0]; +02..11 data[10].
+Message 0: 433000007b12d687d3209745 |C0..{.... .E|
+  DPF=3 SAP=3 GI=0 A=1 DST=123 SRC=1234567 F=1 NB=83 SEQ=2 PAD=0 RESYNC=0 FRAG=0 CRC16=9745 valid=True
+  complete=True CRC32=True payloadSHA256=ba699921fb3f19bb18ff9a5e540f80c48f8cc6fc71a4dc15cb825a535d01ed12
+  DBSN wire CRC9  twelve-byte record                 |data ASCII| copy address / result
+    0   65 0fd 00 fd 00 00 00 00 12 27 7e 27 7e 00 |.....'~'~.| 0x0003c2b6 next-offset=0x0000000a ; application discriminator / APRS-text prefix
+    1   66 123 03 23 00 00 00 00 00 00 00 00 d1 14 |..........| 0x0003c2c0 next-offset=0x00000014 ; staged payload +0x0..+0x2; hash-guarded GPS activation
+    2   67 1e7 05 e7 02 ea 03 c0 a2 c5 02 49 3c 10 |.......I<.| 0x0003c2ca next-offset=0x0000001e ; staged payload +0x2..+0xc; hash-guarded GPS activation
+    3   68 13e 07 3e 2c ea 00 01 8c e5 92 01 1a 10 |,.........| 0x0003c2d4 next-offset=0x00000028 ; staged payload +0xc..+0x16; hash-guarded GPS activation
+    4   69 115 09 15 60 82 00 22 cc 74 0a 64 c5 6c |`..".t.d.l| 0x0003c2de next-offset=0x00000032 ; staged payload +0x16..+0x20; hash-guarded GPS activation
+    5   70 106 0b 06 83 c5 21 84 f9 0b 01 ea 60 f1 |..!.....`.| 0x0003c2e8 next-offset=0x0000003c ; staged payload +0x20..+0x2a; hash-guarded GPS activation
+    6   71 0e8 0c e8 41 c4 01 49 04 ea 80 26 b2 3c |A..I...&.<| 0x0003c2f2 next-offset=0x00000046 ; staged payload +0x2a..+0x34; hash-guarded GPS activation
+    7   72 1aa 0f aa 00 32 51 b4 58 b1 01 ea 80 f1 |.2Q.X.....| 0x0003c2fc next-offset=0x00000050 ; staged payload +0x34..+0x3e; hash-guarded GPS activation
+    8   73 1df 11 df 41 c4 01 49 43 a9 4f 10 30 10 |A..IC.O.0.| 0x0003c306 next-offset=0x0000005a ; staged payload +0x3e..+0x48; hash-guarded GPS activation
+    9   74 1a3 13 a3 22 b2 50 10 8e 64 14 08 9d 32 |".P..d...2| 0x0003c310 next-offset=0x00000064 ; staged payload +0x48..+0x52; hash-guarded GPS activation
+   10   75 1af 15 af ac 30 43 42 01 ea 03 c0 a1 c5 |.0CB......| 0x0003c31a next-offset=0x0000006e ; staged payload +0x52..+0x5c; hash-guarded GPS activation
+   11   76 169 17 69 01 49 0b 40 03 ea 38 b3 b1 3b |.I.@..8..;| 0x0003c324 next-offset=0x00000078 ; staged payload +0x5c..+0x66; hash-guarded GPS activation
+   12   77 06e 18 6e cd 7b 69 10 cd 7b 03 ea 62 ac |.{i..{..b.| 0x0003c32e next-offset=0x00000082 ; staged payload +0x66..+0x70; hash-guarded GPS activation
+   13   78 16f 1b 6f 63 c4 03 49 71 b4 91 14 c5 9d |c..Iq.....| 0x0003c338 next-offset=0x0000008c ; staged payload +0x70..+0x7a; hash-guarded GPS activation
+   14   79 04c 1c 4c 1c 81 e8 64 00 18 80 0a 00 18 |...d......| 0x0003c342 next-offset=0x00000096 ; staged payload +0x7a..+0x84; hash-guarded GPS activation
+   15   80 1a4 1f a4 2c b7 02 03 40 40 a0 4c 8c 62 |,...@@.L.b| 0x0003c34c next-offset=0x000000a0 ; staged payload +0x84..+0x8e; hash-guarded GPS activation
+   16   81 014 20 14 05 00 00 00 00 00 00 00 00 00 |..........| 0x0003c356 next-offset=0x000000aa ; staged payload +0x8e..+0x90; hash-guarded GPS activation
+   17   82 074 22 74 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c360 next-offset=0x000000b4
+   18   83 09f 24 9f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c36a next-offset=0x000000be
+   19   84 0c6 26 c6 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c374 next-offset=0x000000c8
+   20   85 149 29 49 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c37e next-offset=0x000000d2
+   21   86 110 2b 10 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c388 next-offset=0x000000dc
+   22   87 1fb 2d fb 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c392 next-offset=0x000000e6
+   23   88 1a2 2f a2 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c39c next-offset=0x000000f0
+   24   89 0bc 30 bc 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3a6 next-offset=0x000000fa
+   25   90 0e5 32 e5 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3b0 next-offset=0x00000104
+   26   91 00e 34 0e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ba next-offset=0x0000010e
+   27   92 057 36 57 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3c4 next-offset=0x00000118
+   28   93 1d8 39 d8 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ce next-offset=0x00000122
+   29   94 181 3b 81 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3d8 next-offset=0x0000012c
+   30   95 16a 3d 6a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3e2 next-offset=0x00000136
+   31   96 133 3f 33 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3ec next-offset=0x00000140
+   32   97 112 41 12 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c3f6 next-offset=0x0000014a
+   33   98 14b 43 4b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c400 next-offset=0x00000154
+   34   99 1a0 45 a0 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c40a next-offset=0x0000015e
+   35  100 1f9 47 f9 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c414 next-offset=0x00000168
+   36  101 076 48 76 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c41e next-offset=0x00000172
+   37  102 02f 4a 2f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c428 next-offset=0x0000017c
+   38  103 0c4 4c c4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c432 next-offset=0x00000186
+   39  104 09d 4e 9d 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c43c next-offset=0x00000190
+   40  105 183 51 83 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c446 next-offset=0x0000019a
+   41  106 1da 53 da 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c450 next-offset=0x000001a4
+   42  107 131 55 31 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c45a next-offset=0x000001ae
+   43  108 168 57 68 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c464 next-offset=0x000001b8
+   44  109 0e7 58 e7 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c46e next-offset=0x000001c2
+   45  110 0be 5a be 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c478 next-offset=0x000001cc
+   46  111 055 5c 55 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c482 next-offset=0x000001d6
+   47  112 00c 5e 0c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c48c next-offset=0x000001e0
+   48  113 030 60 30 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c496 next-offset=0x000001ea
+   49  114 069 62 69 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4a0 next-offset=0x000001f4
+   50  115 082 64 82 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4aa next-offset=0x000001fe
+   51  116 0db 66 db 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4b4 next-offset=0x00000208
+   52  117 154 69 54 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4be next-offset=0x00000212
+   53  118 10d 6b 0d 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4c8 next-offset=0x0000021c
+   54  119 1e6 6d e6 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4d2 next-offset=0x00000226
+   55  120 1bf 6f bf 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4dc next-offset=0x00000230
+   56  121 0a1 70 a1 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4e6 next-offset=0x0000023a
+   57  122 0f8 72 f8 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4f0 next-offset=0x00000244
+   58  123 013 74 13 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c4fa next-offset=0x0000024e
+   59  124 04a 76 4a 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c504 next-offset=0x00000258
+   60  125 1c5 79 c5 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c50e next-offset=0x00000262
+   61  126 19c 7b 9c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c518 next-offset=0x0000026c
+   62  127 177 7d 77 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c522 next-offset=0x00000276
+   63  128 12e 7f 2e 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c52c next-offset=0x00000280
+   64  129 135 81 35 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c536 next-offset=0x0000028a
+   65  130 16c 83 6c 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c540 next-offset=0x00000294
+   66  131 187 85 87 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c54a next-offset=0x0000029e
+   67  132 1de 87 de 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c554 next-offset=0x000002a8
+   68  133 051 88 51 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c55e next-offset=0x000002b2
+   69  134 008 8a 08 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c568 next-offset=0x000002bc
+   70  135 0e3 8c e3 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c572 next-offset=0x000002c6
+   71  136 0ba 8e ba 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c57c next-offset=0x000002d0
+   72  137 1a4 91 a4 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c586 next-offset=0x000002da
+   73  138 1fd 93 fd 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c590 next-offset=0x000002e4
+   74  139 116 95 16 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c59a next-offset=0x000002ee
+   75  140 14f 97 4f 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5a4 next-offset=0x000002f8
+   76  141 121 99 21 56 37 e4 3d 00 00 00 00 00 00 |V7.=......| 0x0003c5ae next-offset=0x00000302 ; CRC32 fixup
+   77  142 099 9a 99 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5b8 next-offset=0x0000030c
+   78  143 072 9c 72 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5c2 next-offset=0x00000316
+   79  144 02b 9e 2b 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5cc next-offset=0x00000320
+   80  145 017 a0 17 00 00 00 00 00 00 00 00 00 00 |..........| 0x0003c5d6 next-offset=0x0000032a
+   81  146 01f a2 1f 04 64 00 00 00 00 00 00 00 00 |.d........| 0x0003c5e0 counter<-0x00006404 next-offset=0x0000640e ; chosen copy offset; adjacent reassembly bytes
+   82  147 18c a5 8c c8 c2 03 00 00 00 00 00 00 00 |..........| 0x000426c4 next-offset=0x00006418 ; callback pointer; specified neighboring bytes / message CRC32
+CRC checks passed: True
+
+Machine-code interpretation:
+Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source.
+Hash all staged resident bytes, restore stock CPS, copy the complete resident to 0x56000, initialize its reply destination, and install its idle callback.
+
+hash-guarded GPS activation: message+0x12, executes at 0x0003c2c8, 144 bytes
+  msg+0012 DBSN 001-001  0003c2c8  d114      push r4, r15
+  msg+0014 DBSN 002-002  0003c2ca  02ea03c0  movi r2, 49155  ; r2 = 0xc003
+  msg+0018 DBSN 002-002  0003c2ce  a2c50249  rotli r2, r2, 13
+  msg+001c DBSN 002-002  0003c2d2  3c10      lrw r1, 0x811c9dc5  ; r1 = 0x811c9dc5
+  msg+001e DBSN 003-003  0003c2d4  2cea0001  movih r12, 256  ; r12 = 0x1000000
+  msg+0022 DBSN 003-003  0003c2d8  8ce59201  addi r12, r12, 403  ; r12 = 0x1000193
+  msg+0026 DBSN 003-003  0003c2dc  1a10      lrw r0, 0x180064e8  ; r0 = 0x180064e8
+  msg+0028 DBSN 004-004  0003c2de  6082      ld.b r3, (r2, 0x0)  ; r3 = *(u8 *)r2+0x0
+  msg+002a DBSN 004-004  0003c2e0  0022      addi r2, 1
+  msg+002c DBSN 004-004  0003c2e2  cc74      zextb r3, r3
+  msg+002e DBSN 004-004  0003c2e4  0a64      cmpne r2, r0  ; set condition: r2, r0
+  msg+0030 DBSN 004-004  0003c2e6  c56c      xor r3, r1
+  msg+0032 DBSN 005-005  0003c2e8  83c52184  mult r1, r3, r12
+  msg+0036 DBSN 005-005  0003c2ec  f90b      bt 0x3c2de  ; branch 0x3c2de
+  msg+0038 DBSN 005-005  0003c2ee  01ea60f1  movi r1, 61792  ; r1 = 0xf160
+  msg+003c DBSN 006-006  0003c2f2  41c40149  rotli r1, r1, 2
+  msg+0040 DBSN 006-006  0003c2f6  04ea8026  movi r4, 9856  ; r4 = 0x2680
+  msg+0044 DBSN 006-006  0003c2fa  b23c      bseti r4, 18
+  msg+0046 DBSN 007-007  0003c2fc  0032      movi r2, 0  ; r2 = 0x0
+  msg+0048 DBSN 007-007  0003c2fe  51b4      st.w r2, (r4, 0x44)  ; *(u32 *)r4+0x44 = 0x0
+  msg+004a DBSN 007-007  0003c300  58b1      st.w r2, (r1, 0x60)  ; *(u32 *)r1+0x60 = 0x0
+  msg+004c DBSN 007-007  0003c302  01ea80f1  movi r1, 61824  ; r1 = 0xf180
+  msg+0050 DBSN 008-008  0003c306  41c40149  rotli r1, r1, 2
+  msg+0054 DBSN 008-008  0003c30a  43a9      st.h r2, (r1, 0x6)  ; *(u16 *)r1+0x6 = 0x0
+  msg+0056 DBSN 008-008  0003c30c  4f10      lrw r2, 0x18000a80  ; r2 = 0x18000a80
+  msg+0058 DBSN 008-008  0003c30e  3010      lrw r1, 0x302b72c  ; r1 = cps.transmit
+  msg+005a DBSN 009-009  0003c310  22b2      st.w r1, (r2, 0x8)  ; *(u32 *)cps.tx_slot = cps.transmit
+  msg+005c DBSN 009-009  0003c312  5010      lrw r2, 0x4ca04040  ; r2 = 0x4ca04040
+  msg+005e DBSN 009-009  0003c314  8e64      cmpne r3, r2  ; set condition: r3, r2
+  msg+0060 DBSN 009-009  0003c316  1408      bt 0x3c33e  ; branch 0x3c33e
+  msg+0062 DBSN 009-009  0003c318  9d32      movi r2, 157  ; r2 = 0x9d
+  msg+0064 DBSN 010-010  0003c31a  ac30      movi r0, 172  ; r0 = 0xac
+  msg+0066 DBSN 010-010  0003c31c  4342      lsli r2, r2, 3
+  msg+0068 DBSN 010-010  0003c31e  01ea03c0  movi r1, 49155  ; r1 = 0xc003
+  msg+006c DBSN 010-011  0003c322  a1c50149  rotli r1, r1, 13
+  msg+0070 DBSN 011-011  0003c326  0b40      lsli r0, r0, 11
+  msg+0072 DBSN 011-011  0003c328  03ea38b3  movi r3, 45880  ; r3 = 0xb338
+  msg+0076 DBSN 011-011  0003c32c  b13b      bseti r3, 17
+  msg+0078 DBSN 012-012  0003c32e  cd7b      jsr r3  ; call r3
+  msg+007a DBSN 012-012  0003c330  6910      lrw r3, 0x5628c  ; r3 = 0x5628c
+  msg+007c DBSN 012-012  0003c332  cd7b      jsr r3  ; call 0x5628c
+  msg+007e DBSN 012-012  0003c334  03ea62ac  movi r3, 44130  ; r3 = 0xac62
+  msg+0082 DBSN 013-013  0003c338  63c40349  rotli r3, r3, 3
+  msg+0086 DBSN 013-013  0003c33c  71b4      st.w r3, (r4, 0x44)  ; *(u32 *)r4+0x44 = r3
+  msg+0088 DBSN 013-013  0003c33e  9114      pop r4, r15  ; return to caller
+  msg+008a DBSN 013-014  0003c340  c59d1c81  .word 0x811c9dc5  ; literal 0x811c9dc5
+  msg+008e DBSN 014-014  0003c344  e8640018  .word 0x180064e8  ; literal 0x180064e8
+  msg+0092 DBSN 014-014  0003c348  800a0018  .word 0x18000a80  ; literal 0x18000a80
+  msg+0096 DBSN 015-015  0003c34c  2cb70203  .word 0x302b72c  ; literal cps.transmit
+  msg+009a DBSN 015-015  0003c350  4040a04c  .word 0x4ca04040  ; literal 0x4ca04040
+  msg+009e DBSN 015-016  0003c354  8c620500  .word 0x5628c  ; literal 0x5628c

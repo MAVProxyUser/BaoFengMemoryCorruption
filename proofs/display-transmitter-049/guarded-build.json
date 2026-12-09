@@ -1,0 +1,89 @@
+{
+  "name": "display_carousel_049",
+  "manifest": "/Users/kfinisterre/Desktop/boba-test/baofeng-research/local_evidence/display-transmitter-049/build-16/patch.json",
+  "base": {
+    "path": "/Users/kfinisterre/Desktop/boba-test/baofeng-research/local_evidence/display-transmitter-049/build-16/stock-049-base.bin",
+    "sha256": "4f50c4e4afa7f6a9752f272c76a856633ecb96cf1bb26d5d60fdc92b28faccf6"
+  },
+  "image": {
+    "file": "patched-program-memory.bin",
+    "sha256": "86759cc8e6c9e489d6f83ca3c4ab9a51b0733a1b4a5beed250a760f928dd44d6"
+  },
+  "bytes_changed": 9308,
+  "sectors": [
+    {
+      "addr": "0x0300c000",
+      "stock_sha256": "9d42582211e4283e1d174d69c9fa575c3de4ba80e00aeddd7f26d11c3a978c12",
+      "patched_sha256": "7e24b7d99c35d666d910c20912eff509ffb429f55b1c75504964bc5cb28638a0",
+      "bytes_changed": 4,
+      "stock_file": "sector_0300c000_stock.bin",
+      "patched_file": "sector_0300c000_patched.bin"
+    },
+    {
+      "addr": "0x030c0000",
+      "stock_sha256": "edae71816697227d77ac67473248a7edf929af2a96436681aa067c1f0208fc19",
+      "patched_sha256": "ab6dafe5316e7e61b1fcdbd0bf075561601398ce88fe1b9c0e8b67c97284bae6",
+      "bytes_changed": 4,
+      "stock_file": "sector_030c0000_stock.bin",
+      "patched_file": "sector_030c0000_patched.bin"
+    },
+    {
+      "addr": "0x030e2000",
+      "stock_sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+      "patched_sha256": "dc3e5e4692e19aea77135868d668eb2580f6935d96bb12ee11ced8c7c6175241",
+      "bytes_changed": 4002,
+      "stock_file": "sector_030e2000_stock.bin",
+      "patched_file": "sector_030e2000_patched.bin"
+    },
+    {
+      "addr": "0x030e3000",
+      "stock_sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+      "patched_sha256": "2488c0ade3f8059f84bad22c4e560521a57339b6d009a27407177e71ed502781",
+      "bytes_changed": 3917,
+      "stock_file": "sector_030e3000_stock.bin",
+      "patched_file": "sector_030e3000_patched.bin"
+    },
+    {
+      "addr": "0x030e4000",
+      "stock_sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+      "patched_sha256": "4ee76ef1648aced96e9d02d0cb21a8724ded8e0d5973dcbd9a6e260ceb8d7f12",
+      "bytes_changed": 1381,
+      "stock_file": "sector_030e4000_stock.bin",
+      "patched_file": "sector_030e4000_patched.bin"
+    }
+  ],
+  "writes": [
+    {
+      "label": "splice hook_0",
+      "kind": "splice",
+      "addr": "0x0300c074",
+      "end": "0x0300c078",
+      "len": 4
+    },
+    {
+      "label": "splice hook_1",
+      "kind": "splice",
+      "addr": "0x030c026e",
+      "end": "0x030c0272",
+      "len": 4
+    },
+    {
+      "label": "data display_transmitter",
+      "kind": "data",
+      "addr": "0x030e2000",
+      "end": "0x030e45b4",
+      "len": 9652
+    }
+  ],
+  "blobs": {},
+  "own_allocations": [
+    "display_carousel_code",
+    "display_carousel_state"
+  ],
+  "toolchain": null,
+  "verify": null,
+  "warnings": [
+    "splice hook_1 edits occupied region [0x30bfc20,0x30decb8) under an explicit allow_occupied entry",
+    "[corpus, informational] splice hook_0: hook address falls inside 'cpu_sr_restore_irq_inlined_fragment' (patch_risk=high): name matches an ISR/interrupt-primitive pattern"
+  ]
+}

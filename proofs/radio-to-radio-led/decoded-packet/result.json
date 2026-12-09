@@ -1,0 +1,23 @@
+{
+  "source_capture": "proofs/radio-to-radio-led/rf-capture",
+  "source_sha256": "668f6a026b6797413688db89079e9b53a479f13861b2df0ec27a04fd8af9d566",
+  "source_interval_seconds": [
+    13.5,
+    25.0
+  ],
+  "channel_hz": 144125000,
+  "intermediate_sample_rate": 64000,
+  "output_sample_rate": 48000,
+  "estimated_carrier_offset_hz": 872.2165170286169,
+  "discriminator_scale_pcm_per_hz": 5,
+  "active_deviation_percentiles_hz": [
+    -2762.6617144510433,
+    -2036.5826061694697,
+    -915.2614141856415,
+    278.41912022852046,
+    765.281048075394,
+    1699.9235100035912,
+    2139.7987078065444
+  ],
+  "note": "discriminator.wav has no speech de-emphasis; fm-listen.wav is an analog-listening aid, not a DMR voice decode."
+}

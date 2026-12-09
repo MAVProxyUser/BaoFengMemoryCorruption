@@ -1,0 +1,119 @@
+{
+  "firmware": "DM32.01.01.049",
+  "receiver_firmware": "DM32.01.01.049",
+  "period_seconds": 180,
+  "period_ticks": 18000,
+  "channels": [
+    {
+      "number": 7,
+      "frequency_hz": 144125000
+    },
+    {
+      "number": 8,
+      "frequency_hz": 145525000
+    }
+  ],
+  "addressing": "private bench destination 123; fresh source ID per complete image batch",
+  "bench_private_destination": 123,
+  "serial_telemetry": true,
+  "color_code": "selected channel",
+  "timeslot": "selected channel",
+  "transmissions_per_packet": 2,
+  "header_copies": 4,
+  "channel_settle_ticks": 150,
+  "rf_unmute": 177420,
+  "on_air_records_per_packet": 151,
+  "packets": [
+    {
+      "name": "load-00",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "fc0718b8b75203866842756fa4688de9a86ebf81d2b62d6b802ecca3cb71ea0d",
+      "record_count": 148
+    },
+    {
+      "name": "load-01",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "844bcfa70e12cee8e637b52b927c1373c8a5fa058632d0e019e23938d7ed318f",
+      "record_count": 148
+    },
+    {
+      "name": "load-02",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "23a994154cd947f911adbaf1ce7fa5db814429fa046ebc31c541aa1b2b1bbb34",
+      "record_count": 148
+    },
+    {
+      "name": "load-03",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "cae2a7b94efabc299ddbe1b7d2bdc1a18f52d10482c3f7af85771707b456d513",
+      "record_count": 148
+    },
+    {
+      "name": "load-04",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "19d97fdb65106f6cc2d9b5c94a1146f37591e58de2c66e156d8fd0316232dfc2",
+      "record_count": 148
+    },
+    {
+      "name": "activate",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "4ddf381600232c1cf21b6e262acb796759a027b200c27405bdb28f782debb0d7",
+      "record_count": 148
+    },
+    {
+      "name": "qr",
+      "firmware": "DM32.01.01.049",
+      "records_sha256": "25985e80b6ea83035894a99b2058d0d1aa63066ad8a28e51346f06dee5c83df4",
+      "record_count": 148
+    }
+  ],
+  "flash_base": 51257344,
+  "flash_bytes": 9652,
+  "state": 402682880,
+  "symbols": {
+    "startup_entry": 51257344,
+    "idle_entry": 51257356,
+    "frequency": 51257376,
+    "empty": 51257420,
+    "retry": 51257448,
+    "bcd": 51257476,
+    "next_channel": 51257544,
+    "decimal": 51257872,
+    "append": 51257944,
+    "screen": 51257964,
+    "ui_job": 51258484,
+    "carousel_cps": 51258896,
+    "request_ui": 51258980,
+    "carousel_init": 51259012,
+    "carousel_poll": 51259056,
+    "stock.2": 51259895,
+    "stock.0": 51259903,
+    "packets": 51259912,
+    "records_6": 51259940,
+    "records_5": 51260948,
+    "records_4": 51261956,
+    "records_3": 51262964,
+    "records_2": 51263972,
+    "records_1": 51264980,
+    "records_0": 51265988,
+    "__image_end": 51266996
+  },
+  "splices": [
+    {
+      "flash_address": 50380916,
+      "before": "81e27210",
+      "after": "06e0c6af"
+    },
+    {
+      "flash_address": 51118702,
+      "before": "75126093",
+      "after": "86e19f8c"
+    }
+  ],
+  "flashable_file": "DM32.01.01.049-Tactical-Wisdumb-Display-Transmitter.bin",
+  "flashable_sha256": "3ff89922e1b3be1868d172f7c5b6a1048199ae9ddf0871e08e8cbdbed3ec4f4a",
+  "application_bytes": 901120,
+  "qemu_sha256": "e94b1ba3894513fa4bed2cf739731f2c6807eb96abd50983616cc61ef6fbf664",
+  "channel_policy": "physical bench channels 7 and 8, with frequency guards",
+  "status": "built; QEMU and physical transmitter verification pending"
+}

@@ -1,0 +1,217 @@
+{
+  "schema": "dm32-waveform-index/1",
+  "scope": "Canonical hardware-confirmed bladeRF demonstrations; multi-message components are counted as files, not distinct PoCs.",
+  "waveforms": [
+    {
+      "plan": "payloads/aprs-led/plan.json",
+      "waveform": "payloads/aprs-led/transmit.sc16q11",
+      "frames_sha256": "520f29609f1ea2c3b954c1c416db82a9a472c0c187922d6289ddc6771ca6f918",
+      "iq_sha256": "68dadeaa6ccb1591055f56a3133090f77564f71e7c584a188d5aecbd1a6d53ef",
+      "samples": 11168928,
+      "sample_rate": 2001600,
+      "amplitude": 0.65,
+      "duration_seconds": 5.58,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/activate/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/activate/transmit.sc16q11",
+      "frames_sha256": "bf1a5d36763fdc719a92e9aeef1bf38111f7a9f2aa593d10b7095578c2c167c8",
+      "iq_sha256": "308988c38295b2e38121b8424dc77fa145a2e67ccfe1676aea951d4c06f75939",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-00/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/load-00/transmit.sc16q11",
+      "frames_sha256": "e600e35abb7babd5515b2c120916ffb9a8132e127fe32ad88c3285995cb0001e",
+      "iq_sha256": "04369357cf01b70c61e831d5c981a6adf47dcf67715eef0236684cf335d15ce0",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-01/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/load-01/transmit.sc16q11",
+      "frames_sha256": "80797415b46b65e6f765fc4cfa7816d3b3f7824a1c2552b746b62d12f4738b21",
+      "iq_sha256": "210ece022e96566d4bf8f16e5a91160689e12d471d1b99afcb5e43ba17142adc",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-02/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/load-02/transmit.sc16q11",
+      "frames_sha256": "9a846f4040b52df70da1f78cc35727ef244567142e78d5d870b8454745f59405",
+      "iq_sha256": "c403005ddfaad635b74a9fa84ad96c02fed6a82939d8222facc36cc1f88a68dc",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-03/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/load-03/transmit.sc16q11",
+      "frames_sha256": "9c901bd987906ef6a34eca3cd61793d913ac4257dc105b7ab47117e6fc35b898",
+      "iq_sha256": "063324c1150717b1d89f1b99def5f9ca9fd6b4ff16f1d0b6cda42fb8cb7a1b10",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-04/plan.json",
+      "waveform": "payloads/bitmap-screen-049-status/load-04/transmit.sc16q11",
+      "frames_sha256": "fe980da5086fe290e16dcefd8830e7b96f97126ce306001f734a799ee89e2d1c",
+      "iq_sha256": "b60bb2197a7dc93b9216ed1d32fab3e93b910d79211ffcd922be5f2ef852adad",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/flash-pwnt/apply/plan.json",
+      "waveform": "payloads/flash-pwnt/apply/transmit.sc16q11",
+      "frames_sha256": "557ac9fec3cdceee68f3ca59c483cd521a1af12484cbdf13572f01d63da78237",
+      "iq_sha256": "83f95268500dedda60bfb94ceacdf1b4c012ba44743b98892feba0f900ff639d",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/flash-pwnt/probe/plan.json",
+      "waveform": "payloads/flash-pwnt/probe/transmit.sc16q11",
+      "frames_sha256": "c7295005f22398d50cb51d23abf0c7603fa206504a45d911047704b0d2af02b6",
+      "iq_sha256": "d01ab367685719919afa3f6c6dfd8d73a9049f0797aaaa3c23d7644dcac288a4",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/flash-pwnt/restore/plan.json",
+      "waveform": "payloads/flash-pwnt/restore/transmit.sc16q11",
+      "frames_sha256": "d4ef6c6e2f07f0a0d3262da6bdf5c09c417e8bb88128c8004f89bd49df531e9d",
+      "iq_sha256": "27eac3105bd798780e4a45bc34521f46d92bdb22c48b4bf76932654002a75848",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/hotmic/plan.json",
+      "waveform": "payloads/hotmic/transmit.sc16q11",
+      "frames_sha256": "0c3f5659d7ee644f6d1131c5e391020632b2838eb8376d24f2a7392cb79a6691",
+      "iq_sha256": "3034f262557ee3199bafa3fec6b15b0c726963ec6376436a8267418bb7f86fe7",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/lcd-pwned/plan.json",
+      "waveform": "payloads/lcd-pwned/transmit.sc16q11",
+      "frames_sha256": "0d4fcafa512436c17616027308bfcafb4acafb38f6e7992a4552c533026672cb",
+      "iq_sha256": "83aa04781adf7f13d7203d1653300c33130e1aeb22ff83bab3adb14afe34d2b2",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/led-049/plan.json",
+      "waveform": "payloads/led-049/transmit.sc16q11",
+      "frames_sha256": "0a4d2aaf547ee32e6245ad86d1eb77c7ad9cfd3274b4a4dc4ce0095fc4b322e0",
+      "iq_sha256": "20455954e28c200cf264d34dd398a6322ac284091baad045613ae556930e7fb7",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/led-cps/plan.json",
+      "waveform": "payloads/led-cps/transmit.sc16q11",
+      "frames_sha256": "c71fae2f8f9af863a8be7b47945be798fb867885d2adadbfa10372d7fd39ffbf",
+      "iq_sha256": "831aa64dc979e5ae0b965e89297a8d61de7d175430b9d751b37151f8c6008db2",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/ptt-burst/plan.json",
+      "waveform": "payloads/ptt-burst/transmit.sc16q11",
+      "frames_sha256": "94978b7eda7691603f34af7231b5f9ea0bed37f0914c5e74b3591b3827fc1752",
+      "iq_sha256": "546175e088d9786a4b55fbf7fc6f3b249b8fd88f6226545e97fcf41b7f06363a",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/qr-screen-049-replace-bitmap/plan.json",
+      "waveform": "payloads/qr-screen-049-replace-bitmap/transmit.sc16q11",
+      "frames_sha256": "b99d02f17c3b189f08ac1f302fd54b9063a50d69ebfc7f696944997dad228047",
+      "iq_sha256": "e696804ff19d48e3d828f1e578f2f385ff6642f5f1b094012cde786887363566",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/load-0/plan.json",
+      "waveform": "payloads/radio-to-radio-led/load-0/transmit.sc16q11",
+      "frames_sha256": "18d81d01a3094a891dfc3040fc2014ea8ce30bef1cf194d912c72ae32a002112",
+      "iq_sha256": "dee7fda22a0788672e16e23b1205e71d46d652f35a27b315b3e43fcf1c79f322",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/load-1/plan.json",
+      "waveform": "payloads/radio-to-radio-led/load-1/transmit.sc16q11",
+      "frames_sha256": "01d44e7f673b82b3654e65d5e7366f900fc1965e067474a6a49d113d1fe61ee6",
+      "iq_sha256": "8197f9e965755e9a00fea3383b7fcb639ecf34064fb9e234e934d107fe3bfadc",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/trigger/plan.json",
+      "waveform": "payloads/radio-to-radio-led/trigger/transmit.sc16q11",
+      "frames_sha256": "c50250f8fcb842600e2ee277fcbb03a7b8a2d776db0f6423ceebeba48e6dcdf1",
+      "iq_sha256": "e00e5603ff8a39760913524a3fa33fffb2bbf3def029c8f3baebd07d4f26531f",
+      "samples": 17894304,
+      "sample_rate": 2001600,
+      "amplitude": 0.9,
+      "duration_seconds": 8.94,
+      "provenance": "recorded IQ hash"
+    }
+  ],
+  "count": 19,
+  "all_packet_crcs_passed": true
+}

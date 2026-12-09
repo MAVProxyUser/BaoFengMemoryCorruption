@@ -1,0 +1,12 @@
+{
+  "expected_header_hex": "433000007b12d687d300b327",
+  "exact_header_seen": true,
+  "confirmed_blocks": 83,
+  "expected_blocks": 83,
+  "all_block_payloads_equal": true,
+  "decoded_payload_sha256": "afb804ec6ff0f6f353f8f8d5a975aa83c83325a4d284fe758ffb2410f3145561",
+  "expected_payload_sha256": "afb804ec6ff0f6f353f8f8d5a975aa83c83325a4d284fe758ffb2410f3145561",
+  "differences": [],
+  "source_capture": "hardware-04-capture",
+  "scope": "DSD-FME strips each confirmed block CRC9/serial header; compares all retained 10-byte payloads"
+}

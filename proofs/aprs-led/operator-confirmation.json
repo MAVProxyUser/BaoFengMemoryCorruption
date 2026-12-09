@@ -1,0 +1,5 @@
+{
+  "observation": "Yes, red and green keep alternating",
+  "source": "bench operator confirmation after the APRS-only replay",
+  "firmware": "DM32.01.01.032 with dbgv2 instrumentation"
+}

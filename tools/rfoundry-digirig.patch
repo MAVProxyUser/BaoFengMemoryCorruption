@@ -1,0 +1,24 @@
+From: Kevin Finisterre
+Subject: Keep Digirig modem-control lines low before opening serial
+SPDX-License-Identifier: MIT
+Copyright (c) 2026 The RadioFoundry Authors
+Copyright (c) 2026 Kevin Finisterre
+
+diff --git a/tools/serial_loader.py b/tools/serial_loader.py
+index c0a49f0..ec4b6e3 100755
+--- a/tools/serial_loader.py
++++ b/tools/serial_loader.py
+@@ -382,8 +382,12 @@ class SerialPort:
+         except ImportError:
+             raise FlashError("pyserial is missing: pip install pyserial")
+         try:
+-            self.s = serial.Serial(device, BAUD, bytesize=8, parity="N", stopbits=1, timeout=0.05,
++            self.s = serial.Serial(port=None, baudrate=BAUD, bytesize=8, parity="N", stopbits=1, timeout=0.05,
+                                    write_timeout=5)
++            self.s.port = device
++            self.s.rts = False
++            self.s.dtr = False
++            self.s.open()
+         except serial.SerialException as e:
+             raise FlashError("can't open %s: %s (close the CPS, qdmr and any terminal using it)" % (device, e))
+         try:    # an FTDI cable passes received bytes on after 1 ms, not 16 (Linux only)

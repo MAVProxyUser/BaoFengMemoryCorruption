@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/M7OCM/DM-32UV/tree/DM-32UV-Firmware-(most-common)",
+  "firmware": "DM32.01.01.049",
+  "container_sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+  "body_sha256": "97106fc968c848d552a5ee906cc81173e49fd7069fec21d85af631e1cb2e70e5",
+  "body_length": 869432,
+  "application_start": 50380800,
+  "baseline_032_body_matches": true
+}

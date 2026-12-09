@@ -1,0 +1,29 @@
+{
+  "scope": "alignment of the 81 noncritical data blocks; final counter/write blocks excluded",
+  "job": 5,
+  "counter": 245834,
+  "changes": [
+    {
+      "operation": "delete",
+      "expected_blocks": [
+        9,
+        10
+      ],
+      "observed_blocks": [
+        9,
+        9
+      ]
+    },
+    {
+      "operation": "insert",
+      "expected_blocks": [
+        81,
+        81
+      ],
+      "observed_blocks": [
+        80,
+        81
+      ]
+    }
+  ]
+}

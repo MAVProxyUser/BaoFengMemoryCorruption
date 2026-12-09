@@ -1,0 +1,15 @@
+{
+  "firmware": "DM32.01.01.049",
+  "payload": "payloads/qr-screen-049-replace-bitmap/plan.json",
+  "frame_sha256": "b99d02f17c3b189f08ac1f302fd54b9063a50d69ebfc7f696944997dad228047",
+  "iq_sha256": "e696804ff19d48e3d828f1e578f2f385ff6642f5f1b094012cde786887363566",
+  "frequency_hz": 145525000,
+  "channel": 8,
+  "replays": 2,
+  "completed_utc": "2026-12-08T15:27:42.683360+00:00",
+  "debugger_writes": false,
+  "operator_screen_observation": "QR code is visible; the whole screen flashes about every three seconds.",
+  "physical_display_success": true,
+  "confirmed_utc": "2026-12-08T15:28:43.752867+00:00",
+  "phone_scan_confirmed": false
+}

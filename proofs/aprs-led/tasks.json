@@ -1,0 +1,352 @@
+[
+  {
+    "tcb": "0x33f70",
+    "name": "sysint",
+    "sp": "0x35014",
+    "stack_base": "0x349c8",
+    "stack_top": "0x350d0",
+    "entry": "0x2d6dc",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x34438",
+    "name": "txmsg",
+    "sp": "0x370d4",
+    "stack_base": "0x36db4",
+    "stack_top": "0x371b4",
+    "entry": "0x301f8d0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x34900",
+    "name": "SlotTimer",
+    "sp": "0x36b2c",
+    "stack_base": "0x367f4",
+    "stack_top": "0x36bf4",
+    "entry": "0x3028f14",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x3513c",
+    "name": "record",
+    "sp": "0x35bc4",
+    "stack_base": "0x35890",
+    "stack_top": "0x35c90",
+    "entry": "0x3020d08",
+    "resume40": "88090100",
+    "resume48": "583d0100"
+  },
+  {
+    "tcb": "0x35238",
+    "name": "txslot",
+    "sp": "0x35700",
+    "stack_base": "0x353c8",
+    "stack_top": "0x357c8",
+    "entry": "0x2d58c",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x35300",
+    "name": "rxmsg",
+    "sp": "0x360d0",
+    "stack_base": "0x35ddc",
+    "stack_top": "0x361dc",
+    "entry": "0x301fa5c",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x35d14",
+    "name": "encrypt",
+    "sp": "0x36770",
+    "stack_base": "0x363f4",
+    "stack_top": "0x367f4",
+    "entry": "0x2d25c",
+    "resume40": "88090100",
+    "resume48": "583d0100"
+  },
+  {
+    "tcb": "0x3623c",
+    "name": "rxvoice",
+    "sp": "0x37aec",
+    "stack_base": "0x375e0",
+    "stack_top": "0x37be0",
+    "entry": "0x302018c",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3632c",
+    "name": "decrypt",
+    "sp": "0x38004",
+    "stack_base": "0x37ca8",
+    "stack_top": "0x380a8",
+    "entry": "0x2d290",
+    "resume40": "88090100",
+    "resume48": "583d0100"
+  },
+  {
+    "tcb": "0x36bf8",
+    "name": "rxcsbk",
+    "sp": "0x34344",
+    "stack_base": "0x34038",
+    "stack_top": "0x34438",
+    "entry": "0x30204a0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x36cec",
+    "name": "CclTraffic",
+    "sp": "0x33e90",
+    "stack_base": "0x33b70",
+    "stack_top": "0x33f70",
+    "entry": "0x301e4b8",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x37be0",
+    "name": "rxslot",
+    "sp": "0x37504",
+    "stack_base": "0x371b4",
+    "stack_top": "0x375b4",
+    "entry": "0x30233c4",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x380fc",
+    "name": "task psint",
+    "sp": "0x2f554",
+    "stack_base": "0x2f02c",
+    "stack_top": "0x2f62c",
+    "entry": "0x305e3c0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3825c",
+    "name": "task SqlCheck",
+    "sp": "0x2f964",
+    "stack_base": "0x2f63c",
+    "stack_top": "0x2fa3c",
+    "entry": "0x305fb74",
+    "resume40": "00000000",
+    "resume48": "e8f90200"
+  },
+  {
+    "tcb": "0x38354",
+    "name": "task rf",
+    "sp": "0x2fd80",
+    "stack_base": "0x2fa3c",
+    "stack_top": "0x2fe3c",
+    "entry": "0x300dc94",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x38934",
+    "name": "task gps",
+    "sp": "0x30050",
+    "stack_base": "0x2ff1c",
+    "stack_top": "0x3011c",
+    "entry": "0x30117b8",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x38bb0",
+    "name": "keys",
+    "sp": "0x38f6c",
+    "stack_base": "0x38d44",
+    "stack_top": "0x39044",
+    "entry": "0x3012ce0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x38c78",
+    "name": "keyTime",
+    "sp": "0x30448",
+    "stack_base": "0x30120",
+    "stack_top": "0x30520",
+    "entry": "0x301523c",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x390f4",
+    "name": "task ShutDown",
+    "sp": "0x30664",
+    "stack_base": "0x3053c",
+    "stack_top": "0x3073c",
+    "entry": "0x301b438",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3a298",
+    "name": "task cds",
+    "sp": "0x30aa0",
+    "stack_base": "0x30778",
+    "stack_top": "0x30b78",
+    "entry": "0x300e49c",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3baf8",
+    "name": "task sound",
+    "sp": "0x30f00",
+    "stack_base": "0x30bd0",
+    "stack_top": "0x30fd0",
+    "entry": "0x3022b24",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3dc80",
+    "name": "task usb",
+    "sp": "0x31254",
+    "stack_base": "0x31034",
+    "stack_top": "0x31354",
+    "entry": "0x302ae90",
+    "resume40": "88090100",
+    "resume48": "6c1b0100"
+  },
+  {
+    "tcb": "0x3dd48",
+    "name": "task CallDisp",
+    "sp": "0x316e0",
+    "stack_base": "0x3135c",
+    "stack_top": "0x3180c",
+    "entry": "0x302d8d8",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3dfc4",
+    "name": "task CodeSw",
+    "sp": "0x31d48",
+    "stack_base": "0x31810",
+    "stack_top": "0x31e10",
+    "entry": "0x3031cb0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3e270",
+    "name": "task menu",
+    "sp": "0x32780",
+    "stack_base": "0x31e48",
+    "stack_top": "0x32848",
+    "entry": "0x30401e4",
+    "resume40": "88090100",
+    "resume48": "4e950603"
+  },
+  {
+    "tcb": "0x3e874",
+    "name": "task ScanDisp",
+    "sp": "0x32d78",
+    "stack_base": "0x32850",
+    "stack_top": "0x32e50",
+    "entry": "0x3053d54",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3e96c",
+    "name": "task TmrHnd",
+    "sp": "0x33180",
+    "stack_base": "0x32e54",
+    "stack_top": "0x33254",
+    "entry": "0x3054b7c",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x3eaa0",
+    "name": "task InputAlter",
+    "sp": "0x334ec",
+    "stack_base": "0x33294",
+    "stack_top": "0x335b4",
+    "entry": "0x3059c90",
+    "resume40": "88090100",
+    "resume48": "4e950603"
+  },
+  {
+    "tcb": "0x3fb90",
+    "name": "Led Manage",
+    "sp": "0x338f0",
+    "stack_base": "0x335c8",
+    "stack_top": "0x339c8",
+    "entry": "0x3060134",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x40ad8",
+    "name": "task init",
+    "sp": "0x409f8",
+    "stack_base": "0x3ff98",
+    "stack_top": "0x40ad8",
+    "entry": "0x30678e0",
+    "resume40": "88090100",
+    "resume48": "a67e0603"
+  },
+  {
+    "tcb": "0x42250",
+    "name": "uC/OS-III Tick Task",
+    "sp": "0x41fb4",
+    "stack_base": "0x41e38",
+    "stack_top": "0x42038",
+    "entry": "0x13c34",
+    "resume40": "88090100",
+    "resume48": "32280100"
+  },
+  {
+    "tcb": "0x42324",
+    "name": "uC/OS-III Timer Task",
+    "sp": "0x41d1c",
+    "stack_base": "0x41bb0",
+    "stack_top": "0x41db0",
+    "entry": "0x306a660",
+    "resume40": "88090100",
+    "resume48": "32280100"
+  },
+  {
+    "tcb": "0x4277c",
+    "name": "uC/OS-III ISR Queue Task",
+    "sp": "0x41b44",
+    "stack_base": "0x419b0",
+    "stack_top": "0x41bb0",
+    "entry": "0x1183c",
+    "resume40": "88090100",
+    "resume48": "7c180100"
+  },
+  {
+    "tcb": "0x4284c",
+    "name": "uC/OS-III Idle Task",
+    "sp": "0x421e4",
+    "stack_base": "0x42038",
+    "stack_top": "0x42238",
+    "entry": "0x10868",
+    "resume40": "78080100",
+    "resume48": "00000000"
+  },
+  {
+    "tcb": "0x42918",
+    "name": "uC/OS-III Stat Task",
+    "sp": "0x40e58",
+    "stack_base": "0x40ce8",
+    "stack_top": "0x40ee8",
+    "entry": "0x3069c84",
+    "resume40": "88090100",
+    "resume48": "583d0100"
+  }
+]

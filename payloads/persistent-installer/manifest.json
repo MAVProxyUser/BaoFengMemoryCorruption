@@ -1,0 +1,78 @@
+{
+  "status": "source installation and complete outgoing wire format verified; recipient persistence not established",
+  "base": 51265536,
+  "image_bytes": 3452,
+  "image_sha256": "11b607a4377a5875891706cfc4480c51082246a81bfa1aa55ac90cab6205716a",
+  "image_fnv": "44eca10d",
+  "sectors": 1,
+  "initial_messages": 9,
+  "agent_messages_per_job": 18,
+  "commit_patches": {
+    "dest": [
+      478
+    ],
+    "end": [
+      486
+    ],
+    "hash": [
+      466
+    ]
+  },
+  "activation_patches": {
+    "IMAGE_SIZE": [
+      52
+    ],
+    "IMAGE_HASH": [
+      64
+    ],
+    "ACTIVATE_ADDR": [
+      68
+    ]
+  },
+  "hook_patch_hex": "86e1999c",
+  "hook_variants": {
+    "STOCK": {
+      "old_fnv": 2919269992,
+      "new_fnv": 2091348762,
+      "old_sha256": "a4414b84cc6c1287b18732e21795f9183ea13bfd391e2a5aa7bf67acb2c6c62c",
+      "new_sha256": "41af05603f106368b84b3f08bc3908bfa2a423df8c7c51a99dcc3f7568dee725"
+    }
+  },
+  "symbols": {
+    "__image_end": 51268988,
+    "activation_template": 51268232,
+    "agent_activate": 51266836,
+    "agent_checkpoint": 51267064,
+    "agent_cps": 51265776,
+    "agent_poll": 51267068,
+    "agent_restore": 51265564,
+    "agent_test_mode": 51268228,
+    "commit_template": 51268304,
+    "copy": 51265664,
+    "crc32.constprop.0": 51267684,
+    "entry": 51265536,
+    "fnv": 51265680,
+    "frequency": 51265732,
+    "h.0": 51268838,
+    "head.1": 51268848,
+    "hook_change": 51266660,
+    "irq_restore": 51265716,
+    "le32": 51265764,
+    "make_packet": 51266060,
+    "persistent_crc_basis": 51268860,
+    "persistent_packet": 51267752,
+    "persistent_record": 51267936,
+    "report_init": 51265980,
+    "return_hook": 51265554,
+    "stock.0": 51268220,
+    "ui_job": 51265832,
+    "write_sector": 51266544
+  },
+  "allowed_frequencies_hz": [
+    145525000,
+    144125000
+  ],
+  "destination_id": 123,
+  "period_seconds": 300,
+  "version": 2
+}

@@ -1,0 +1,79 @@
+{
+  "time": "2026-12-07T18:17:07.833745+00:00",
+  "receiver_command": [
+    "dependencies/hackrf-host/build/hackrf-tools/src/hackrf_transfer",
+    "-d",
+    "000000000000000014d463dc2f7a4fe1",
+    "-r",
+    "proofs/hotmic/rf-capture/rx.cs8",
+    "-f",
+    "145275000",
+    "-s",
+    "8000000",
+    "-b",
+    "1750000",
+    "-a",
+    "0",
+    "-p",
+    "0",
+    "-l",
+    "0",
+    "-g",
+    "16",
+    "-n",
+    "480000000",
+    "-B"
+  ],
+  "transmitter_command": [
+    "python3",
+    "tools/transmit_iq.py",
+    "payloads/hotmic/plan.json",
+    "--radio",
+    "bladerf",
+    "--bladerf-cli",
+    "dependencies/bladerf-host/build/output/bladeRF-cli",
+    "--device",
+    "*:serial=a0384546e95d4b5388979e6fff88287c",
+    "--frequency",
+    "145525000",
+    "--gain",
+    "45",
+    "--reps",
+    "1",
+    "--log",
+    "proofs/hotmic/rf-capture/tx.jsonl",
+    "--fire"
+  ],
+  "sample_rate": 8000000,
+  "center_hz": 145275000,
+  "target_hz": 145525000,
+  "format": "signed int8 interleaved I,Q",
+  "iq_sha256": "3034f262557ee3199bafa3fec6b15b0c726963ec6376436a8267418bb7f86fe7",
+  "serial_commands_sent": false,
+  "events": [
+    {
+      "name": "receiver_started",
+      "monotonic_seconds": 385742.985774333,
+      "capture_bytes": 0
+    },
+    {
+      "name": "bladeRF_command_start",
+      "monotonic_seconds": 385745.030954416,
+      "capture_bytes": 32243712
+    },
+    {
+      "name": "bladeRF_command_end",
+      "monotonic_seconds": 385757.299667375,
+      "capture_bytes": 228589568
+    },
+    {
+      "name": "receiver_end",
+      "monotonic_seconds": 385803.053173458,
+      "capture_bytes": 960000000
+    }
+  ],
+  "passed": true,
+  "receiver_returncode": 0,
+  "capture_bytes": 960000000,
+  "capture_sha256": "5608cc7742e30fc97e426657e5e276ec79e0ef8e0dbfadac6c1d80efa0c431e5"
+}

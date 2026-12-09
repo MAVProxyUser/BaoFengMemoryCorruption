@@ -1,0 +1,8 @@
+{
+  "sector": 51265536,
+  "image_sha256": "11b607a4377a5875891706cfc4480c51082246a81bfa1aa55ac90cab6205716a",
+  "sector_fnv": "32b458f9",
+  "sector_verified": true,
+  "activation_sent": false,
+  "persistence_proven": false
+}

@@ -1,0 +1,8 @@
+numpy>=2.0
+bitarray>=2.9
+scipy>=1.14
+matplotlib>=3.9
+pyserial>=3.5
+qrcode==8.2
+Pillow==13.0.0
+zxing-cpp==3.2.1

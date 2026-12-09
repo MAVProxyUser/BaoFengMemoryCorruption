@@ -1,0 +1,18 @@
+{
+  "firmware": "DM32.01.01.049",
+  "version_identification": "owner confirmed .049 on the radio screen after vendor update",
+  "vendor_update_sha256": "03107b6f600e7fa95105af8324cff349c0f17fe30db249c14d11e79baa8da97a",
+  "vendor_update_complete": true,
+  "vendor_bootloader_reboot_command_sent": true,
+  "cps_handshake": "PSEARCH returned no bytes; not used as the success oracle",
+  "delivery": "one addressed DMR reassembly OTA replay",
+  "frequency_hz": 145525000,
+  "destination_id": 123,
+  "frame_bytes_sha256": "0a4d2aaf547ee32e6245ad86d1eb77c7ad9cfd3274b4a4dc4ce0095fc4b322e0",
+  "iq_sha256": "20455954e28c200cf264d34dd398a6322ac284091baad045613ae556930e7fb7",
+  "transmission_time": "2026-12-08T08:00:02.273800+00:00",
+  "sdr_returncode": 0,
+  "debugger_memory_writes": false,
+  "operator_observation": "Yes, red and green keep alternating",
+  "physical_stock_receive_to_led_confirmed": true
+}

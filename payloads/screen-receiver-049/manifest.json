@@ -1,0 +1,41 @@
+{
+  "firmware": "DM32.01.01.049",
+  "status": "Reassembly-state cleanup for consecutive screen staging",
+  "messages": [
+    "load-00",
+    "load-01",
+    "load-02",
+    "load-03",
+    "load-04",
+    "activate"
+  ],
+  "layout": {
+    "stage": 246472,
+    "installer_length": 146,
+    "resident": 352256,
+    "resident_length": 552,
+    "code_length": 544,
+    "poll": 352492,
+    "draw": 352256,
+    "state": 356096,
+    "draw_count": 356100,
+    "observed_hash": 356104,
+    "idle_hook": 272068,
+    "deferred_callback": 254968,
+    "fill_rect": 50428776,
+    "post_ui": 50681248,
+    "image_address": 402677760,
+    "image_bytes": 3072,
+    "image_sha256": "6cb5bc15e50849d27cf6d26e40a93543348dae78b556d3cb460d3d9de28df56c",
+    "image_fnv": 1678077024,
+    "width": 96,
+    "height": 128,
+    "scale_numerator": 5,
+    "scale_denominator": 2,
+    "format": "grey2, least-significant pair first",
+    "cps_wrapper": 352548,
+    "cps_tx_slot": 402655880,
+    "cps_transmit": 50509612,
+    "cps_report": 356128
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "boundary": "independent HackRF IQ decoded by DSD-FME; every ten-byte confirmed-block payload compared",
+  "decoded_records": 301,
+  "packets": [
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-00",
+      "matching_blocks": 5,
+      "complete": false,
+      "decoded_data_sha256": "1c456b954bd675ae2efd087ffddd02505f2d253e3816c4caac26c45cd81296b2"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-04",
+      "matching_blocks": 6,
+      "complete": false,
+      "decoded_data_sha256": "dd40b743bf45971a1b7f6b15882733459a1ff8cb7a5e6b440c97ce00ce5e6f98"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-04",
+      "matching_blocks": 7,
+      "complete": false,
+      "decoded_data_sha256": "6c28439ffb246c853205544f7a4f4f7ea05413e5fc1951af5da967e58ae9eead"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "qr",
+      "matching_blocks": 83,
+      "complete": true,
+      "decoded_data_sha256": "9b1533cc96f698c9a86872b501c8995dc239a08e4abcc16fff1a9c283622356f"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-00",
+      "matching_blocks": 5,
+      "complete": false,
+      "decoded_data_sha256": "1c456b954bd675ae2efd087ffddd02505f2d253e3816c4caac26c45cd81296b2"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-04",
+      "matching_blocks": 6,
+      "complete": false,
+      "decoded_data_sha256": "dd40b743bf45971a1b7f6b15882733459a1ff8cb7a5e6b440c97ce00ce5e6f98"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "load-04",
+      "matching_blocks": 7,
+      "complete": false,
+      "decoded_data_sha256": "6c28439ffb246c853205544f7a4f4f7ea05413e5fc1951af5da967e58ae9eead"
+    },
+    {
+      "header_hex": "c330000001703dc5d30020ea",
+      "group": true,
+      "destination": 1,
+      "source": 7355845,
+      "send_sequence": 0,
+      "best_payload": "qr",
+      "matching_blocks": 83,
+      "complete": true,
+      "decoded_data_sha256": "9b1533cc96f698c9a86872b501c8995dc239a08e4abcc16fff1a9c283622356f"
+    }
+  ],
+  "complete_payloads": [
+    "qr"
+  ]
+}

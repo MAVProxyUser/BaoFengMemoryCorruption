@@ -1,0 +1,11 @@
+{
+  "reply_hex": "06484f50444247310300000094000000248dbe25d4eadb00d4eadb0000656e75",
+  "phase": 3,
+  "queued": 148,
+  "data_fnv": 633244964,
+  "rx_10hz": 14412500,
+  "tx_10hz": 14412500,
+  "reserved": 1970169088,
+  "phase_name": "all records queued",
+  "data_fnv_hex": "25be8d24"
+}

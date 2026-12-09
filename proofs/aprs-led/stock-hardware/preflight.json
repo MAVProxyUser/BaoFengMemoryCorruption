@@ -1,0 +1,13 @@
+{
+  "model": "DP570UV",
+  "firmware": {
+    "raw": "444d33322e30312e30312e303332",
+    "text": "DM32.01.01.032"
+  },
+  "access": "stock CPS metadata and block reads",
+  "physical_address": 618496,
+  "logical_tag": 1,
+  "count": 0,
+  "sha256": "4d4325fcec542401bbc3b1ded213f5eb585e327f1ba7e275d1987823b0a81504",
+  "records": []
+}

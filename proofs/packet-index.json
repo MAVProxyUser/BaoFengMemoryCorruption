@@ -1,0 +1,166 @@
+{
+  "plans": [
+    {
+      "plan": "payloads/aprs-led/plan.json",
+      "trace": "proofs/decoded-packets/payloads--aprs-led.txt",
+      "frames_sha256": "520f29609f1ea2c3b954c1c416db82a9a472c0c187922d6289ddc6771ca6f918",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/activate/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--activate.txt",
+      "frames_sha256": "bf1a5d36763fdc719a92e9aeef1bf38111f7a9f2aa593d10b7095578c2c167c8",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-00/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--load-00.txt",
+      "frames_sha256": "e600e35abb7babd5515b2c120916ffb9a8132e127fe32ad88c3285995cb0001e",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-01/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--load-01.txt",
+      "frames_sha256": "80797415b46b65e6f765fc4cfa7816d3b3f7824a1c2552b746b62d12f4738b21",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-02/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--load-02.txt",
+      "frames_sha256": "9a846f4040b52df70da1f78cc35727ef244567142e78d5d870b8454745f59405",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-03/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--load-03.txt",
+      "frames_sha256": "9c901bd987906ef6a34eca3cd61793d913ac4257dc105b7ab47117e6fc35b898",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/bitmap-screen-049-status/load-04/plan.json",
+      "trace": "proofs/decoded-packets/payloads--bitmap-screen-049-status--load-04.txt",
+      "frames_sha256": "fe980da5086fe290e16dcefd8830e7b96f97126ce306001f734a799ee89e2d1c",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/flash-pwnt/apply/plan.json",
+      "trace": "proofs/decoded-packets/payloads--flash-pwnt--apply.txt",
+      "frames_sha256": "557ac9fec3cdceee68f3ca59c483cd521a1af12484cbdf13572f01d63da78237",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/flash-pwnt/probe/plan.json",
+      "trace": "proofs/decoded-packets/payloads--flash-pwnt--probe.txt",
+      "frames_sha256": "c7295005f22398d50cb51d23abf0c7603fa206504a45d911047704b0d2af02b6",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/flash-pwnt/restore/plan.json",
+      "trace": "proofs/decoded-packets/payloads--flash-pwnt--restore.txt",
+      "frames_sha256": "d4ef6c6e2f07f0a0d3262da6bdf5c09c417e8bb88128c8004f89bd49df531e9d",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/hotmic/plan.json",
+      "trace": "proofs/decoded-packets/payloads--hotmic.txt",
+      "frames_sha256": "0c3f5659d7ee644f6d1131c5e391020632b2838eb8376d24f2a7392cb79a6691",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/lcd-pwned/plan.json",
+      "trace": "proofs/decoded-packets/payloads--lcd-pwned.txt",
+      "frames_sha256": "0d4fcafa512436c17616027308bfcafb4acafb38f6e7992a4552c533026672cb",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/led-049/plan.json",
+      "trace": "proofs/decoded-packets/payloads--led-049.txt",
+      "frames_sha256": "0a4d2aaf547ee32e6245ad86d1eb77c7ad9cfd3274b4a4dc4ce0095fc4b322e0",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/led-cps/plan.json",
+      "trace": "proofs/decoded-packets/payloads--led-cps.txt",
+      "frames_sha256": "c71fae2f8f9af863a8be7b47945be798fb867885d2adadbfa10372d7fd39ffbf",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/ptt-burst/plan.json",
+      "trace": "proofs/decoded-packets/payloads--ptt-burst.txt",
+      "frames_sha256": "94978b7eda7691603f34af7231b5f9ea0bed37f0914c5e74b3591b3827fc1752",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/qr-screen-049-replace-bitmap/plan.json",
+      "trace": "proofs/decoded-packets/payloads--qr-screen-049-replace-bitmap.txt",
+      "frames_sha256": "b99d02f17c3b189f08ac1f302fd54b9063a50d69ebfc7f696944997dad228047",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/load-0/plan.json",
+      "trace": "proofs/decoded-packets/payloads--radio-to-radio-led--load-0.txt",
+      "frames_sha256": "18d81d01a3094a891dfc3040fc2014ea8ce30bef1cf194d912c72ae32a002112",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/load-1/plan.json",
+      "trace": "proofs/decoded-packets/payloads--radio-to-radio-led--load-1.txt",
+      "frames_sha256": "01d44e7f673b82b3654e65d5e7366f900fc1965e067474a6a49d113d1fe61ee6",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/recipient-plan.json",
+      "trace": "proofs/decoded-packets/payloads--radio-to-radio-led--recipient-plan.txt",
+      "frames_sha256": "07760a7dddabfd6681912c11c597deb37754e7a28ecc9db7d6b5cfdc2a908064",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/radio-to-radio-led/trigger/plan.json",
+      "trace": "proofs/decoded-packets/payloads--radio-to-radio-led--trigger.txt",
+      "frames_sha256": "c50250f8fcb842600e2ee277fcbb03a7b8a2d776db0f6423ceebeba48e6dcdf1",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/activate/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--activate.txt",
+      "frames_sha256": "4ddf381600232c1cf21b6e262acb796759a027b200c27405bdb28f782debb0d7",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/load-00/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--load-00.txt",
+      "frames_sha256": "fc0718b8b75203866842756fa4688de9a86ebf81d2b62d6b802ecca3cb71ea0d",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/load-01/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--load-01.txt",
+      "frames_sha256": "844bcfa70e12cee8e637b52b927c1373c8a5fa058632d0e019e23938d7ed318f",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/load-02/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--load-02.txt",
+      "frames_sha256": "23a994154cd947f911adbaf1ce7fa5db814429fa046ebc31c541aa1b2b1bbb34",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/load-03/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--load-03.txt",
+      "frames_sha256": "cae2a7b94efabc299ddbe1b7d2bdc1a18f52d10482c3f7af85771707b456d513",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/load-04/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--load-04.txt",
+      "frames_sha256": "19d97fdb65106f6cc2d9b5c94a1146f37591e58de2c66e156d8fd0316232dfc2",
+      "crc_checks_passed": true
+    },
+    {
+      "plan": "payloads/screen-receiver-049/qr/plan.json",
+      "trace": "proofs/decoded-packets/payloads--screen-receiver-049--qr.txt",
+      "frames_sha256": "25985e80b6ea83035894a99b2058d0d1aa63066ad8a28e51346f06dee5c83df4",
+      "crc_checks_passed": true
+    }
+  ]
+}

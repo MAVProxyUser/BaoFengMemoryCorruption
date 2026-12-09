@@ -1,0 +1,3924 @@
+{
+  "schema": "dm32-packet-inspect/1",
+  "plan": "payloads/screen-receiver-049/activate/plan.json",
+  "frame_bytes_sha256": "4ddf381600232c1cf21b6e262acb796759a027b200c27405bdb28f782debb0d7",
+  "color_code": 1,
+  "warmup_records": 64,
+  "warmup_crc9_ok": true,
+  "target": "0x000426c4",
+  "staged_address": "0x0003c2c8",
+  "staged_length": 734,
+  "machine_code": {
+    "regions": [
+      {
+        "name": "RX installer",
+        "run_address": 246472,
+        "message_offset": 18,
+        "length": 182,
+        "sha256": "a4f8af0d3a9f7d94c89ef8fcd2a108bc496092eabd254e9a61b5252ed36b9716",
+        "instructions": [
+          {
+            "address": 246472,
+            "message_offset": 18,
+            "blocks": [
+              1,
+              1
+            ],
+            "bytes": "d014",
+            "assembly": "push r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 246474,
+            "message_offset": 20,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 246478,
+            "message_offset": 24,
+            "blocks": [
+              2,
+              2
+            ],
+            "bytes": "42ecc426",
+            "assembly": "ori r2, r2, 9924",
+            "pseudocode": "r2 = os.idle_hook"
+          },
+          {
+            "address": 246482,
+            "message_offset": 28,
+            "blocks": [
+              2,
+              3
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246486,
+            "message_offset": 32,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246490,
+            "message_offset": 36,
+            "blocks": [
+              3,
+              3
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)os.idle_hook = 0x0"
+          },
+          {
+            "address": 246492,
+            "message_offset": 38,
+            "blocks": [
+              3,
+              4
+            ],
+            "bytes": "20ea0500",
+            "assembly": "movih r0, 5",
+            "pseudocode": "r0 = 0x50000"
+          },
+          {
+            "address": 246496,
+            "message_offset": 42,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "00ec0060",
+            "assembly": "ori r0, r0, 24576",
+            "pseudocode": "r0 = payload.resident"
+          },
+          {
+            "address": 246500,
+            "message_offset": 46,
+            "blocks": [
+              4,
+              4
+            ],
+            "bytes": "21ea0300",
+            "assembly": "movih r1, 3",
+            "pseudocode": "r1 = 0x30000"
+          },
+          {
+            "address": 246504,
+            "message_offset": 50,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "21ec7ec3",
+            "assembly": "ori r1, r1, 50046",
+            "pseudocode": "r1 = 0x3c37e"
+          },
+          {
+            "address": 246508,
+            "message_offset": 54,
+            "blocks": [
+              5,
+              5
+            ],
+            "bytes": "22ea0000",
+            "assembly": "movih r2, 0",
+            "pseudocode": "r2 = 0x0"
+          },
+          {
+            "address": 246512,
+            "message_offset": 58,
+            "blocks": [
+              5,
+              6
+            ],
+            "bytes": "42ec2802",
+            "assembly": "ori r2, r2, 552",
+            "pseudocode": "r2 = 0x228"
+          },
+          {
+            "address": 246516,
+            "message_offset": 62,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "23ea0200",
+            "assembly": "movih r3, 2",
+            "pseudocode": "r3 = 0x20000"
+          },
+          {
+            "address": 246520,
+            "message_offset": 66,
+            "blocks": [
+              6,
+              6
+            ],
+            "bytes": "63ec38b3",
+            "assembly": "ori r3, r3, 45880",
+            "pseudocode": "r3 = os.memcpy"
+          },
+          {
+            "address": 246524,
+            "message_offset": 70,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call os.memcpy"
+          },
+          {
+            "address": 246526,
+            "message_offset": 72,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "22ea0500",
+            "assembly": "movih r2, 5",
+            "pseudocode": "r2 = 0x50000"
+          },
+          {
+            "address": 246530,
+            "message_offset": 76,
+            "blocks": [
+              7,
+              7
+            ],
+            "bytes": "42ec006f",
+            "assembly": "ori r2, r2, 28416",
+            "pseudocode": "r2 = payload.state"
+          },
+          {
+            "address": 246534,
+            "message_offset": 80,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "23eaffff",
+            "assembly": "movih r3, 65535",
+            "pseudocode": "r3 = 0xffff0000"
+          },
+          {
+            "address": 246538,
+            "message_offset": 84,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "63ecffff",
+            "assembly": "ori r3, r3, 65535",
+            "pseudocode": "r3 = 0xffffffff"
+          },
+          {
+            "address": 246542,
+            "message_offset": 88,
+            "blocks": [
+              8,
+              8
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)payload.state = 0xffffffff"
+          },
+          {
+            "address": 246544,
+            "message_offset": 90,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "22ea0500",
+            "assembly": "movih r2, 5",
+            "pseudocode": "r2 = 0x50000"
+          },
+          {
+            "address": 246548,
+            "message_offset": 94,
+            "blocks": [
+              9,
+              9
+            ],
+            "bytes": "42ec046f",
+            "assembly": "ori r2, r2, 28420",
+            "pseudocode": "r2 = payload.draw_count"
+          },
+          {
+            "address": 246552,
+            "message_offset": 98,
+            "blocks": [
+              9,
+              10
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246556,
+            "message_offset": 102,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246560,
+            "message_offset": 106,
+            "blocks": [
+              10,
+              10
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)payload.draw_count = 0x0"
+          },
+          {
+            "address": 246562,
+            "message_offset": 108,
+            "blocks": [
+              10,
+              11
+            ],
+            "bytes": "22ea0500",
+            "assembly": "movih r2, 5",
+            "pseudocode": "r2 = 0x50000"
+          },
+          {
+            "address": 246566,
+            "message_offset": 112,
+            "blocks": [
+              11,
+              11
+            ],
+            "bytes": "42ec086f",
+            "assembly": "ori r2, r2, 28424",
+            "pseudocode": "r2 = payload.observed_hash"
+          },
+          {
+            "address": 246570,
+            "message_offset": 116,
+            "blocks": [
+              11,
+              11
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246574,
+            "message_offset": 120,
+            "blocks": [
+              12,
+              12
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246578,
+            "message_offset": 124,
+            "blocks": [
+              12,
+              12
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)payload.observed_hash = 0x0"
+          },
+          {
+            "address": 246580,
+            "message_offset": 126,
+            "blocks": [
+              12,
+              12
+            ],
+            "bytes": "22ea0018",
+            "assembly": "movih r2, 6144",
+            "pseudocode": "r2 = 0x18000000"
+          },
+          {
+            "address": 246584,
+            "message_offset": 130,
+            "blocks": [
+              13,
+              13
+            ],
+            "bytes": "42ec880a",
+            "assembly": "ori r2, r2, 2696",
+            "pseudocode": "r2 = cps.tx_slot"
+          },
+          {
+            "address": 246588,
+            "message_offset": 134,
+            "blocks": [
+              13,
+              13
+            ],
+            "bytes": "23ea0500",
+            "assembly": "movih r3, 5",
+            "pseudocode": "r3 = 0x50000"
+          },
+          {
+            "address": 246592,
+            "message_offset": 138,
+            "blocks": [
+              13,
+              14
+            ],
+            "bytes": "63ec2461",
+            "assembly": "ori r3, r3, 24868",
+            "pseudocode": "r3 = payload.cps_wrapper"
+          },
+          {
+            "address": 246596,
+            "message_offset": 142,
+            "blocks": [
+              14,
+              14
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)cps.tx_slot = payload.cps_wrapper"
+          },
+          {
+            "address": 246598,
+            "message_offset": 144,
+            "blocks": [
+              14,
+              14
+            ],
+            "bytes": "22ea0400",
+            "assembly": "movih r2, 4",
+            "pseudocode": "r2 = 0x40000"
+          },
+          {
+            "address": 246602,
+            "message_offset": 148,
+            "blocks": [
+              14,
+              15
+            ],
+            "bytes": "42ecc426",
+            "assembly": "ori r2, r2, 9924",
+            "pseudocode": "r2 = os.idle_hook"
+          },
+          {
+            "address": 246606,
+            "message_offset": 152,
+            "blocks": [
+              15,
+              15
+            ],
+            "bytes": "23ea0500",
+            "assembly": "movih r3, 5",
+            "pseudocode": "r3 = 0x50000"
+          },
+          {
+            "address": 246610,
+            "message_offset": 156,
+            "blocks": [
+              15,
+              15
+            ],
+            "bytes": "63ecec60",
+            "assembly": "ori r3, r3, 24812",
+            "pseudocode": "r3 = payload.poll"
+          },
+          {
+            "address": 246614,
+            "message_offset": 160,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)os.idle_hook = payload.poll"
+          },
+          {
+            "address": 246616,
+            "message_offset": 162,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246620,
+            "message_offset": 166,
+            "blocks": [
+              16,
+              16
+            ],
+            "bytes": "42ece0c5",
+            "assembly": "ori r2, r2, 50656",
+            "pseudocode": "r2 = dmr.counter"
+          },
+          {
+            "address": 246624,
+            "message_offset": 170,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246628,
+            "message_offset": 174,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246632,
+            "message_offset": 178,
+            "blocks": [
+              17,
+              17
+            ],
+            "bytes": "60b2",
+            "assembly": "st.w r3, (r2, 0x0)",
+            "pseudocode": "*(u32 *)dmr.counter = 0x0"
+          },
+          {
+            "address": 246634,
+            "message_offset": 180,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "22ea0300",
+            "assembly": "movih r2, 3",
+            "pseudocode": "r2 = 0x30000"
+          },
+          {
+            "address": 246638,
+            "message_offset": 184,
+            "blocks": [
+              18,
+              18
+            ],
+            "bytes": "42ec06c6",
+            "assembly": "ori r2, r2, 50694",
+            "pseudocode": "r2 = 0x3c606"
+          },
+          {
+            "address": 246642,
+            "message_offset": 188,
+            "blocks": [
+              18,
+              19
+            ],
+            "bytes": "23ea0000",
+            "assembly": "movih r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246646,
+            "message_offset": 192,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "63ec0000",
+            "assembly": "ori r3, r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 246650,
+            "message_offset": 196,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "60aa",
+            "assembly": "st.h r3, (r2, 0x0)",
+            "pseudocode": "*(u16 *)0x3c606 = 0x0"
+          },
+          {
+            "address": 246652,
+            "message_offset": 198,
+            "blocks": [
+              19,
+              19
+            ],
+            "bytes": "9014",
+            "assembly": "pop r15",
+            "pseudocode": "return to caller"
+          }
+        ]
+      },
+      {
+        "name": "deferred display resident",
+        "run_address": 352256,
+        "message_offset": 200,
+        "length": 544,
+        "sha256": "9173e43b1bd78dfd38fa89ae90584c607cc28cf6121b93eac792f93cffeb3ce5",
+        "instructions": [
+          {
+            "address": 352256,
+            "message_offset": 200,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "02ea03c0",
+            "assembly": "movi r2, 49155",
+            "pseudocode": "r2 = 0xc003"
+          },
+          {
+            "address": 352260,
+            "message_offset": 204,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "a2c50249",
+            "assembly": "rotli r2, r2, 13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352264,
+            "message_offset": 208,
+            "blocks": [
+              20,
+              20
+            ],
+            "bytes": "3b13",
+            "assembly": "lrw r1, 0x811c9dc5",
+            "pseudocode": "r1 = 0x811c9dc5"
+          },
+          {
+            "address": 352266,
+            "message_offset": 210,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "2cea0001",
+            "assembly": "movih r12, 256",
+            "pseudocode": "r12 = 0x1000000"
+          },
+          {
+            "address": 352270,
+            "message_offset": 214,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "8ce59201",
+            "assembly": "addi r12, r12, 403",
+            "pseudocode": "r12 = 0x1000193"
+          },
+          {
+            "address": 352274,
+            "message_offset": 218,
+            "blocks": [
+              21,
+              21
+            ],
+            "bytes": "1a13",
+            "assembly": "lrw r0, 0x18006c00",
+            "pseudocode": "r0 = 0x18006c00"
+          },
+          {
+            "address": 352276,
+            "message_offset": 220,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "6082",
+            "assembly": "ld.b r3, (r2, 0x0)",
+            "pseudocode": "r3 = *(u8 *)r2+0x0"
+          },
+          {
+            "address": 352278,
+            "message_offset": 222,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "0022",
+            "assembly": "addi r2, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352280,
+            "message_offset": 224,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "0a64",
+            "assembly": "cmpne r2, r0",
+            "pseudocode": "set condition: r2, r0"
+          },
+          {
+            "address": 352282,
+            "message_offset": 226,
+            "blocks": [
+              22,
+              22
+            ],
+            "bytes": "c56c",
+            "assembly": "xor r3, r1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352284,
+            "message_offset": 228,
+            "blocks": [
+              22,
+              23
+            ],
+            "bytes": "83c52184",
+            "assembly": "mult r1, r3, r12",
+            "pseudocode": ""
+          },
+          {
+            "address": 352288,
+            "message_offset": 232,
+            "blocks": [
+              23,
+              23
+            ],
+            "bytes": "fa0b",
+            "assembly": "bt 0x56014",
+            "pseudocode": "branch 0x56014"
+          },
+          {
+            "address": 352290,
+            "message_offset": 234,
+            "blocks": [
+              23,
+              23
+            ],
+            "bytes": "02eae0ad",
+            "assembly": "movi r2, 44512",
+            "pseudocode": "r2 = 0xade0"
+          },
+          {
+            "address": 352294,
+            "message_offset": 238,
+            "blocks": [
+              23,
+              24
+            ],
+            "bytes": "62c40249",
+            "assembly": "rotli r2, r2, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352298,
+            "message_offset": 242,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "22b2",
+            "assembly": "st.w r1, (r2, 0x8)",
+            "pseudocode": "*(u32 *)r2+0x8 = r1"
+          },
+          {
+            "address": 352300,
+            "message_offset": 244,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "5413",
+            "assembly": "lrw r2, 0xea921e20",
+            "pseudocode": "r2 = 0xea921e20"
+          },
+          {
+            "address": 352302,
+            "message_offset": 246,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "8e64",
+            "assembly": "cmpne r3, r2",
+            "pseudocode": "set condition: r3, r2"
+          },
+          {
+            "address": 352304,
+            "message_offset": 248,
+            "blocks": [
+              24,
+              24
+            ],
+            "bytes": "5d08",
+            "assembly": "bt 0x560ea",
+            "pseudocode": "branch 0x560ea"
+          },
+          {
+            "address": 352306,
+            "message_offset": 250,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "d814",
+            "assembly": "push r4-r11, r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 352308,
+            "message_offset": 252,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "2114",
+            "assembly": "subi r14, r14, 4",
+            "pseudocode": ""
+          },
+          {
+            "address": 352310,
+            "message_offset": 254,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "0035",
+            "assembly": "movi r5, 0",
+            "pseudocode": "r5 = 0x0"
+          },
+          {
+            "address": 352312,
+            "message_offset": 256,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "976d",
+            "assembly": "mov r6, r5",
+            "pseudocode": "r6 = 0x0"
+          },
+          {
+            "address": 352314,
+            "message_offset": 258,
+            "blocks": [
+              25,
+              25
+            ],
+            "bytes": "176e",
+            "assembly": "mov r8, r5",
+            "pseudocode": "r8 = 0x0"
+          },
+          {
+            "address": 352316,
+            "message_offset": 260,
+            "blocks": [
+              26,
+              26
+            ],
+            "bytes": "07ea03c0",
+            "assembly": "movi r7, 49155",
+            "pseudocode": "r7 = 0xc003"
+          },
+          {
+            "address": 352320,
+            "message_offset": 264,
+            "blocks": [
+              26,
+              26
+            ],
+            "bytes": "a7c50749",
+            "assembly": "rotli r7, r7, 13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352324,
+            "message_offset": 268,
+            "blocks": [
+              26,
+              27
+            ],
+            "bytes": "8bea6f00",
+            "assembly": "lrw r11, 0x3017b68",
+            "pseudocode": "r11 = ui.fill_rect"
+          },
+          {
+            "address": 352328,
+            "message_offset": 272,
+            "blocks": [
+              27,
+              27
+            ],
+            "bytes": "26c44a48",
+            "assembly": "lsri r10, r6, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352332,
+            "message_offset": 276,
+            "blocks": [
+              27,
+              27
+            ],
+            "bytes": "0426",
+            "assembly": "addi r6, 5",
+            "pseudocode": "r6 = 0x5"
+          },
+          {
+            "address": 352334,
+            "message_offset": 278,
+            "blocks": [
+              27,
+              28
+            ],
+            "bytes": "26c44948",
+            "assembly": "lsri r9, r6, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352338,
+            "message_offset": 282,
+            "blocks": [
+              28,
+              28
+            ],
+            "bytes": "636c",
+            "assembly": "mov r1, r8",
+            "pseudocode": "r1 = 0x0"
+          },
+          {
+            "address": 352340,
+            "message_offset": 284,
+            "blocks": [
+              28,
+              28
+            ],
+            "bytes": "0204",
+            "assembly": "br 0x56058",
+            "pseudocode": "branch 0x56058"
+          },
+          {
+            "address": 352342,
+            "message_offset": 286,
+            "blocks": [
+              28,
+              28
+            ],
+            "bytes": "536c",
+            "assembly": "mov r1, r4",
+            "pseudocode": "r1 = r4"
+          },
+          {
+            "address": 352344,
+            "message_offset": 288,
+            "blocks": [
+              28,
+              28
+            ],
+            "bytes": "1459",
+            "assembly": "addu r0, r1, r5",
+            "pseudocode": ""
+          },
+          {
+            "address": 352346,
+            "message_offset": 290,
+            "blocks": [
+              29,
+              29
+            ],
+            "bytes": "6248",
+            "assembly": "lsri r3, r0, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352348,
+            "message_offset": 292,
+            "blocks": [
+              29,
+              29
+            ],
+            "bytes": "40e40320",
+            "assembly": "andi r2, r0, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352352,
+            "message_offset": 296,
+            "blocks": [
+              29,
+              29
+            ],
+            "bytes": "e3d02300",
+            "assembly": "ldr.b r3, (r3, r7 << 0)",
+            "pseudocode": ""
+          },
+          {
+            "address": 352356,
+            "message_offset": 300,
+            "blocks": [
+              30,
+              30
+            ],
+            "bytes": "8860",
+            "assembly": "addu r2, r2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352358,
+            "message_offset": 302,
+            "blocks": [
+              30,
+              30
+            ],
+            "bytes": "cc74",
+            "assembly": "zextb r3, r3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352360,
+            "message_offset": 304,
+            "blocks": [
+              30,
+              30
+            ],
+            "bytes": "ca70",
+            "assembly": "asr r3, r2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352362,
+            "message_offset": 306,
+            "blocks": [
+              30,
+              30
+            ],
+            "bytes": "43e40320",
+            "assembly": "andi r2, r3, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352366,
+            "message_offset": 310,
+            "blocks": [
+              31,
+              31
+            ],
+            "bytes": "076d",
+            "assembly": "mov r4, r1",
+            "pseudocode": "r4 = r4"
+          },
+          {
+            "address": 352368,
+            "message_offset": 312,
+            "blocks": [
+              31,
+              31
+            ],
+            "bytes": "0024",
+            "assembly": "addi r4, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352370,
+            "message_offset": 314,
+            "blocks": [
+              31,
+              31
+            ],
+            "bytes": "44eb6000",
+            "assembly": "cmpnei r4, 96",
+            "pseudocode": "set condition: r4, 96"
+          },
+          {
+            "address": 352374,
+            "message_offset": 318,
+            "blocks": [
+              31,
+              31
+            ],
+            "bytes": "100c",
+            "assembly": "bf 0x56096",
+            "pseudocode": "branch 0x56096"
+          },
+          {
+            "address": 352376,
+            "message_offset": 320,
+            "blocks": [
+              32,
+              32
+            ],
+            "bytes": "a4c42c00",
+            "assembly": "addu r12, r4, r5",
+            "pseudocode": ""
+          },
+          {
+            "address": 352380,
+            "message_offset": 324,
+            "blocks": [
+              32,
+              32
+            ],
+            "bytes": "4cc44348",
+            "assembly": "lsri r3, r12, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352384,
+            "message_offset": 328,
+            "blocks": [
+              32,
+              33
+            ],
+            "bytes": "0ce40320",
+            "assembly": "andi r0, r12, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352388,
+            "message_offset": 332,
+            "blocks": [
+              33,
+              33
+            ],
+            "bytes": "e3d02300",
+            "assembly": "ldr.b r3, (r3, r7 << 0)",
+            "pseudocode": ""
+          },
+          {
+            "address": 352392,
+            "message_offset": 336,
+            "blocks": [
+              33,
+              33
+            ],
+            "bytes": "0060",
+            "assembly": "addu r0, r0",
+            "pseudocode": ""
+          },
+          {
+            "address": 352394,
+            "message_offset": 338,
+            "blocks": [
+              33,
+              33
+            ],
+            "bytes": "cc74",
+            "assembly": "zextb r3, r3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352396,
+            "message_offset": 340,
+            "blocks": [
+              34,
+              34
+            ],
+            "bytes": "c270",
+            "assembly": "asr r3, r0",
+            "pseudocode": ""
+          },
+          {
+            "address": 352398,
+            "message_offset": 342,
+            "blocks": [
+              34,
+              34
+            ],
+            "bytes": "03e40320",
+            "assembly": "andi r0, r3, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352402,
+            "message_offset": 346,
+            "blocks": [
+              34,
+              34
+            ],
+            "bytes": "0a64",
+            "assembly": "cmpne r2, r0",
+            "pseudocode": "set condition: r2, r0"
+          },
+          {
+            "address": 352404,
+            "message_offset": 348,
+            "blocks": [
+              34,
+              34
+            ],
+            "bytes": "ee0f",
+            "assembly": "bf 0x56070",
+            "pseudocode": "branch 0x56070"
+          },
+          {
+            "address": 352406,
+            "message_offset": 350,
+            "blocks": [
+              35,
+              35
+            ],
+            "bytes": "42c42c48",
+            "assembly": "lsli r12, r2, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352410,
+            "message_offset": 354,
+            "blocks": [
+              35,
+              35
+            ],
+            "bytes": "0863",
+            "assembly": "addu r12, r2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352412,
+            "message_offset": 356,
+            "blocks": [
+              35,
+              35
+            ],
+            "bytes": "8cc42348",
+            "assembly": "lsli r3, r12, 4",
+            "pseudocode": ""
+          },
+          {
+            "address": 352416,
+            "message_offset": 360,
+            "blocks": [
+              36,
+              36
+            ],
+            "bytes": "0c63",
+            "assembly": "addu r12, r3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352418,
+            "message_offset": 362,
+            "blocks": [
+              36,
+              36
+            ],
+            "bytes": "6cc44348",
+            "assembly": "lsri r3, r12, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352422,
+            "message_offset": 366,
+            "blocks": [
+              36,
+              36
+            ],
+            "bytes": "0241",
+            "assembly": "lsli r0, r1, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352424,
+            "message_offset": 368,
+            "blocks": [
+              36,
+              37
+            ],
+            "bytes": "4cc44c48",
+            "assembly": "lsri r12, r12, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352428,
+            "message_offset": 372,
+            "blocks": [
+              37,
+              37
+            ],
+            "bytes": "0460",
+            "assembly": "addu r0, r1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352430,
+            "message_offset": 374,
+            "blocks": [
+              37,
+              37
+            ],
+            "bytes": "acc42c48",
+            "assembly": "lsli r12, r12, 5",
+            "pseudocode": ""
+          },
+          {
+            "address": 352434,
+            "message_offset": 378,
+            "blocks": [
+              37,
+              37
+            ],
+            "bytes": "2b43",
+            "assembly": "lsli r1, r3, 11",
+            "pseudocode": ""
+          },
+          {
+            "address": 352436,
+            "message_offset": 380,
+            "blocks": [
+              38,
+              38
+            ],
+            "bytes": "046f",
+            "assembly": "or r12, r1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352438,
+            "message_offset": 382,
+            "blocks": [
+              38,
+              38
+            ],
+            "bytes": "4244",
+            "assembly": "lsli r2, r4, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352440,
+            "message_offset": 384,
+            "blocks": [
+              38,
+              38
+            ],
+            "bytes": "0c6f",
+            "assembly": "or r12, r3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352442,
+            "message_offset": 386,
+            "blocks": [
+              38,
+              38
+            ],
+            "bytes": "9060",
+            "assembly": "addu r2, r4",
+            "pseudocode": ""
+          },
+          {
+            "address": 352444,
+            "message_offset": 388,
+            "blocks": [
+              38,
+              39
+            ],
+            "bytes": "8edd0020",
+            "assembly": "st.w r12, (r14, 0x0)",
+            "pseudocode": "*(u32 *)r14+0x0 = r12"
+          },
+          {
+            "address": 352448,
+            "message_offset": 392,
+            "blocks": [
+              39,
+              39
+            ],
+            "bytes": "e76c",
+            "assembly": "mov r3, r9",
+            "pseudocode": "r3 = r9"
+          },
+          {
+            "address": 352450,
+            "message_offset": 394,
+            "blocks": [
+              39,
+              39
+            ],
+            "bytes": "414a",
+            "assembly": "lsri r2, r2, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352452,
+            "message_offset": 396,
+            "blocks": [
+              39,
+              39
+            ],
+            "bytes": "6b6c",
+            "assembly": "mov r1, r10",
+            "pseudocode": "r1 = r10"
+          },
+          {
+            "address": 352454,
+            "message_offset": 398,
+            "blocks": [
+              39,
+              39
+            ],
+            "bytes": "0148",
+            "assembly": "lsri r0, r0, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352456,
+            "message_offset": 400,
+            "blocks": [
+              40,
+              40
+            ],
+            "bytes": "ed7b",
+            "assembly": "jsr r11",
+            "pseudocode": "call r11"
+          },
+          {
+            "address": 352458,
+            "message_offset": 402,
+            "blocks": [
+              40,
+              40
+            ],
+            "bytes": "44eb6000",
+            "assembly": "cmpnei r4, 96",
+            "pseudocode": "set condition: r4, 96"
+          },
+          {
+            "address": 352462,
+            "message_offset": 406,
+            "blocks": [
+              40,
+              40
+            ],
+            "bytes": "c40b",
+            "assembly": "bt 0x56056",
+            "pseudocode": "branch 0x56056"
+          },
+          {
+            "address": 352464,
+            "message_offset": 408,
+            "blocks": [
+              40,
+              40
+            ],
+            "bytes": "5f25",
+            "assembly": "addi r5, 96",
+            "pseudocode": ""
+          },
+          {
+            "address": 352466,
+            "message_offset": 410,
+            "blocks": [
+              41,
+              41
+            ],
+            "bytes": "45eb0030",
+            "assembly": "cmpnei r5, 12288",
+            "pseudocode": "set condition: r5, 12288"
+          },
+          {
+            "address": 352470,
+            "message_offset": 414,
+            "blocks": [
+              41,
+              41
+            ],
+            "bytes": "b90b",
+            "assembly": "bt 0x56048",
+            "pseudocode": "branch 0x56048"
+          },
+          {
+            "address": 352472,
+            "message_offset": 416,
+            "blocks": [
+              41,
+              41
+            ],
+            "bytes": "02eae0ad",
+            "assembly": "movi r2, 44512",
+            "pseudocode": "r2 = 0xade0"
+          },
+          {
+            "address": 352476,
+            "message_offset": 420,
+            "blocks": [
+              42,
+              42
+            ],
+            "bytes": "62c40249",
+            "assembly": "rotli r2, r2, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352480,
+            "message_offset": 424,
+            "blocks": [
+              42,
+              42
+            ],
+            "bytes": "6192",
+            "assembly": "ld.w r3, (r2, 0x4)",
+            "pseudocode": "r3 = *(u32 *)r2+0x4"
+          },
+          {
+            "address": 352482,
+            "message_offset": 426,
+            "blocks": [
+              42,
+              42
+            ],
+            "bytes": "0023",
+            "assembly": "addi r3, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352484,
+            "message_offset": 428,
+            "blocks": [
+              42,
+              42
+            ],
+            "bytes": "61b2",
+            "assembly": "st.w r3, (r2, 0x4)",
+            "pseudocode": "*(u32 *)r2+0x4 = r3"
+          },
+          {
+            "address": 352486,
+            "message_offset": 430,
+            "blocks": [
+              43,
+              43
+            ],
+            "bytes": "0114",
+            "assembly": "addi r14, r14, 4",
+            "pseudocode": ""
+          },
+          {
+            "address": 352488,
+            "message_offset": 432,
+            "blocks": [
+              43,
+              43
+            ],
+            "bytes": "9814",
+            "assembly": "pop r4-r11, r15",
+            "pseudocode": "return to caller"
+          },
+          {
+            "address": 352490,
+            "message_offset": 434,
+            "blocks": [
+              43,
+              43
+            ],
+            "bytes": "3c78",
+            "assembly": "rts",
+            "pseudocode": "return to caller"
+          },
+          {
+            "address": 352492,
+            "message_offset": 436,
+            "blocks": [
+              43,
+              43
+            ],
+            "bytes": "03ea8026",
+            "assembly": "movi r3, 9856",
+            "pseudocode": "r3 = 0x2680"
+          },
+          {
+            "address": 352496,
+            "message_offset": 440,
+            "blocks": [
+              44,
+              44
+            ],
+            "bytes": "b23b",
+            "assembly": "bseti r3, 18",
+            "pseudocode": ""
+          },
+          {
+            "address": 352498,
+            "message_offset": 442,
+            "blocks": [
+              44,
+              44
+            ],
+            "bytes": "01eae0ad",
+            "assembly": "movi r1, 44512",
+            "pseudocode": "r1 = 0xade0"
+          },
+          {
+            "address": 352502,
+            "message_offset": 446,
+            "blocks": [
+              44,
+              44
+            ],
+            "bytes": "61c40149",
+            "assembly": "rotli r1, r1, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352506,
+            "message_offset": 450,
+            "blocks": [
+              45,
+              45
+            ],
+            "bytes": "7493",
+            "assembly": "ld.w r3, (r3, 0x50)",
+            "pseudocode": "r3 = *(u32 *)r3+0x50"
+          },
+          {
+            "address": 352508,
+            "message_offset": 452,
+            "blocks": [
+              45,
+              45
+            ],
+            "bytes": "674b",
+            "assembly": "lsri r3, r3, 7",
+            "pseudocode": ""
+          },
+          {
+            "address": 352510,
+            "message_offset": 454,
+            "blocks": [
+              45,
+              45
+            ],
+            "bytes": "4091",
+            "assembly": "ld.w r2, (r1, 0x0)",
+            "pseudocode": "r2 = *(u32 *)r1+0x0"
+          },
+          {
+            "address": 352512,
+            "message_offset": 456,
+            "blocks": [
+              45,
+              45
+            ],
+            "bytes": "ca64",
+            "assembly": "cmpne r2, r3",
+            "pseudocode": "set condition: r2, r3"
+          },
+          {
+            "address": 352514,
+            "message_offset": 458,
+            "blocks": [
+              45,
+              45
+            ],
+            "bytes": "100c",
+            "assembly": "bf 0x56122",
+            "pseudocode": "branch 0x56122"
+          },
+          {
+            "address": 352516,
+            "message_offset": 460,
+            "blocks": [
+              46,
+              46
+            ],
+            "bytes": "02eae0f8",
+            "assembly": "movi r2, 63712",
+            "pseudocode": "r2 = 0xf8e0"
+          },
+          {
+            "address": 352520,
+            "message_offset": 464,
+            "blocks": [
+              46,
+              46
+            ],
+            "bytes": "42c40249",
+            "assembly": "rotli r2, r2, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352524,
+            "message_offset": 468,
+            "blocks": [
+              46,
+              46
+            ],
+            "bytes": "1e92",
+            "assembly": "ld.w r0, (r2, 0x78)",
+            "pseudocode": "r0 = *(u32 *)r2+0x78"
+          },
+          {
+            "address": 352526,
+            "message_offset": 470,
+            "blocks": [
+              47,
+              47
+            ],
+            "bytes": "20e90a00",
+            "assembly": "bnez r0, 0x56122",
+            "pseudocode": "branch r0, 0x56122"
+          },
+          {
+            "address": 352530,
+            "message_offset": 474,
+            "blocks": [
+              47,
+              47
+            ],
+            "bytes": "d014",
+            "assembly": "push r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 352532,
+            "message_offset": 476,
+            "blocks": [
+              47,
+              47
+            ],
+            "bytes": "60b1",
+            "assembly": "st.w r3, (r1, 0x0)",
+            "pseudocode": "*(u32 *)r1+0x0 = r3"
+          },
+          {
+            "address": 352534,
+            "message_offset": 478,
+            "blocks": [
+              47,
+              47
+            ],
+            "bytes": "7c11",
+            "assembly": "lrw r3, 0x56000",
+            "pseudocode": "r3 = payload.resident"
+          },
+          {
+            "address": 352536,
+            "message_offset": 480,
+            "blocks": [
+              48,
+              48
+            ],
+            "bytes": "0430",
+            "assembly": "movi r0, 4",
+            "pseudocode": "r0 = 0x4"
+          },
+          {
+            "address": 352538,
+            "message_offset": 482,
+            "blocks": [
+              48,
+              48
+            ],
+            "bytes": "7eb2",
+            "assembly": "st.w r3, (r2, 0x78)",
+            "pseudocode": "*(u32 *)r2+0x78 = payload.resident"
+          },
+          {
+            "address": 352540,
+            "message_offset": 484,
+            "blocks": [
+              48,
+              48
+            ],
+            "bytes": "7b11",
+            "assembly": "lrw r3, 0x30555a0",
+            "pseudocode": "r3 = ui.post_event"
+          },
+          {
+            "address": 352542,
+            "message_offset": 486,
+            "blocks": [
+              48,
+              48
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call ui.post_event"
+          },
+          {
+            "address": 352544,
+            "message_offset": 488,
+            "blocks": [
+              48,
+              48
+            ],
+            "bytes": "9014",
+            "assembly": "pop r15",
+            "pseudocode": "return to caller"
+          },
+          {
+            "address": 352546,
+            "message_offset": 490,
+            "blocks": [
+              49,
+              49
+            ],
+            "bytes": "3c78",
+            "assembly": "rts",
+            "pseudocode": "return to caller"
+          },
+          {
+            "address": 352548,
+            "message_offset": 492,
+            "blocks": [
+              49,
+              49
+            ],
+            "bytes": "d314",
+            "assembly": "push r4-r6, r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 352550,
+            "message_offset": 494,
+            "blocks": [
+              49,
+              49
+            ],
+            "bytes": "4839",
+            "assembly": "cmpnei r1, 8",
+            "pseudocode": "set condition: r1, 8"
+          },
+          {
+            "address": 352552,
+            "message_offset": 496,
+            "blocks": [
+              49,
+              49
+            ],
+            "bytes": "0b08",
+            "assembly": "bt 0x5613e",
+            "pseudocode": "branch 0x5613e"
+          },
+          {
+            "address": 352554,
+            "message_offset": 498,
+            "blocks": [
+              49,
+              50
+            ],
+            "bytes": "8cea3900",
+            "assembly": "lrw r12, 0x56220",
+            "pseudocode": "r12 = 0x56220"
+          },
+          {
+            "address": 352558,
+            "message_offset": 502,
+            "blocks": [
+              50,
+              50
+            ],
+            "bytes": "0033",
+            "assembly": "movi r3, 0",
+            "pseudocode": "r3 = 0x0"
+          },
+          {
+            "address": 352560,
+            "message_offset": 504,
+            "blocks": [
+              50,
+              50
+            ],
+            "bytes": "60d02200",
+            "assembly": "ldr.b r2, (r0, r3 << 0)",
+            "pseudocode": ""
+          },
+          {
+            "address": 352564,
+            "message_offset": 508,
+            "blocks": [
+              50,
+              50
+            ],
+            "bytes": "8874",
+            "assembly": "zextb r2, r2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352566,
+            "message_offset": 510,
+            "blocks": [
+              51,
+              51
+            ],
+            "bytes": "acd90000",
+            "assembly": "ld.b r13, (r12, 0x0)",
+            "pseudocode": "r13 = *(u8 *)0x56220"
+          },
+          {
+            "address": 352570,
+            "message_offset": 514,
+            "blocks": [
+              51,
+              51
+            ],
+            "bytes": "4a67",
+            "assembly": "cmpne r2, r13",
+            "pseudocode": "set condition: r2, r13"
+          },
+          {
+            "address": 352572,
+            "message_offset": 516,
+            "blocks": [
+              51,
+              51
+            ],
+            "bytes": "040c",
+            "assembly": "bf 0x56144",
+            "pseudocode": "branch 0x56144"
+          },
+          {
+            "address": 352574,
+            "message_offset": 518,
+            "blocks": [
+              51,
+              51
+            ],
+            "bytes": "7511",
+            "assembly": "lrw r3, 0x302b72c",
+            "pseudocode": "r3 = cps.transmit"
+          },
+          {
+            "address": 352576,
+            "message_offset": 520,
+            "blocks": [
+              52,
+              52
+            ],
+            "bytes": "cd7b",
+            "assembly": "jsr r3",
+            "pseudocode": "call cps.transmit"
+          },
+          {
+            "address": 352578,
+            "message_offset": 522,
+            "blocks": [
+              52,
+              52
+            ],
+            "bytes": "9314",
+            "assembly": "pop r4-r6, r15",
+            "pseudocode": "return to caller"
+          },
+          {
+            "address": 352580,
+            "message_offset": 524,
+            "blocks": [
+              52,
+              52
+            ],
+            "bytes": "0023",
+            "assembly": "addi r3, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352582,
+            "message_offset": 526,
+            "blocks": [
+              52,
+              52
+            ],
+            "bytes": "483b",
+            "assembly": "cmpnei r3, 8",
+            "pseudocode": "set condition: r3, 8"
+          },
+          {
+            "address": 352584,
+            "message_offset": 528,
+            "blocks": [
+              52,
+              53
+            ],
+            "bytes": "8ce50000",
+            "assembly": "addi r12, r12, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352588,
+            "message_offset": 532,
+            "blocks": [
+              53,
+              53
+            ],
+            "bytes": "f20b",
+            "assembly": "bt 0x56130",
+            "pseudocode": "branch 0x56130"
+          },
+          {
+            "address": 352590,
+            "message_offset": 534,
+            "blocks": [
+              53,
+              53
+            ],
+            "bytes": "4a11",
+            "assembly": "lrw r2, 0x811c9dc5",
+            "pseudocode": "r2 = 0x811c9dc5"
+          },
+          {
+            "address": 352592,
+            "message_offset": 536,
+            "blocks": [
+              53,
+              53
+            ],
+            "bytes": "a031",
+            "assembly": "movi r1, 160",
+            "pseudocode": "r1 = 0xa0"
+          },
+          {
+            "address": 352594,
+            "message_offset": 538,
+            "blocks": [
+              53,
+              53
+            ],
+            "bytes": "2241",
+            "assembly": "lsli r1, r1, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352596,
+            "message_offset": 540,
+            "blocks": [
+              54,
+              54
+            ],
+            "bytes": "0b6f",
+            "assembly": "mov r12, r2",
+            "pseudocode": "r12 = 0x811c9dc5"
+          },
+          {
+            "address": 352598,
+            "message_offset": 542,
+            "blocks": [
+              54,
+              54
+            ],
+            "bytes": "0030",
+            "assembly": "movi r0, 0",
+            "pseudocode": "r0 = 0x0"
+          },
+          {
+            "address": 352600,
+            "message_offset": 544,
+            "blocks": [
+              54,
+              54
+            ],
+            "bytes": "05ea03c0",
+            "assembly": "movi r5, 49155",
+            "pseudocode": "r5 = 0xc003"
+          },
+          {
+            "address": 352604,
+            "message_offset": 548,
+            "blocks": [
+              54,
+              55
+            ],
+            "bytes": "a5c50549",
+            "assembly": "rotli r5, r5, 13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352608,
+            "message_offset": 552,
+            "blocks": [
+              55,
+              55
+            ],
+            "bytes": "2fea0001",
+            "assembly": "movih r15, 256",
+            "pseudocode": "r15 = 0x1000000"
+          },
+          {
+            "address": 352612,
+            "message_offset": 556,
+            "blocks": [
+              55,
+              55
+            ],
+            "bytes": "efe59201",
+            "assembly": "addi r15, r15, 403",
+            "pseudocode": "r15 = 0x1000193"
+          },
+          {
+            "address": 352616,
+            "message_offset": 560,
+            "blocks": [
+              56,
+              56
+            ],
+            "bytes": "8b6d",
+            "assembly": "mov r6, r2",
+            "pseudocode": "r6 = 0x811c9dc5"
+          },
+          {
+            "address": 352618,
+            "message_offset": 562,
+            "blocks": [
+              56,
+              56
+            ],
+            "bytes": "a0d02d00",
+            "assembly": "ldr.b r13, (r0, r5 << 0)",
+            "pseudocode": ""
+          },
+          {
+            "address": 352622,
+            "message_offset": 566,
+            "blocks": [
+              56,
+              56
+            ],
+            "bytes": "7477",
+            "assembly": "zextb r13, r13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352624,
+            "message_offset": 568,
+            "blocks": [
+              56,
+              56
+            ],
+            "bytes": "356f",
+            "assembly": "xor r12, r13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352626,
+            "message_offset": 570,
+            "blocks": [
+              57,
+              57
+            ],
+            "bytes": "b56c",
+            "assembly": "xor r2, r13",
+            "pseudocode": ""
+          },
+          {
+            "address": 352628,
+            "message_offset": 572,
+            "blocks": [
+              57,
+              57
+            ],
+            "bytes": "0029",
+            "assembly": "subi r1, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352630,
+            "message_offset": 574,
+            "blocks": [
+              57,
+              57
+            ],
+            "bytes": "3c7f",
+            "assembly": "mult r12, r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 352632,
+            "message_offset": 576,
+            "blocks": [
+              57,
+              57
+            ],
+            "bytes": "bc7c",
+            "assembly": "mult r2, r15",
+            "pseudocode": ""
+          },
+          {
+            "address": 352634,
+            "message_offset": 578,
+            "blocks": [
+              57,
+              57
+            ],
+            "bytes": "8258",
+            "assembly": "addi r4, r0, 1",
+            "pseudocode": "r4 = 0x1"
+          },
+          {
+            "address": 352636,
+            "message_offset": 580,
+            "blocks": [
+              58,
+              58
+            ],
+            "bytes": "01e90900",
+            "assembly": "bez r1, 0x5618e",
+            "pseudocode": "branch r1, 0x5618e"
+          },
+          {
+            "address": 352640,
+            "message_offset": 584,
+            "blocks": [
+              58,
+              58
+            ],
+            "bytes": "40ebff0b",
+            "assembly": "cmpnei r0, 3071",
+            "pseudocode": "set condition: r0, 3071"
+          },
+          {
+            "address": 352644,
+            "message_offset": 588,
+            "blocks": [
+              58,
+              58
+            ],
+            "bytes": "050c",
+            "assembly": "bf 0x5618e",
+            "pseudocode": "branch 0x5618e"
+          },
+          {
+            "address": 352646,
+            "message_offset": 590,
+            "blocks": [
+              59,
+              59
+            ],
+            "bytes": "136c",
+            "assembly": "mov r0, r4",
+            "pseudocode": "r0 = r4"
+          },
+          {
+            "address": 352648,
+            "message_offset": 592,
+            "blocks": [
+              59,
+              59
+            ],
+            "bytes": "4f6f",
+            "assembly": "mov r13, r3",
+            "pseudocode": "r13 = r3"
+          },
+          {
+            "address": 352650,
+            "message_offset": 594,
+            "blocks": [
+              59,
+              59
+            ],
+            "bytes": "f76c",
+            "assembly": "mov r3, r13",
+            "pseudocode": "r3 = r3"
+          },
+          {
+            "address": 352652,
+            "message_offset": 596,
+            "blocks": [
+              59,
+              59
+            ],
+            "bytes": "ef07",
+            "assembly": "br 0x5616a",
+            "pseudocode": "branch 0x5616a"
+          },
+          {
+            "address": 352654,
+            "message_offset": 598,
+            "blocks": [
+              59,
+              60
+            ],
+            "bytes": "a3e50000",
+            "assembly": "addi r13, r3, 1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352658,
+            "message_offset": 602,
+            "blocks": [
+              60,
+              60
+            ],
+            "bytes": "01eae4ad",
+            "assembly": "movi r1, 44516",
+            "pseudocode": "r1 = 0xade4"
+          },
+          {
+            "address": 352662,
+            "message_offset": 606,
+            "blocks": [
+              60,
+              60
+            ],
+            "bytes": "61c40149",
+            "assembly": "rotli r1, r1, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352666,
+            "message_offset": 610,
+            "blocks": [
+              61,
+              61
+            ],
+            "bytes": "6243",
+            "assembly": "lsli r3, r3, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352668,
+            "message_offset": 612,
+            "blocks": [
+              61,
+              61
+            ],
+            "bytes": "c460",
+            "assembly": "addu r3, r1",
+            "pseudocode": ""
+          },
+          {
+            "address": 352670,
+            "message_offset": 614,
+            "blocks": [
+              61,
+              61
+            ],
+            "bytes": "44eb000c",
+            "assembly": "cmpnei r4, 3072",
+            "pseudocode": "set condition: r4, 3072"
+          },
+          {
+            "address": 352674,
+            "message_offset": 618,
+            "blocks": [
+              61,
+              61
+            ],
+            "bytes": "40b3",
+            "assembly": "st.w r2, (r3, 0x0)",
+            "pseudocode": "*(u32 *)r3+0x0 = r2"
+          },
+          {
+            "address": 352676,
+            "message_offset": 620,
+            "blocks": [
+              62,
+              62
+            ],
+            "bytes": "136c",
+            "assembly": "mov r0, r4",
+            "pseudocode": "r0 = r4"
+          },
+          {
+            "address": 352678,
+            "message_offset": 622,
+            "blocks": [
+              62,
+              62
+            ],
+            "bytes": "050c",
+            "assembly": "bf 0x561b0",
+            "pseudocode": "branch 0x561b0"
+          },
+          {
+            "address": 352680,
+            "message_offset": 624,
+            "blocks": [
+              62,
+              62
+            ],
+            "bytes": "a031",
+            "assembly": "movi r1, 160",
+            "pseudocode": "r1 = 0xa0"
+          },
+          {
+            "address": 352682,
+            "message_offset": 626,
+            "blocks": [
+              62,
+              62
+            ],
+            "bytes": "2241",
+            "assembly": "lsli r1, r1, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352684,
+            "message_offset": 628,
+            "blocks": [
+              62,
+              62
+            ],
+            "bytes": "9b6c",
+            "assembly": "mov r2, r6",
+            "pseudocode": "r2 = r6"
+          },
+          {
+            "address": 352686,
+            "message_offset": 630,
+            "blocks": [
+              63,
+              63
+            ],
+            "bytes": "ee07",
+            "assembly": "br 0x5618a",
+            "pseudocode": "branch 0x5618a"
+          },
+          {
+            "address": 352688,
+            "message_offset": 632,
+            "blocks": [
+              63,
+              63
+            ],
+            "bytes": "03eae0ad",
+            "assembly": "movi r3, 44512",
+            "pseudocode": "r3 = 0xade0"
+          },
+          {
+            "address": 352692,
+            "message_offset": 636,
+            "blocks": [
+              63,
+              63
+            ],
+            "bytes": "63c40349",
+            "assembly": "rotli r3, r3, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352696,
+            "message_offset": 640,
+            "blocks": [
+              64,
+              64
+            ],
+            "bytes": "5710",
+            "assembly": "lrw r2, 0x504d4206",
+            "pseudocode": "r2 = 0x504d4206"
+          },
+          {
+            "address": 352698,
+            "message_offset": 642,
+            "blocks": [
+              64,
+              64
+            ],
+            "bytes": "00eae4ad",
+            "assembly": "movi r0, 44516",
+            "pseudocode": "r0 = 0xade4"
+          },
+          {
+            "address": 352702,
+            "message_offset": 646,
+            "blocks": [
+              64,
+              64
+            ],
+            "bytes": "60c40049",
+            "assembly": "rotli r0, r0, 3",
+            "pseudocode": ""
+          },
+          {
+            "address": 352706,
+            "message_offset": 650,
+            "blocks": [
+              65,
+              65
+            ],
+            "bytes": "48b3",
+            "assembly": "st.w r2, (r3, 0x20)",
+            "pseudocode": "*(u32 *)r3+0x20 = 0x504d4206"
+          },
+          {
+            "address": 352708,
+            "message_offset": 652,
+            "blocks": [
+              65,
+              65
+            ],
+            "bytes": "5510",
+            "assembly": "lrw r2, 0x21393430",
+            "pseudocode": "r2 = 0x21393430"
+          },
+          {
+            "address": 352710,
+            "message_offset": 654,
+            "blocks": [
+              65,
+              65
+            ],
+            "bytes": "49b3",
+            "assembly": "st.w r2, (r3, 0x24)",
+            "pseudocode": "*(u32 *)r3+0x24 = 0x21393430"
+          },
+          {
+            "address": 352712,
+            "message_offset": 656,
+            "blocks": [
+              65,
+              65
+            ],
+            "bytes": "5510",
+            "assembly": "lrw r2, 0x64056c60",
+            "pseudocode": "r2 = payload.image_fnv"
+          },
+          {
+            "address": 352714,
+            "message_offset": 658,
+            "blocks": [
+              65,
+              66
+            ],
+            "bytes": "83dd0a20",
+            "assembly": "st.w r12, (r3, 0x28)",
+            "pseudocode": "*(u32 *)r3+0x28 = r12"
+          },
+          {
+            "address": 352718,
+            "message_offset": 662,
+            "blocks": [
+              66,
+              66
+            ],
+            "bytes": "4bb3",
+            "assembly": "st.w r2, (r3, 0x2c)",
+            "pseudocode": "*(u32 *)r3+0x2c = payload.image_fnv"
+          },
+          {
+            "address": 352720,
+            "message_offset": 664,
+            "blocks": [
+              66,
+              66
+            ],
+            "bytes": "4193",
+            "assembly": "ld.w r2, (r3, 0x4)",
+            "pseudocode": "r2 = *(u32 *)r3+0x4"
+          },
+          {
+            "address": 352722,
+            "message_offset": 666,
+            "blocks": [
+              66,
+              66
+            ],
+            "bytes": "4cb3",
+            "assembly": "st.w r2, (r3, 0x30)",
+            "pseudocode": "*(u32 *)r3+0x30 = r2"
+          },
+          {
+            "address": 352724,
+            "message_offset": 668,
+            "blocks": [
+              66,
+              67
+            ],
+            "bytes": "02ea8026",
+            "assembly": "movi r2, 9856",
+            "pseudocode": "r2 = 0x2680"
+          },
+          {
+            "address": 352728,
+            "message_offset": 672,
+            "blocks": [
+              67,
+              67
+            ],
+            "bytes": "b23a",
+            "assembly": "bseti r2, 18",
+            "pseudocode": ""
+          },
+          {
+            "address": 352730,
+            "message_offset": 674,
+            "blocks": [
+              67,
+              67
+            ],
+            "bytes": "3192",
+            "assembly": "ld.w r1, (r2, 0x44)",
+            "pseudocode": "r1 = *(u32 *)r2+0x44"
+          },
+          {
+            "address": 352732,
+            "message_offset": 676,
+            "blocks": [
+              67,
+              67
+            ],
+            "bytes": "2db3",
+            "assembly": "st.w r1, (r3, 0x34)",
+            "pseudocode": "*(u32 *)r3+0x34 = r1"
+          },
+          {
+            "address": 352734,
+            "message_offset": 678,
+            "blocks": [
+              67,
+              68
+            ],
+            "bytes": "01eae0f8",
+            "assembly": "movi r1, 63712",
+            "pseudocode": "r1 = 0xf8e0"
+          },
+          {
+            "address": 352738,
+            "message_offset": 682,
+            "blocks": [
+              68,
+              68
+            ],
+            "bytes": "41c40149",
+            "assembly": "rotli r1, r1, 2",
+            "pseudocode": ""
+          },
+          {
+            "address": 352742,
+            "message_offset": 686,
+            "blocks": [
+              68,
+              68
+            ],
+            "bytes": "3e91",
+            "assembly": "ld.w r1, (r1, 0x78)",
+            "pseudocode": "r1 = *(u32 *)r1+0x78"
+          },
+          {
+            "address": 352744,
+            "message_offset": 688,
+            "blocks": [
+              68,
+              68
+            ],
+            "bytes": "2eb3",
+            "assembly": "st.w r1, (r3, 0x38)",
+            "pseudocode": "*(u32 *)r3+0x38 = r1"
+          },
+          {
+            "address": 352746,
+            "message_offset": 690,
+            "blocks": [
+              69,
+              69
+            ],
+            "bytes": "5492",
+            "assembly": "ld.w r2, (r2, 0x50)",
+            "pseudocode": "r2 = *(u32 *)r2+0x50"
+          },
+          {
+            "address": 352748,
+            "message_offset": 692,
+            "blocks": [
+              69,
+              69
+            ],
+            "bytes": "4fb3",
+            "assembly": "st.w r2, (r3, 0x3c)",
+            "pseudocode": "*(u32 *)r3+0x3c = r2"
+          },
+          {
+            "address": 352750,
+            "message_offset": 694,
+            "blocks": [
+              69,
+              69
+            ],
+            "bytes": "3431",
+            "assembly": "movi r1, 52",
+            "pseudocode": "r1 = 0x34"
+          },
+          {
+            "address": 352752,
+            "message_offset": 696,
+            "blocks": [
+              69,
+              69
+            ],
+            "bytes": "a707",
+            "assembly": "br 0x5613e",
+            "pseudocode": "branch 0x5613e"
+          },
+          {
+            "address": 352754,
+            "message_offset": 698,
+            "blocks": [
+              69,
+              69
+            ],
+            "bytes": "0000",
+            "assembly": "bkpt",
+            "pseudocode": ""
+          },
+          {
+            "address": 352756,
+            "message_offset": 700,
+            "blocks": [
+              70,
+              70
+            ],
+            "bytes": "c59d1c81",
+            "assembly": ".word 0x811c9dc5",
+            "pseudocode": "literal 0x811c9dc5"
+          },
+          {
+            "address": 352760,
+            "message_offset": 704,
+            "blocks": [
+              70,
+              70
+            ],
+            "bytes": "006c0018",
+            "assembly": ".word 0x18006c00",
+            "pseudocode": "literal 0x18006c00"
+          },
+          {
+            "address": 352764,
+            "message_offset": 708,
+            "blocks": [
+              70,
+              71
+            ],
+            "bytes": "201e92ea",
+            "assembly": ".word 0xea921e20",
+            "pseudocode": "literal 0xea921e20"
+          },
+          {
+            "address": 352770,
+            "message_offset": 714,
+            "blocks": [
+              71,
+              71
+            ],
+            "bytes": "0103",
+            "assembly": "lrw r0, [pc, 632]",
+            "pseudocode": "r0 = [pc"
+          },
+          {
+            "address": 352772,
+            "message_offset": 716,
+            "blocks": [
+              71,
+              71
+            ],
+            "bytes": "00600500",
+            "assembly": ".word 0x56000",
+            "pseudocode": "literal payload.resident"
+          },
+          {
+            "address": 352776,
+            "message_offset": 720,
+            "blocks": [
+              72,
+              72
+            ],
+            "bytes": "a0550503",
+            "assembly": ".word 0x30555a0",
+            "pseudocode": "literal ui.post_event"
+          },
+          {
+            "address": 352780,
+            "message_offset": 724,
+            "blocks": [
+              72,
+              72
+            ],
+            "bytes": "20620500",
+            "assembly": ".word 0x56220",
+            "pseudocode": "literal 0x56220"
+          },
+          {
+            "address": 352784,
+            "message_offset": 728,
+            "blocks": [
+              72,
+              73
+            ],
+            "bytes": "2cb70203",
+            "assembly": ".word 0x302b72c",
+            "pseudocode": "literal cps.transmit"
+          },
+          {
+            "address": 352788,
+            "message_offset": 732,
+            "blocks": [
+              73,
+              73
+            ],
+            "bytes": "06424d50",
+            "assembly": ".word 0x504d4206",
+            "pseudocode": "literal 0x504d4206"
+          },
+          {
+            "address": 352792,
+            "message_offset": 736,
+            "blocks": [
+              73,
+              73
+            ],
+            "bytes": "30343921",
+            "assembly": ".word 0x21393430",
+            "pseudocode": "literal 0x21393430"
+          },
+          {
+            "address": 352796,
+            "message_offset": 740,
+            "blocks": [
+              74,
+              74
+            ],
+            "bytes": "606c0564",
+            "assembly": ".word 0x64056c60",
+            "pseudocode": "literal payload.image_fnv"
+          }
+        ]
+      }
+    ],
+    "data_regions": [
+      {
+        "message_offset": 744,
+        "length": 8,
+        "meaning": "display strings and packed QR matrix"
+      }
+    ],
+    "behavior": [
+      "Install the received resident at 0x56000, update its callback/state, and return to the firmware caller."
+    ],
+    "note": "Assembly is decoded from the packet bytes. Pseudocode comments describe individual instructions and known ABI calls; they are not recovered original source."
+  },
+  "messages": [
+    {
+      "wire_index": 64,
+      "hex": "433000007b12d687d350e9d2",
+      "ascii": "C0..{....P..",
+      "group": false,
+      "response_requested": true,
+      "dpf": 3,
+      "sap": 3,
+      "destination": 123,
+      "source": 1234567,
+      "first_try": true,
+      "declared_blocks": 83,
+      "send_seq": 5,
+      "pad_octets": 0,
+      "resynchronize": false,
+      "fragment_seq": 0,
+      "header_crc16": "e9d2",
+      "header_crc_ok": true,
+      "blocks": [
+        {
+          "wire_index": 65,
+          "dbsn": 0,
+          "crc9": "0fd",
+          "crc9_ok": true,
+          "hex": "00fd0000000012277e277e00",
+          "data_hex": "0000000012277e277e00",
+          "ascii": ".....'~'~.",
+          "copy_address": "0x0003c2b6",
+          "copy_length": 10,
+          "counter_after": "0x0000000a",
+          "meaning": "application discriminator / APRS-text prefix"
+        },
+        {
+          "wire_index": 66,
+          "dbsn": 1,
+          "crc9": "03f",
+          "crc9_ok": true,
+          "hex": "023f0000000000000000d014",
+          "data_hex": "0000000000000000d014",
+          "ascii": "..........",
+          "copy_address": "0x0003c2c0",
+          "copy_length": 10,
+          "counter_after": "0x00000014",
+          "meaning": "staged payload +0x0..+0x2; RX installer"
+        },
+        {
+          "wire_index": 67,
+          "dbsn": 2,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "041f22ea040042ecc42623ea",
+          "data_hex": "22ea040042ecc42623ea",
+          "ascii": "\"...B..&#.",
+          "copy_address": "0x0003c2ca",
+          "copy_length": 10,
+          "counter_after": "0x0000001e",
+          "meaning": "staged payload +0x2..+0xc; RX installer"
+        },
+        {
+          "wire_index": 68,
+          "dbsn": 3,
+          "crc9": "065",
+          "crc9_ok": true,
+          "hex": "0665000063ec000060b220ea",
+          "data_hex": "000063ec000060b220ea",
+          "ascii": "..c...`. .",
+          "copy_address": "0x0003c2d4",
+          "copy_length": 10,
+          "counter_after": "0x00000028",
+          "meaning": "staged payload +0xc..+0x16; RX installer"
+        },
+        {
+          "wire_index": 69,
+          "dbsn": 4,
+          "crc9": "0d2",
+          "crc9_ok": true,
+          "hex": "08d2050000ec006021ea0300",
+          "data_hex": "050000ec006021ea0300",
+          "ascii": ".....`!...",
+          "copy_address": "0x0003c2de",
+          "copy_length": 10,
+          "counter_after": "0x00000032",
+          "meaning": "staged payload +0x16..+0x20; RX installer"
+        },
+        {
+          "wire_index": 70,
+          "dbsn": 5,
+          "crc9": "1e4",
+          "crc9_ok": true,
+          "hex": "0be421ec7ec322ea000042ec",
+          "data_hex": "21ec7ec322ea000042ec",
+          "ascii": "!.~.\"...B.",
+          "copy_address": "0x0003c2e8",
+          "copy_length": 10,
+          "counter_after": "0x0000003c",
+          "meaning": "staged payload +0x20..+0x2a; RX installer"
+        },
+        {
+          "wire_index": 71,
+          "dbsn": 6,
+          "crc9": "06e",
+          "crc9_ok": true,
+          "hex": "0c6e280223ea020063ec38b3",
+          "data_hex": "280223ea020063ec38b3",
+          "ascii": "(.#...c.8.",
+          "copy_address": "0x0003c2f2",
+          "copy_length": 10,
+          "counter_after": "0x00000046",
+          "meaning": "staged payload +0x2a..+0x34; RX installer"
+        },
+        {
+          "wire_index": 72,
+          "dbsn": 7,
+          "crc9": "157",
+          "crc9_ok": true,
+          "hex": "0f57cd7b22ea050042ec006f",
+          "data_hex": "cd7b22ea050042ec006f",
+          "ascii": ".{\"...B..o",
+          "copy_address": "0x0003c2fc",
+          "copy_length": 10,
+          "counter_after": "0x00000050",
+          "meaning": "staged payload +0x34..+0x3e; RX installer"
+        },
+        {
+          "wire_index": 73,
+          "dbsn": 8,
+          "crc9": "19a",
+          "crc9_ok": true,
+          "hex": "119a23eaffff63ecffff60b2",
+          "data_hex": "23eaffff63ecffff60b2",
+          "ascii": "#...c...`.",
+          "copy_address": "0x0003c306",
+          "copy_length": 10,
+          "counter_after": "0x0000005a",
+          "meaning": "staged payload +0x3e..+0x48; RX installer"
+        },
+        {
+          "wire_index": 74,
+          "dbsn": 9,
+          "crc9": "170",
+          "crc9_ok": true,
+          "hex": "137022ea050042ec046f23ea",
+          "data_hex": "22ea050042ec046f23ea",
+          "ascii": "\"...B..o#.",
+          "copy_address": "0x0003c310",
+          "copy_length": 10,
+          "counter_after": "0x00000064",
+          "meaning": "staged payload +0x48..+0x52; RX installer"
+        },
+        {
+          "wire_index": 75,
+          "dbsn": 10,
+          "crc9": "0cc",
+          "crc9_ok": true,
+          "hex": "14cc000063ec000060b222ea",
+          "data_hex": "000063ec000060b222ea",
+          "ascii": "..c...`.\".",
+          "copy_address": "0x0003c31a",
+          "copy_length": 10,
+          "counter_after": "0x0000006e",
+          "meaning": "staged payload +0x52..+0x5c; RX installer"
+        },
+        {
+          "wire_index": 76,
+          "dbsn": 11,
+          "crc9": "0f8",
+          "crc9_ok": true,
+          "hex": "16f8050042ec086f23ea0000",
+          "data_hex": "050042ec086f23ea0000",
+          "ascii": "..B..o#...",
+          "copy_address": "0x0003c324",
+          "copy_length": 10,
+          "counter_after": "0x00000078",
+          "meaning": "staged payload +0x5c..+0x66; RX installer"
+        },
+        {
+          "wire_index": 77,
+          "dbsn": 12,
+          "crc9": "072",
+          "crc9_ok": true,
+          "hex": "187263ec000060b222ea0018",
+          "data_hex": "63ec000060b222ea0018",
+          "ascii": "c...`.\"...",
+          "copy_address": "0x0003c32e",
+          "copy_length": 10,
+          "counter_after": "0x00000082",
+          "meaning": "staged payload +0x66..+0x70; RX installer"
+        },
+        {
+          "wire_index": 78,
+          "dbsn": 13,
+          "crc9": "110",
+          "crc9_ok": true,
+          "hex": "1b1042ec880a23ea050063ec",
+          "data_hex": "42ec880a23ea050063ec",
+          "ascii": "B...#...c.",
+          "copy_address": "0x0003c338",
+          "copy_length": 10,
+          "counter_after": "0x0000008c",
+          "meaning": "staged payload +0x70..+0x7a; RX installer"
+        },
+        {
+          "wire_index": 79,
+          "dbsn": 14,
+          "crc9": "1b9",
+          "crc9_ok": true,
+          "hex": "1db9246160b222ea040042ec",
+          "data_hex": "246160b222ea040042ec",
+          "ascii": "$a`.\"...B.",
+          "copy_address": "0x0003c342",
+          "copy_length": 10,
+          "counter_after": "0x00000096",
+          "meaning": "staged payload +0x7a..+0x84; RX installer"
+        },
+        {
+          "wire_index": 80,
+          "dbsn": 15,
+          "crc9": "1f8",
+          "crc9_ok": true,
+          "hex": "1ff8c42623ea050063ecec60",
+          "data_hex": "c42623ea050063ecec60",
+          "ascii": ".&#...c..`",
+          "copy_address": "0x0003c34c",
+          "copy_length": 10,
+          "counter_after": "0x000000a0",
+          "meaning": "staged payload +0x84..+0x8e; RX installer"
+        },
+        {
+          "wire_index": 81,
+          "dbsn": 16,
+          "crc9": "121",
+          "crc9_ok": true,
+          "hex": "212160b222ea030042ece0c5",
+          "data_hex": "60b222ea030042ece0c5",
+          "ascii": "`.\"...B...",
+          "copy_address": "0x0003c356",
+          "copy_length": 10,
+          "counter_after": "0x000000aa",
+          "meaning": "staged payload +0x8e..+0x98; RX installer"
+        },
+        {
+          "wire_index": 82,
+          "dbsn": 17,
+          "crc9": "1cc",
+          "crc9_ok": true,
+          "hex": "23cc23ea000063ec000060b2",
+          "data_hex": "23ea000063ec000060b2",
+          "ascii": "#...c...`.",
+          "copy_address": "0x0003c360",
+          "copy_length": 10,
+          "counter_after": "0x000000b4",
+          "meaning": "staged payload +0x98..+0xa2; RX installer"
+        },
+        {
+          "wire_index": 83,
+          "dbsn": 18,
+          "crc9": "1ea",
+          "crc9_ok": true,
+          "hex": "25ea22ea030042ec06c623ea",
+          "data_hex": "22ea030042ec06c623ea",
+          "ascii": "\"...B...#.",
+          "copy_address": "0x0003c36a",
+          "copy_length": 10,
+          "counter_after": "0x000000be",
+          "meaning": "staged payload +0xa2..+0xac; RX installer"
+        },
+        {
+          "wire_index": 84,
+          "dbsn": 19,
+          "crc9": "0f0",
+          "crc9_ok": true,
+          "hex": "26f0000063ec000060aa9014",
+          "data_hex": "000063ec000060aa9014",
+          "ascii": "..c...`...",
+          "copy_address": "0x0003c374",
+          "copy_length": 10,
+          "counter_after": "0x000000c8",
+          "meaning": "staged payload +0xac..+0xb6; RX installer"
+        },
+        {
+          "wire_index": 85,
+          "dbsn": 20,
+          "crc9": "030",
+          "crc9_ok": true,
+          "hex": "283002ea03c0a2c502493b13",
+          "data_hex": "02ea03c0a2c502493b13",
+          "ascii": ".......I;.",
+          "copy_address": "0x0003c37e",
+          "copy_length": 10,
+          "counter_after": "0x000000d2",
+          "meaning": "staged payload +0xb6..+0xc0; deferred display resident"
+        },
+        {
+          "wire_index": 86,
+          "dbsn": 21,
+          "crc9": "156",
+          "crc9_ok": true,
+          "hex": "2b562cea00018ce592011a13",
+          "data_hex": "2cea00018ce592011a13",
+          "ascii": ",.........",
+          "copy_address": "0x0003c388",
+          "copy_length": 10,
+          "counter_after": "0x000000dc",
+          "meaning": "staged payload +0xc0..+0xca; deferred display resident"
+        },
+        {
+          "wire_index": 87,
+          "dbsn": 22,
+          "crc9": "05f",
+          "crc9_ok": true,
+          "hex": "2c5f608200220a64c56c83c5",
+          "data_hex": "608200220a64c56c83c5",
+          "ascii": "`..\".d.l..",
+          "copy_address": "0x0003c392",
+          "copy_length": 10,
+          "counter_after": "0x000000e6",
+          "meaning": "staged payload +0xca..+0xd4; deferred display resident"
+        },
+        {
+          "wire_index": 88,
+          "dbsn": 23,
+          "crc9": "0f0",
+          "crc9_ok": true,
+          "hex": "2ef02184fa0b02eae0ad62c4",
+          "data_hex": "2184fa0b02eae0ad62c4",
+          "ascii": "!.......b.",
+          "copy_address": "0x0003c39c",
+          "copy_length": 10,
+          "counter_after": "0x000000f0",
+          "meaning": "staged payload +0xd4..+0xde; deferred display resident"
+        },
+        {
+          "wire_index": 89,
+          "dbsn": 24,
+          "crc9": "0fd",
+          "crc9_ok": true,
+          "hex": "30fd024922b254138e645d08",
+          "data_hex": "024922b254138e645d08",
+          "ascii": ".I\".T..d].",
+          "copy_address": "0x0003c3a6",
+          "copy_length": 10,
+          "counter_after": "0x000000fa",
+          "meaning": "staged payload +0xde..+0xe8; deferred display resident"
+        },
+        {
+          "wire_index": 90,
+          "dbsn": 25,
+          "crc9": "08d",
+          "crc9_ok": true,
+          "hex": "328dd81421140035976d176e",
+          "data_hex": "d81421140035976d176e",
+          "ascii": "..!..5.m.n",
+          "copy_address": "0x0003c3b0",
+          "copy_length": 10,
+          "counter_after": "0x00000104",
+          "meaning": "staged payload +0xe8..+0xf2; deferred display resident"
+        },
+        {
+          "wire_index": 91,
+          "dbsn": 26,
+          "crc9": "091",
+          "crc9_ok": true,
+          "hex": "349107ea03c0a7c507498bea",
+          "data_hex": "07ea03c0a7c507498bea",
+          "ascii": ".......I..",
+          "copy_address": "0x0003c3ba",
+          "copy_length": 10,
+          "counter_after": "0x0000010e",
+          "meaning": "staged payload +0xf2..+0xfc; deferred display resident"
+        },
+        {
+          "wire_index": 92,
+          "dbsn": 27,
+          "crc9": "05d",
+          "crc9_ok": true,
+          "hex": "365d6f0026c44a48042626c4",
+          "data_hex": "6f0026c44a48042626c4",
+          "ascii": "o.&.JH.&&.",
+          "copy_address": "0x0003c3c4",
+          "copy_length": 10,
+          "counter_after": "0x00000118",
+          "meaning": "staged payload +0xfc..+0x106; deferred display resident"
+        },
+        {
+          "wire_index": 93,
+          "dbsn": 28,
+          "crc9": "002",
+          "crc9_ok": true,
+          "hex": "38024948636c0204536c1459",
+          "data_hex": "4948636c0204536c1459",
+          "ascii": "IHcl..Sl.Y",
+          "copy_address": "0x0003c3ce",
+          "copy_length": 10,
+          "counter_after": "0x00000122",
+          "meaning": "staged payload +0x106..+0x110; deferred display resident"
+        },
+        {
+          "wire_index": 94,
+          "dbsn": 29,
+          "crc9": "093",
+          "crc9_ok": true,
+          "hex": "3a93624840e40320e3d02300",
+          "data_hex": "624840e40320e3d02300",
+          "ascii": "bH@.. ..#.",
+          "copy_address": "0x0003c3d8",
+          "copy_length": 10,
+          "counter_after": "0x0000012c",
+          "meaning": "staged payload +0x110..+0x11a; deferred display resident"
+        },
+        {
+          "wire_index": 95,
+          "dbsn": 30,
+          "crc9": "0e3",
+          "crc9_ok": true,
+          "hex": "3ce38860cc74ca7043e40320",
+          "data_hex": "8860cc74ca7043e40320",
+          "ascii": ".`.t.pC.. ",
+          "copy_address": "0x0003c3e2",
+          "copy_length": 10,
+          "counter_after": "0x00000136",
+          "meaning": "staged payload +0x11a..+0x124; deferred display resident"
+        },
+        {
+          "wire_index": 96,
+          "dbsn": 31,
+          "crc9": "07b",
+          "crc9_ok": true,
+          "hex": "3e7b076d002444eb6000100c",
+          "data_hex": "076d002444eb6000100c",
+          "ascii": ".m.$D.`...",
+          "copy_address": "0x0003c3ec",
+          "copy_length": 10,
+          "counter_after": "0x00000140",
+          "meaning": "staged payload +0x124..+0x12e; deferred display resident"
+        },
+        {
+          "wire_index": 97,
+          "dbsn": 32,
+          "crc9": "0f3",
+          "crc9_ok": true,
+          "hex": "40f3a4c42c004cc443480ce4",
+          "data_hex": "a4c42c004cc443480ce4",
+          "ascii": "..,.L.CH..",
+          "copy_address": "0x0003c3f6",
+          "copy_length": 10,
+          "counter_after": "0x0000014a",
+          "meaning": "staged payload +0x12e..+0x138; deferred display resident"
+        },
+        {
+          "wire_index": 98,
+          "dbsn": 33,
+          "crc9": "0cb",
+          "crc9_ok": true,
+          "hex": "42cb0320e3d023000060cc74",
+          "data_hex": "0320e3d023000060cc74",
+          "ascii": ". ..#..`.t",
+          "copy_address": "0x0003c400",
+          "copy_length": 10,
+          "counter_after": "0x00000154",
+          "meaning": "staged payload +0x138..+0x142; deferred display resident"
+        },
+        {
+          "wire_index": 99,
+          "dbsn": 34,
+          "crc9": "199",
+          "crc9_ok": true,
+          "hex": "4599c27003e403200a64ee0f",
+          "data_hex": "c27003e403200a64ee0f",
+          "ascii": ".p... .d..",
+          "copy_address": "0x0003c40a",
+          "copy_length": 10,
+          "counter_after": "0x0000015e",
+          "meaning": "staged payload +0x142..+0x14c; deferred display resident"
+        },
+        {
+          "wire_index": 100,
+          "dbsn": 35,
+          "crc9": "0e6",
+          "crc9_ok": true,
+          "hex": "46e642c42c4808638cc42348",
+          "data_hex": "42c42c4808638cc42348",
+          "ascii": "B.,H.c..#H",
+          "copy_address": "0x0003c414",
+          "copy_length": 10,
+          "counter_after": "0x00000168",
+          "meaning": "staged payload +0x14c..+0x156; deferred display resident"
+        },
+        {
+          "wire_index": 101,
+          "dbsn": 36,
+          "crc9": "070",
+          "crc9_ok": true,
+          "hex": "48700c636cc4434802414cc4",
+          "data_hex": "0c636cc4434802414cc4",
+          "ascii": ".cl.CH.AL.",
+          "copy_address": "0x0003c41e",
+          "copy_length": 10,
+          "counter_after": "0x00000172",
+          "meaning": "staged payload +0x156..+0x160; deferred display resident"
+        },
+        {
+          "wire_index": 102,
+          "dbsn": 37,
+          "crc9": "1d9",
+          "crc9_ok": true,
+          "hex": "4bd94c480460acc42c482b43",
+          "data_hex": "4c480460acc42c482b43",
+          "ascii": "LH.`..,H+C",
+          "copy_address": "0x0003c428",
+          "copy_length": 10,
+          "counter_after": "0x0000017c",
+          "meaning": "staged payload +0x160..+0x16a; deferred display resident"
+        },
+        {
+          "wire_index": 103,
+          "dbsn": 38,
+          "crc9": "095",
+          "crc9_ok": true,
+          "hex": "4c95046f42440c6f90608edd",
+          "data_hex": "046f42440c6f90608edd",
+          "ascii": ".oBD.o.`..",
+          "copy_address": "0x0003c432",
+          "copy_length": 10,
+          "counter_after": "0x00000186",
+          "meaning": "staged payload +0x16a..+0x174; deferred display resident"
+        },
+        {
+          "wire_index": 104,
+          "dbsn": 39,
+          "crc9": "080",
+          "crc9_ok": true,
+          "hex": "4e800020e76c414a6b6c0148",
+          "data_hex": "0020e76c414a6b6c0148",
+          "ascii": ". .lAJkl.H",
+          "copy_address": "0x0003c43c",
+          "copy_length": 10,
+          "counter_after": "0x00000190",
+          "meaning": "staged payload +0x174..+0x17e; deferred display resident"
+        },
+        {
+          "wire_index": 105,
+          "dbsn": 40,
+          "crc9": "02c",
+          "crc9_ok": true,
+          "hex": "502ced7b44eb6000c40b5f25",
+          "data_hex": "ed7b44eb6000c40b5f25",
+          "ascii": ".{D.`..._%",
+          "copy_address": "0x0003c446",
+          "copy_length": 10,
+          "counter_after": "0x0000019a",
+          "meaning": "staged payload +0x17e..+0x188; deferred display resident"
+        },
+        {
+          "wire_index": 106,
+          "dbsn": 41,
+          "crc9": "12e",
+          "crc9_ok": true,
+          "hex": "532e45eb0030b90b02eae0ad",
+          "data_hex": "45eb0030b90b02eae0ad",
+          "ascii": "E..0......",
+          "copy_address": "0x0003c450",
+          "copy_length": 10,
+          "counter_after": "0x000001a4",
+          "meaning": "staged payload +0x188..+0x192; deferred display resident"
+        },
+        {
+          "wire_index": 107,
+          "dbsn": 42,
+          "crc9": "01a",
+          "crc9_ok": true,
+          "hex": "541a62c402496192002361b2",
+          "data_hex": "62c402496192002361b2",
+          "ascii": "b..Ia..#a.",
+          "copy_address": "0x0003c45a",
+          "copy_length": 10,
+          "counter_after": "0x000001ae",
+          "meaning": "staged payload +0x192..+0x19c; deferred display resident"
+        },
+        {
+          "wire_index": 108,
+          "dbsn": 43,
+          "crc9": "199",
+          "crc9_ok": true,
+          "hex": "5799011498143c7803ea8026",
+          "data_hex": "011498143c7803ea8026",
+          "ascii": "....<x...&",
+          "copy_address": "0x0003c464",
+          "copy_length": 10,
+          "counter_after": "0x000001b8",
+          "meaning": "staged payload +0x19c..+0x1a6; deferred display resident"
+        },
+        {
+          "wire_index": 109,
+          "dbsn": 44,
+          "crc9": "0ab",
+          "crc9_ok": true,
+          "hex": "58abb23b01eae0ad61c40149",
+          "data_hex": "b23b01eae0ad61c40149",
+          "ascii": ".;....a..I",
+          "copy_address": "0x0003c46e",
+          "copy_length": 10,
+          "counter_after": "0x000001c2",
+          "meaning": "staged payload +0x1a6..+0x1b0; deferred display resident"
+        },
+        {
+          "wire_index": 110,
+          "dbsn": 45,
+          "crc9": "1f3",
+          "crc9_ok": true,
+          "hex": "5bf37493674b4091ca64100c",
+          "data_hex": "7493674b4091ca64100c",
+          "ascii": "t.gK@..d..",
+          "copy_address": "0x0003c478",
+          "copy_length": 10,
+          "counter_after": "0x000001cc",
+          "meaning": "staged payload +0x1b0..+0x1ba; deferred display resident"
+        },
+        {
+          "wire_index": 111,
+          "dbsn": 46,
+          "crc9": "10b",
+          "crc9_ok": true,
+          "hex": "5d0b02eae0f842c402491e92",
+          "data_hex": "02eae0f842c402491e92",
+          "ascii": "....B..I..",
+          "copy_address": "0x0003c482",
+          "copy_length": 10,
+          "counter_after": "0x000001d6",
+          "meaning": "staged payload +0x1ba..+0x1c4; deferred display resident"
+        },
+        {
+          "wire_index": 112,
+          "dbsn": 47,
+          "crc9": "16a",
+          "crc9_ok": true,
+          "hex": "5f6a20e90a00d01460b17c11",
+          "data_hex": "20e90a00d01460b17c11",
+          "ascii": " .....`.|.",
+          "copy_address": "0x0003c48c",
+          "copy_length": 10,
+          "counter_after": "0x000001e0",
+          "meaning": "staged payload +0x1c4..+0x1ce; deferred display resident"
+        },
+        {
+          "wire_index": 113,
+          "dbsn": 48,
+          "crc9": "12b",
+          "crc9_ok": true,
+          "hex": "612b04307eb27b11cd7b9014",
+          "data_hex": "04307eb27b11cd7b9014",
+          "ascii": ".0~.{..{..",
+          "copy_address": "0x0003c496",
+          "copy_length": 10,
+          "counter_after": "0x000001ea",
+          "meaning": "staged payload +0x1ce..+0x1d8; deferred display resident"
+        },
+        {
+          "wire_index": 114,
+          "dbsn": 49,
+          "crc9": "17f",
+          "crc9_ok": true,
+          "hex": "637f3c78d31448390b088cea",
+          "data_hex": "3c78d31448390b088cea",
+          "ascii": "<x..H9....",
+          "copy_address": "0x0003c4a0",
+          "copy_length": 10,
+          "counter_after": "0x000001f4",
+          "meaning": "staged payload +0x1d8..+0x1e2; deferred display resident"
+        },
+        {
+          "wire_index": 115,
+          "dbsn": 50,
+          "crc9": "051",
+          "crc9_ok": true,
+          "hex": "64513900003360d022008874",
+          "data_hex": "3900003360d022008874",
+          "ascii": "9..3`.\"..t",
+          "copy_address": "0x0003c4aa",
+          "copy_length": 10,
+          "counter_after": "0x000001fe",
+          "meaning": "staged payload +0x1e2..+0x1ec; deferred display resident"
+        },
+        {
+          "wire_index": 116,
+          "dbsn": 51,
+          "crc9": "008",
+          "crc9_ok": true,
+          "hex": "6608acd900004a67040c7511",
+          "data_hex": "acd900004a67040c7511",
+          "ascii": "....Jg..u.",
+          "copy_address": "0x0003c4b4",
+          "copy_length": 10,
+          "counter_after": "0x00000208",
+          "meaning": "staged payload +0x1ec..+0x1f6; deferred display resident"
+        },
+        {
+          "wire_index": 117,
+          "dbsn": 52,
+          "crc9": "0b0",
+          "crc9_ok": true,
+          "hex": "68b0cd7b93140023483b8ce5",
+          "data_hex": "cd7b93140023483b8ce5",
+          "ascii": ".{...#H;..",
+          "copy_address": "0x0003c4be",
+          "copy_length": 10,
+          "counter_after": "0x00000212",
+          "meaning": "staged payload +0x1f6..+0x200; deferred display resident"
+        },
+        {
+          "wire_index": 118,
+          "dbsn": 53,
+          "crc9": "0dd",
+          "crc9_ok": true,
+          "hex": "6add0000f20b4a11a0312241",
+          "data_hex": "0000f20b4a11a0312241",
+          "ascii": "....J..1\"A",
+          "copy_address": "0x0003c4c8",
+          "copy_length": 10,
+          "counter_after": "0x0000021c",
+          "meaning": "staged payload +0x200..+0x20a; deferred display resident"
+        },
+        {
+          "wire_index": 119,
+          "dbsn": 54,
+          "crc9": "081",
+          "crc9_ok": true,
+          "hex": "6c810b6f003005ea03c0a5c5",
+          "data_hex": "0b6f003005ea03c0a5c5",
+          "ascii": ".o.0......",
+          "copy_address": "0x0003c4d2",
+          "copy_length": 10,
+          "counter_after": "0x00000226",
+          "meaning": "staged payload +0x20a..+0x214; deferred display resident"
+        },
+        {
+          "wire_index": 120,
+          "dbsn": 55,
+          "crc9": "0d7",
+          "crc9_ok": true,
+          "hex": "6ed705492fea0001efe59201",
+          "data_hex": "05492fea0001efe59201",
+          "ascii": ".I/.......",
+          "copy_address": "0x0003c4dc",
+          "copy_length": 10,
+          "counter_after": "0x00000230",
+          "meaning": "staged payload +0x214..+0x21e; deferred display resident"
+        },
+        {
+          "wire_index": 121,
+          "dbsn": 56,
+          "crc9": "10a",
+          "crc9_ok": true,
+          "hex": "710a8b6da0d02d007477356f",
+          "data_hex": "8b6da0d02d007477356f",
+          "ascii": ".m..-.tw5o",
+          "copy_address": "0x0003c4e6",
+          "copy_length": 10,
+          "counter_after": "0x0000023a",
+          "meaning": "staged payload +0x21e..+0x228; deferred display resident"
+        },
+        {
+          "wire_index": 122,
+          "dbsn": 57,
+          "crc9": "190",
+          "crc9_ok": true,
+          "hex": "7390b56c00293c7fbc7c8258",
+          "data_hex": "b56c00293c7fbc7c8258",
+          "ascii": ".l.)<..|.X",
+          "copy_address": "0x0003c4f0",
+          "copy_length": 10,
+          "counter_after": "0x00000244",
+          "meaning": "staged payload +0x228..+0x232; deferred display resident"
+        },
+        {
+          "wire_index": 123,
+          "dbsn": 58,
+          "crc9": "174",
+          "crc9_ok": true,
+          "hex": "757401e9090040ebff0b050c",
+          "data_hex": "01e9090040ebff0b050c",
+          "ascii": "....@.....",
+          "copy_address": "0x0003c4fa",
+          "copy_length": 10,
+          "counter_after": "0x0000024e",
+          "meaning": "staged payload +0x232..+0x23c; deferred display resident"
+        },
+        {
+          "wire_index": 124,
+          "dbsn": 59,
+          "crc9": "089",
+          "crc9_ok": true,
+          "hex": "7689136c4f6ff76cef07a3e5",
+          "data_hex": "136c4f6ff76cef07a3e5",
+          "ascii": ".lOo.l....",
+          "copy_address": "0x0003c504",
+          "copy_length": 10,
+          "counter_after": "0x00000258",
+          "meaning": "staged payload +0x23c..+0x246; deferred display resident"
+        },
+        {
+          "wire_index": 125,
+          "dbsn": 60,
+          "crc9": "0d1",
+          "crc9_ok": true,
+          "hex": "78d1000001eae4ad61c40149",
+          "data_hex": "000001eae4ad61c40149",
+          "ascii": "......a..I",
+          "copy_address": "0x0003c50e",
+          "copy_length": 10,
+          "counter_after": "0x00000262",
+          "meaning": "staged payload +0x246..+0x250; deferred display resident"
+        },
+        {
+          "wire_index": 126,
+          "dbsn": 61,
+          "crc9": "1be",
+          "crc9_ok": true,
+          "hex": "7bbe6243c46044eb000c40b3",
+          "data_hex": "6243c46044eb000c40b3",
+          "ascii": "bC.`D...@.",
+          "copy_address": "0x0003c518",
+          "copy_length": 10,
+          "counter_after": "0x0000026c",
+          "meaning": "staged payload +0x250..+0x25a; deferred display resident"
+        },
+        {
+          "wire_index": 127,
+          "dbsn": 62,
+          "crc9": "1a4",
+          "crc9_ok": true,
+          "hex": "7da4136c050ca03122419b6c",
+          "data_hex": "136c050ca03122419b6c",
+          "ascii": ".l...1\"A.l",
+          "copy_address": "0x0003c522",
+          "copy_length": 10,
+          "counter_after": "0x00000276",
+          "meaning": "staged payload +0x25a..+0x264; deferred display resident"
+        },
+        {
+          "wire_index": 128,
+          "dbsn": 63,
+          "crc9": "0d1",
+          "crc9_ok": true,
+          "hex": "7ed1ee0703eae0ad63c40349",
+          "data_hex": "ee0703eae0ad63c40349",
+          "ascii": "......c..I",
+          "copy_address": "0x0003c52c",
+          "copy_length": 10,
+          "counter_after": "0x00000280",
+          "meaning": "staged payload +0x264..+0x26e; deferred display resident"
+        },
+        {
+          "wire_index": 129,
+          "dbsn": 64,
+          "crc9": "1f0",
+          "crc9_ok": true,
+          "hex": "81f0571000eae4ad60c40049",
+          "data_hex": "571000eae4ad60c40049",
+          "ascii": "W.....`..I",
+          "copy_address": "0x0003c536",
+          "copy_length": 10,
+          "counter_after": "0x0000028a",
+          "meaning": "staged payload +0x26e..+0x278; deferred display resident"
+        },
+        {
+          "wire_index": 130,
+          "dbsn": 65,
+          "crc9": "1d1",
+          "crc9_ok": true,
+          "hex": "83d148b3551049b3551083dd",
+          "data_hex": "48b3551049b3551083dd",
+          "ascii": "H.U.I.U...",
+          "copy_address": "0x0003c540",
+          "copy_length": 10,
+          "counter_after": "0x00000294",
+          "meaning": "staged payload +0x278..+0x282; deferred display resident"
+        },
+        {
+          "wire_index": 131,
+          "dbsn": 66,
+          "crc9": "192",
+          "crc9_ok": true,
+          "hex": "85920a204bb341934cb302ea",
+          "data_hex": "0a204bb341934cb302ea",
+          "ascii": ". K.A.L...",
+          "copy_address": "0x0003c54a",
+          "copy_length": 10,
+          "counter_after": "0x0000029e",
+          "meaning": "staged payload +0x282..+0x28c; deferred display resident"
+        },
+        {
+          "wire_index": 132,
+          "dbsn": 67,
+          "crc9": "088",
+          "crc9_ok": true,
+          "hex": "86888026b23a31922db301ea",
+          "data_hex": "8026b23a31922db301ea",
+          "ascii": ".&.:1.-...",
+          "copy_address": "0x0003c554",
+          "copy_length": 10,
+          "counter_after": "0x000002a8",
+          "meaning": "staged payload +0x28c..+0x296; deferred display resident"
+        },
+        {
+          "wire_index": 133,
+          "dbsn": 68,
+          "crc9": "19e",
+          "crc9_ok": true,
+          "hex": "899ee0f841c401493e912eb3",
+          "data_hex": "e0f841c401493e912eb3",
+          "ascii": "..A..I>...",
+          "copy_address": "0x0003c55e",
+          "copy_length": 10,
+          "counter_after": "0x000002b2",
+          "meaning": "staged payload +0x296..+0x2a0; deferred display resident"
+        },
+        {
+          "wire_index": 134,
+          "dbsn": 69,
+          "crc9": "0c4",
+          "crc9_ok": true,
+          "hex": "8ac454924fb33431a7070000",
+          "data_hex": "54924fb33431a7070000",
+          "ascii": "T.O.41....",
+          "copy_address": "0x0003c568",
+          "copy_length": 10,
+          "counter_after": "0x000002bc",
+          "meaning": "staged payload +0x2a0..+0x2aa; deferred display resident"
+        },
+        {
+          "wire_index": 135,
+          "dbsn": 70,
+          "crc9": "0d8",
+          "crc9_ok": true,
+          "hex": "8cd8c59d1c81006c0018201e",
+          "data_hex": "c59d1c81006c0018201e",
+          "ascii": ".....l.. .",
+          "copy_address": "0x0003c572",
+          "copy_length": 10,
+          "counter_after": "0x000002c6",
+          "meaning": "staged payload +0x2aa..+0x2b4; deferred display resident"
+        },
+        {
+          "wire_index": 136,
+          "dbsn": 71,
+          "crc9": "066",
+          "crc9_ok": true,
+          "hex": "8e6692ea687b010300600500",
+          "data_hex": "92ea687b010300600500",
+          "ascii": "..h{...`..",
+          "copy_address": "0x0003c57c",
+          "copy_length": 10,
+          "counter_after": "0x000002d0",
+          "meaning": "staged payload +0x2b4..+0x2be; deferred display resident"
+        },
+        {
+          "wire_index": 137,
+          "dbsn": 72,
+          "crc9": "0e3",
+          "crc9_ok": true,
+          "hex": "90e3a0550503206205002cb7",
+          "data_hex": "a0550503206205002cb7",
+          "ascii": ".U.. b..,.",
+          "copy_address": "0x0003c586",
+          "copy_length": 10,
+          "counter_after": "0x000002da",
+          "meaning": "staged payload +0x2be..+0x2c8; deferred display resident"
+        },
+        {
+          "wire_index": 138,
+          "dbsn": 73,
+          "crc9": "0e2",
+          "crc9_ok": true,
+          "hex": "92e2020306424d5030343921",
+          "data_hex": "020306424d5030343921",
+          "ascii": "...BMP049!",
+          "copy_address": "0x0003c590",
+          "copy_length": 10,
+          "counter_after": "0x000002e4",
+          "meaning": "staged payload +0x2c8..+0x2d2; deferred display resident"
+        },
+        {
+          "wire_index": 139,
+          "dbsn": 74,
+          "crc9": "0c0",
+          "crc9_ok": true,
+          "hex": "94c0606c0564064450353730",
+          "data_hex": "606c0564064450353730",
+          "ascii": "`l.d.DP570",
+          "copy_address": "0x0003c59a",
+          "copy_length": 10,
+          "counter_after": "0x000002ee",
+          "meaning": "staged payload +0x2d2..+0x2dc; deferred display resident; display strings and packed QR matrix"
+        },
+        {
+          "wire_index": 140,
+          "dbsn": 75,
+          "crc9": "1c4",
+          "crc9_ok": true,
+          "hex": "97c455560000000000000000",
+          "data_hex": "55560000000000000000",
+          "ascii": "UV........",
+          "copy_address": "0x0003c5a4",
+          "copy_length": 10,
+          "counter_after": "0x000002f8",
+          "meaning": "staged payload +0x2dc..+0x2de; display strings and packed QR matrix"
+        },
+        {
+          "wire_index": 141,
+          "dbsn": 76,
+          "crc9": "138",
+          "crc9_ok": true,
+          "hex": "9938ff95815f000000000000",
+          "data_hex": "ff95815f000000000000",
+          "ascii": "..._......",
+          "copy_address": "0x0003c5ae",
+          "copy_length": 10,
+          "counter_after": "0x00000302",
+          "meaning": "CRC32 fixup"
+        },
+        {
+          "wire_index": 142,
+          "dbsn": 77,
+          "crc9": "099",
+          "crc9_ok": true,
+          "hex": "9a9900000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5b8",
+          "copy_length": 10,
+          "counter_after": "0x0000030c",
+          "meaning": ""
+        },
+        {
+          "wire_index": 143,
+          "dbsn": 78,
+          "crc9": "072",
+          "crc9_ok": true,
+          "hex": "9c7200000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5c2",
+          "copy_length": 10,
+          "counter_after": "0x00000316",
+          "meaning": ""
+        },
+        {
+          "wire_index": 144,
+          "dbsn": 79,
+          "crc9": "02b",
+          "crc9_ok": true,
+          "hex": "9e2b00000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5cc",
+          "copy_length": 10,
+          "counter_after": "0x00000320",
+          "meaning": ""
+        },
+        {
+          "wire_index": 145,
+          "dbsn": 80,
+          "crc9": "017",
+          "crc9_ok": true,
+          "hex": "a01700000000000000000000",
+          "data_hex": "00000000000000000000",
+          "ascii": "..........",
+          "copy_address": "0x0003c5d6",
+          "copy_length": 10,
+          "counter_after": "0x0000032a",
+          "meaning": ""
+        },
+        {
+          "wire_index": 146,
+          "dbsn": 81,
+          "crc9": "01f",
+          "crc9_ok": true,
+          "hex": "a21f04640000000000000000",
+          "data_hex": "04640000000000000000",
+          "ascii": ".d........",
+          "copy_address": "0x0003c5e0",
+          "copy_length": 10,
+          "overwritten_counter": "0x00006404",
+          "counter_after": "0x0000640e",
+          "meaning": "chosen copy offset; adjacent reassembly bytes"
+        },
+        {
+          "wire_index": 147,
+          "dbsn": 82,
+          "crc9": "18c",
+          "crc9_ok": true,
+          "hex": "a58cc8c20300000000000000",
+          "data_hex": "c8c20300000000000000",
+          "ascii": "..........",
+          "copy_address": "0x000426c4",
+          "copy_length": 10,
+          "counter_after": "0x00006418",
+          "meaning": "callback pointer; specified neighboring bytes / message CRC32"
+        }
+      ],
+      "sequential": true,
+      "payload_sha256": "5a1e7dddf00c60418c4f74aecb9d6f7cc2ca6e4f2cf6cbbe2dada7a4ec385d39",
+      "complete": true,
+      "payload_crc32_ok": true
+    }
+  ],
+  "passed": true
+}

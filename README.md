@@ -1,5 +1,14 @@
 <p align="center"><img src="tactical-wisdumb.jpg" alt="Tactical Wisdumb — Feng Gang Fail Sauce" width="620"></p>
 
+# Please see updated sister repo with live proof of concept
+DB32 PromiscUwu installer: https://mavproxyuser.github.io/BaofengPromiscUwU/Installer/<br>
+PromiscUwu operator guide: https://github.com/MAVProxyUser/BaofengPromiscUwU/blob/main/MOAN.md<br>
+Full writeup: https://github.com/MAVProxyUser/BaofengPromiscUwU/tree/main<br>
+
+<p align="center">
+  <img src="https://github.com/MAVProxyUser/BaofengPromiscUwU/blob/main/images/notice-me-senpai.png" width="240" alt="Notice me Senpai">
+</p>
+
 # Tactical Wisdumb
 
 **Feng Gang Fail Sauce: received DMR data becomes code execution on a stock Baofeng DM-32UV.**

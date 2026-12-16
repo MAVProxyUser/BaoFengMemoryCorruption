@@ -1,7 +1,7 @@
 <p align="center"><img src="tactical-wisdumb.jpg" alt="Tactical Wisdumb — Feng Gang Fail Sauce" width="620"></p>
 
 # Please see updated sister repo with live proof of concept
-DB32 PromiscUwu installer: https://mavproxyuser.github.io/BaofengPromiscUwU/Installer/<br>
+DM32 PromiscUwu installer: https://mavproxyuser.github.io/BaofengPromiscUwU/Installer/<br>
 PromiscUwu operator guide: https://github.com/MAVProxyUser/BaofengPromiscUwU/blob/main/MOAN.md<br>
 Full writeup: https://github.com/MAVProxyUser/BaofengPromiscUwU/tree/main<br>
 
